@@ -7,4 +7,6 @@ size = [0.44, 0.44, 0.18]
 points = 4
 round = 0.04
 color = "#8fe9ff"
+roughness = 0.3
+coat = 1.0
 glow = 1.2

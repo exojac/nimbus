@@ -1,9 +1,0 @@
-format = 1
-
-[[entity]]
-id = "sky"
-name = "Sky"
-
-[entity.Sky]
-panorama = "sky-gloom"
-strength = 0.95

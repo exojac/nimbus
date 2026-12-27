@@ -42,6 +42,7 @@ impl Orbs.step(stage: Stage, hero: Hero) {
         (vx, vy, vz) = orb.speed;
         orb.at = (x + vx * STEP, y + vy * STEP, z + vz * STEP);
         stage.place(orb.id, orb.at);
+        stage.light(orb.id, Lamp(*orb.at, 11.0, 16.0, 4.0, 10.0, radius=0.4));
         if math.dist(orb.at, chest) < 0.85 {
             hero.hurt(stage, orb.at);
             orb.left = 0.0;
@@ -56,6 +57,20 @@ impl Orbs.step(stage: Stage, hero: Hero) {
         wave.size += STEP * 13.0;
         k = wave.size / 5.0;
         stage.place(wave.id, wave.at, (0.0, 0.0, 0.0), (k, 1.0, k));
+        (x, y, z) = wave.at;
+        stage.light(
+            wave.id,
+            Lamp(
+                x,
+                y + 3.0,
+                z,
+                wave.size + 9.0,
+                40.0 + 4.0 * wave.size,
+                26.0 + 2.6 * wave.size,
+                6.0,
+                radius=1.0,
+            ),
+        );
         off = math.hypot(hx - wave.at[0], hz - wave.at[2]);
         if abs(off - wave.size) < 0.7 and hy - wave.at[1] < 0.9 {
             hero.hurt(stage, wave.at);
@@ -72,6 +87,20 @@ impl Orbs.step(stage: Stage, hero: Hero) {
             stage.destroy(bolt.id);
             stage.create(bolt.id, "ray", bolt.at, (0.0, 0.0, 0.0), (1.0, 1.0, 1.0));
             stage.puff(stage.effect("thump"), bolt.at);
+            stage.light(
+                bolt.id,
+                Lamp(
+                    bolt.at[0],
+                    bolt.at[1] + 5.0,
+                    bolt.at[2],
+                    46.0,
+                    900.0,
+                    840.0,
+                    560.0,
+                    radius=0.6,
+                    shadow=True,
+                ),
+            );
             stage.tone(900.0, 60.0, 0.25, "sawtooth", 0.08);
             if math.hypot(hx - bolt.at[0], hz - bolt.at[2]) < 2.0 {
                 hero.hurt(stage, bolt.at);

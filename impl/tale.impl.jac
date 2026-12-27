@@ -10,6 +10,10 @@ impl Tale.load(stage: Stage) {
     self.home = str(kept.get("home", ""));
     self.opened = bool(kept.get("opened", False));
     self.won = bool(kept.get("won", False));
+    self.picture = str(kept.get("picture", "high"));
+    if self.picture not in PICTURES {
+        self.picture = "high";
+    }
 }
 
 impl Tale.keep(stage: Stage) {
@@ -21,6 +25,7 @@ impl Tale.keep(stage: Stage) {
         "home": self.home,
         "opened": self.opened,
         "won": self.won,
+        "picture": self.picture,
     });
 }
 
