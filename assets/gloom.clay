@@ -173,39 +173,39 @@ form = "limb"
 at = [24.0, 11.0, 14.0]
 to = [-30.0, 12.0, 40.0]
 ends = [6.0, 9.0]
-color = "#4b2f7d"
+color = "#544a70"
 texture = "rock"
 name = "cave way"
 cut = true
 blend = 1.5
-crag = 1.0
-blocks = [2.6, 2.6]
+crag = 2.0
+blocks = [4.5, 4.0]
 
 [[shape]]
 form = "ball"
 at = [-32.0, 18.0, 42.0]
 size = [62.0, 30.0, 54.0]
-color = "#4b2f7d"
+color = "#544a70"
 texture = "rock"
 roughness = 0.25
 coat = 0.7
 name = "cave underglow"
 cut = true
 blend = 3.0
-crag = 1.0
-blocks = [2.6, 2.6]
+crag = 2.0
+blocks = [4.5, 4.0]
 
 [[shape]]
 form = "drum"
 at = [-32.0, 4.0, 42.0]
 size = [60.0, 8.0, 52.0]
-color = "#372a66"
+color = "#544a70"
 top_texture = "rock"
 texture = "rock"
-roughness = 0.25
-coat = 0.7
+roughness = 0.5
+coat = 0.3
 name = "cave floor"
-top = "#4b6a7a"
+top = "#4f6676"
 blend = 2.0
 round = 1.0
 bumps = 1.0
@@ -216,26 +216,26 @@ form = "limb"
 at = [-40.0, 14.0, 46.0]
 to = [-92.0, 12.0, 78.0]
 ends = [7.0, 5.5]
-color = "#4b2f7d"
+color = "#544a70"
 texture = "rock"
 name = "cave west way"
 cut = true
 blend = 1.5
-crag = 1.0
-blocks = [2.6, 2.6]
+crag = 2.0
+blocks = [4.5, 4.0]
 
 [[shape]]
 form = "limb"
 at = [-34.0, 30.0, 46.0]
 to = [-34.0, 60.0, 46.0]
 ends = [5.0, 6.0]
-color = "#4b2f7d"
+color = "#544a70"
 texture = "rock"
 name = "cave chimney"
 cut = true
 blend = 1.2
-crag = 1.0
-blocks = [2.6, 2.6]
+crag = 2.0
+blocks = [4.5, 4.0]
 
 [[shape]]
 name = "root arch"

@@ -420,38 +420,38 @@ form = "limb"
 at = [40.0, 11.0, 40.0]
 to = [72.0, 13.0, 92.0]
 ends = [5.5, 8.0]
-color = "#8d4a5e"
+color = "#8d7c72"
 texture = "rock"
 name = "cave tunnel"
 cut = true
 blend = 1.5
-crag = 1.0
-blocks = [2.6, 2.0]
+crag = 1.8
+blocks = [4.5, 4.0]
 
 [[shape]]
 form = "limb"
 at = [72.0, 13.0, 92.0]
 to = [112.0, 11.0, 122.0]
 ends = [8.0, 5.5]
-color = "#8d4a5e"
+color = "#8d7c72"
 texture = "rock"
 name = "cave tunnel east"
 cut = true
 blend = 1.5
-crag = 1.0
-blocks = [2.6, 2.0]
+crag = 1.8
+blocks = [4.5, 4.0]
 
 [[shape]]
 form = "drum"
 at = [72.0, 2.5, 92.0]
 size = [24.0, 6.0, 24.0]
-color = "#7a3f55"
+color = "#8d7c72"
 top_texture = "rock"
 texture = "rock"
 roughness = 0.5
 coat = 0.3
 name = "cave floor"
-top = "#b56a63"
+top = "#b39f8a"
 blend = 2.0
 
 [[shape]]
@@ -459,10 +459,10 @@ form = "limb"
 at = [-54.0, 9.0, -106.0]
 to = [-54.0, 8.0, -56.0]
 ends = [4.2, 4.2]
-color = "#8d4a5e"
+color = "#8d7c72"
 texture = "rock"
 name = "cave south"
 cut = true
 blend = 1.2
-crag = 1.0
-blocks = [2.6, 2.0]
+crag = 1.8
+blocks = [4.5, 4.0]

@@ -2147,11 +2147,11 @@ name = "Wide moss 1"
 [entity.Scatter]
 mesh = "moss"
 ground = "gloom"
-density = 14.00
+density = 16.00
 seed = 21
 lowest = 1.4
-steep = 38.0
-vary = 0.5
+steep = 40.0
+vary = 0.35
 sway = 0.5
 lean = 0.7
 
@@ -2162,11 +2162,11 @@ name = "Wide moss 2"
 [entity.Scatter]
 mesh = "moss"
 ground = "gloom"
-density = 14.00
+density = 16.00
 seed = 22
 lowest = 1.4
-steep = 38.0
-vary = 0.5
+steep = 40.0
+vary = 0.35
 sway = 0.5
 lean = 0.7
 
@@ -2177,11 +2177,26 @@ name = "Wide moss 3"
 [entity.Scatter]
 mesh = "moss"
 ground = "gloom"
-density = 14.00
+density = 16.00
 seed = 23
 lowest = 1.4
-steep = 38.0
-vary = 0.5
+steep = 40.0
+vary = 0.35
+sway = 0.5
+lean = 0.7
+
+[[entity]]
+id = "dress-wide-4"
+name = "Wide moss 4"
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+density = 16.00
+seed = 24
+lowest = 1.4
+steep = 40.0
+vary = 0.35
 sway = 0.5
 lean = 0.7
 
