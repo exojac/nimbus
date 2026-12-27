@@ -96,11 +96,20 @@ impl Hero.jumps(stage: Stage, pad: Pad, tale: Tale) {
         );
         self.chain = (self.chain + 1) % 3 if run.pace() > 3.0 else 0;
         self.stood = 0.0;
+        self.springing += 3.4;
+        stage.puff(stage.effect("step"), run.at);
     }
     if run.landed {
         self.stood = 0.0;
+        self.springing -= min(6.5, 1.4 + self.fell * 0.24);
+        self.press = max(self.press, min(1.0, self.fell * 0.07));
+        if self.fell > 15.0 {
+            self.shake = max(self.shake, 0.08);
+        }
         stage.puff(stage.effect("dust"), run.at);
+        stage.tone(120.0, 60.0, 0.07, "triangle", 0.06);
     }
+    self.fell = max(0.0, -run.velocity[1]);
 }
 
 impl Hero.dash(stage: Stage, pad: Pad, tale: Tale) {
@@ -134,6 +143,8 @@ impl Hero.slam(stage: Stage, pad: Pad) {
             if not self.swimming {
                 self.blow = Blow(run.at, 3.2, 2);
                 self.shake = 0.25;
+                self.press = 2.6;
+                self.springing -= 7.0;
                 stage.puff(stage.effect("thump"), run.at);
                 stage.tone(140.0, 45.0, 0.3, "triangle", 0.2);
             }
@@ -313,7 +324,14 @@ impl Hero.settle(at: tuple[float, float, float], yaw: float) {
 
 impl Hero.show(stage: Stage) {
     run = self.run;
-    stage.place("hero", run.at, (run.facing, 0.0, 0.0));
+    self.move_like_life(stage);
+    (wide, tall) = (1.0 - self.spring * 0.45, 1.0 + self.spring);
+    stage.place(
+        "hero",
+        run.at,
+        (run.facing, min(9.0, run.pace() * 0.9) if run.grounded else 0.0, self.tilt),
+        (wide, tall, wide),
+    );
     act = stage.perform("hero");
     act.values["speed"] = run.pace();
     act.values["rise"] = run.velocity[1];
@@ -341,6 +359,30 @@ impl Hero.show(stage: Stage) {
     }
 }
 
+impl Hero.move_like_life(stage: Stage) {
+    run = self.run;
+    self.springing -= (self.spring * 420.0 + self.springing * 20.0) * STEP;
+    self.spring = max(-0.32, min(0.3, self.spring + self.springing * STEP));
+    self.press += (0.0 - self.press) * 0.09;
+    turned = (run.facing - self.faced + 180.0) % 360.0 - 180.0;
+    self.faced = run.facing;
+    pace = run.pace();
+    lean = max(-15.0, min(15.0, turned * pace * 0.32)) if not self.swimming else 0.0;
+    self.tilt += (lean - self.tilt) * 0.16;
+    rush = 1.0 if self.dashing > 0.0 else max(0.0, min(1.0, pace / 8.2)) * 0.3;
+    self.wide += (rush - self.wide) * (0.3 if rush > self.wide else 0.07);
+    if run.grounded and pace > 3.0 {
+        self.strode += pace * STEP;
+        if self.strode > 1.9 {
+            self.strode = 0.0;
+            stage.puff(stage.effect("step"), run.at);
+            stage.tone(150.0, 90.0, 0.045, "triangle", 0.022);
+        }
+    } else {
+        self.strode = 1.2;
+    }
+}
+
 impl Hero.follow(stage: Stage) {
     run = self.run;
     self.camera.follow(stage.world(), run.at, run.facing, run.pace(), STEP);
@@ -349,6 +391,7 @@ impl Hero.follow(stage: Stage) {
 impl Hero.eye -> Perspective {
     seen = self.camera.eye();
     seen.far = 9000.0;
+    seen.fov += 0.16 * self.wide;
     if self.shake > 0.0 {
         seen.y += math.sin(self.shaken * 90.0) * self.shake * 0.3;
         seen.x += math.cos(self.shaken * 73.0) * self.shake * 0.2;

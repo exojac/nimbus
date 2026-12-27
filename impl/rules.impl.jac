@@ -60,6 +60,11 @@ impl Nimbus.tick(stage: Stage, pad: Pad) {
         self.waiting = ground is None and self.waited < 20.0;
         return;
     }
+    if self.still > 0.0 and not pad.pressed("jump") and not pad.pressed("dash") {
+        self.still -= STEP;
+        hero.follow(stage);
+        return;
+    }
     self.tale.pass_time();
     self.picture(stage, pad);
     if hero.down > 0.0 {
@@ -113,6 +118,9 @@ impl Nimbus.strikes(stage: Stage, hero: Hero) {
         + self.orbs.struck(stage, blow)
         + self.finds.struck(stage, blow);
     hero.connect(stage, count);
+    if count > 0 {
+        self.still = 0.035 + 0.03 * blow.power;
+    }
 }
 
 impl Nimbus.travel(stage: Stage, hero: Hero, pad: Pad) {
@@ -255,6 +263,22 @@ impl Nimbus.look -> Look {
         look.vignette = min(1.0, look.vignette + 0.35 * min(1.0, hurt));
     }
     return look;
+}
+
+impl Nimbus.treads -> list[tuple[float, float, float, float]] {
+    hero = self.hero;
+    if hero is None {
+        return [];
+    }
+    (x, y, z) = hero.run.at;
+    near = sorted([
+        (math.dist(beast.run.at, (x, y, z)), *beast.run.at, beast.run.radius + 0.6)
+        for beast in self.foes.beasts.values()
+        if not beast.gone
+    ]);
+    return [(x, y, z, 0.95 + hero.press)] + [
+        (a, b, c, wide) for (_, a, b, c, wide) in near[:3]
+    ];
 }
 
 impl Nimbus.aim -> tuple[str, float, float] {
