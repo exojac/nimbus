@@ -1,5 +1,5 @@
 format = 1
-detail = 4.0
+detail = 2.6
 
 [[shape]]
 name = "ground land"
@@ -15,6 +15,8 @@ top = "#2f7f86"
 steep = 42.0
 vary = 0.1
 grain = 7.0
+texture = "rock"
+top_texture = "grass"
 
 [[shape]]
 form = "drum"
@@ -29,6 +31,8 @@ blend = 12.0
 bumps = 3.0
 grain = 26.0
 vary = 0.16
+texture = "rock"
+top_texture = "grass"
 
 [[shape]]
 form = "drum"
@@ -44,6 +48,10 @@ blend = 6.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+texture = "rock"
+top_texture = "grass"
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "drum"
@@ -59,6 +67,10 @@ blend = 10.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+texture = "rock"
+top_texture = "grass"
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "drum"
@@ -74,6 +86,10 @@ blend = 6.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+texture = "rock"
+top_texture = "grass"
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "drum"
@@ -89,6 +105,10 @@ blend = 6.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+texture = "rock"
+top_texture = "grass"
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "drum"
@@ -104,6 +124,10 @@ blend = 6.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+texture = "rock"
+top_texture = "grass"
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "drum"
@@ -119,6 +143,10 @@ blend = 6.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+texture = "rock"
+top_texture = "grass"
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "ball"
@@ -128,6 +156,7 @@ color = "#241d45"
 name = "mere"
 cut = true
 blend = 8.0
+texture = "rock"
 
 [[shape]]
 form = "ball"
@@ -137,6 +166,7 @@ color = "#241d45"
 name = "mere two"
 cut = true
 blend = 8.0
+texture = "rock"
 
 [[shape]]
 name = "root arch"
@@ -150,6 +180,8 @@ steep = 42.0
 blend = 4.0
 bumps = 1.0
 grain = 6.0
+texture = "bark"
+top_texture = "grass"
 
 [[shape]]
 name = "root arch two"
@@ -163,3 +195,5 @@ steep = 42.0
 blend = 4.0
 bumps = 1.0
 grain = 6.0
+texture = "bark"
+top_texture = "grass"

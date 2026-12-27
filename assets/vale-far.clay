@@ -1,5 +1,5 @@
 format = 1
-detail = 4.0
+detail = 2.6
 
 [[shape]]
 name = "hills"
@@ -11,10 +11,12 @@ rough = 0.24
 shore = 44.0
 seed = 31
 color = "#c98a56"
-top = "#6cc24a"
+top = "#66923a"
 steep = 36.0
 vary = 0.1
 grain = 7.0
+texture = "strata"
+top_texture = "grass"
 
 [[shape]]
 name = "ground"
@@ -23,12 +25,14 @@ at = [0.0, -5.0, 0.0]
 size = [316.0, 18.0, 312.0]
 round = 6.0
 color = "#c98a56"
-top = "#6cc24a"
+top = "#66923a"
 steep = 36.0
 blend = 12.0
 bumps = 2.6
 grain = 34.0
 vary = 0.1
+texture = "strata"
+top_texture = "grass"
 
 [[shape]]
 name = "start sky"
@@ -37,7 +41,7 @@ cut = true
 at = [0.0, 24.0, -96.0]
 size = [84.0, 40.0, 84.0]
 tip = 1.7
-color = "#6cc24a"
+color = "#66923a"
 blend = 14.0
 
 [[shape]]
@@ -47,11 +51,13 @@ at = [0.0, -2.0, -104.0]
 size = [72.0, 12.0, 58.0]
 round = 3.0
 color = "#c98a56"
-top = "#7ccb52"
+top = "#719c40"
 steep = 36.0
 blend = 8.0
 vary = 0.08
 grain = 6.0
+texture = "strata"
+top_texture = "grass"
 
 [[shape]]
 name = "beach"
@@ -62,6 +68,7 @@ color = "#f6dda2"
 blend = 7.0
 vary = 0.05
 grain = 3.0
+texture = "sand"
 
 [[shape]]
 name = "plaza sky"
@@ -70,7 +77,7 @@ cut = true
 at = [0.0, 32.0, 0.0]
 size = [72.0, 44.0, 72.0]
 tip = 1.5
-color = "#6cc24a"
+color = "#66923a"
 blend = 8.0
 
 [[shape]]
@@ -81,11 +88,15 @@ size = [66.0, 16.0, 66.0]
 tip = 0.86
 round = 2.0
 color = "#c98a56"
-top = "#7ccb52"
+top = "#719c40"
 steep = 36.0
 blend = 6.0
 vary = 0.08
 grain = 6.0
+texture = "strata"
+top_texture = "grass"
+crag = 1.5
+blocks = [4.5, 3.4]
 
 [[shape]]
 name = "plaza stone"
@@ -96,6 +107,7 @@ round = 0.4
 color = "#efe3cf"
 vary = 0.06
 grain = 2.0
+texture = "stone"
 
 [[shape]]
 name = "lake"
@@ -105,6 +117,7 @@ at = [68.0, 7.0, 22.0]
 size = [66.0, 22.0, 52.0]
 color = "#e9d29a"
 blend = 8.0
+texture = "strata"
 
 [[shape]]
 name = "river"
@@ -115,6 +128,7 @@ to = [104.0, 2.5, -120.0]
 ends = [7.0, 7.5]
 color = "#e9d29a"
 blend = 6.0
+texture = "strata"
 
 [[shape]]
 name = "river mouth"
@@ -125,6 +139,7 @@ to = [96.0, 1.0, -185.0]
 ends = [7.5, 13.0]
 color = "#e9d29a"
 blend = 6.0
+texture = "strata"
 
 [[shape]]
 name = "mount root"
@@ -134,12 +149,16 @@ size = [104.0, 36.0, 100.0]
 tip = 0.62
 round = 6.0
 color = "#b97a55"
-top = "#5fb548"
+top = "#5c8737"
 steep = 38.0
 blend = 14.0
 bumps = 2.4
 grain = 19.0
 vary = 0.12
+texture = "strata"
+top_texture = "grass"
+crag = 3.6
+blocks = [9.0, 6.5]
 
 [[shape]]
 name = "mount shoulder"
@@ -149,12 +168,16 @@ size = [62.0, 34.0, 60.0]
 tip = 0.58
 round = 5.0
 color = "#b97a55"
-top = "#5fb548"
+top = "#5c8737"
 steep = 38.0
 blend = 9.0
 bumps = 2.2
 grain = 15.0
 vary = 0.12
+texture = "strata"
+top_texture = "grass"
+crag = 3.6
+blocks = [9.0, 6.5]
 
 [[shape]]
 name = "mount peak"
@@ -164,12 +187,16 @@ size = [38.0, 32.0, 36.0]
 tip = 0.3
 round = 4.0
 color = "#c58d68"
-top = "#8ed069"
+top = "#86a858"
 steep = 42.0
 blend = 7.0
 bumps = 1.8
 grain = 11.0
 vary = 0.12
+texture = "strata"
+top_texture = "grass"
+crag = 3.6
+blocks = [9.0, 6.5]
 
 [[shape]]
 name = "west arch"
@@ -178,11 +205,15 @@ at = [-78.0, 8.0, -46.0]
 turn = [30.0, 0.0, 90.0]
 size = [38.0, 8.0, 38.0]
 color = "#c58a5e"
-top = "#6cc24a"
+top = "#66923a"
 steep = 40.0
 blend = 4.0
 bumps = 1.2
 grain = 7.0
+texture = "strata"
+top_texture = "grass"
+crag = 1.4
+blocks = [4.0, 3.0]
 
 [[shape]]
 name = "east head"
@@ -192,11 +223,15 @@ size = [40.0, 18.0, 34.0]
 tip = 0.84
 round = 1.5
 color = "#c98a56"
-top = "#6cc24a"
+top = "#66923a"
 steep = 36.0
 blend = 5.0
 bumps = 0.7
 grain = 7.0
+texture = "strata"
+top_texture = "grass"
+crag = 1.5
+blocks = [4.5, 3.4]
 
 [[shape]]
 name = "north head"
@@ -206,11 +241,15 @@ size = [36.0, 18.0, 40.0]
 tip = 0.84
 round = 1.5
 color = "#c98a56"
-top = "#6cc24a"
+top = "#66923a"
 steep = 36.0
 blend = 5.0
 bumps = 0.7
 grain = 7.0
+texture = "strata"
+top_texture = "grass"
+crag = 1.5
+blocks = [4.5, 3.4]
 
 [[shape]]
 name = "west head"
@@ -220,8 +259,12 @@ size = [40.0, 18.0, 34.0]
 tip = 0.84
 round = 1.5
 color = "#c98a56"
-top = "#6cc24a"
+top = "#66923a"
 steep = 36.0
 blend = 5.0
 bumps = 0.7
 grain = 7.0
+texture = "strata"
+top_texture = "grass"
+crag = 1.5
+blocks = [4.5, 3.4]

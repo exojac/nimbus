@@ -32,6 +32,8 @@ blend = 5.0
 bumps = 2.0
 grain = 9.0
 vary = 0.14
+crag = 2.6
+blocks = [5.0, 6.0]
 
 [[shape]]
 form = "drum"
@@ -93,6 +95,8 @@ blend = 5.0
 bumps = 2.0
 grain = 9.0
 vary = 0.14
+crag = 2.6
+blocks = [5.0, 6.0]
 
 [[shape]]
 form = "drum"
@@ -125,6 +129,8 @@ blend = 5.0
 bumps = 2.0
 grain = 9.0
 vary = 0.14
+crag = 2.6
+blocks = [5.0, 6.0]
 
 [[shape]]
 form = "drum"
@@ -157,6 +163,8 @@ blend = 5.0
 bumps = 2.0
 grain = 9.0
 vary = 0.14
+crag = 2.6
+blocks = [5.0, 6.0]
 
 [[shape]]
 form = "drum"

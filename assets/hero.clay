@@ -154,6 +154,21 @@ roughness = 0.95
 joint = "head"
 
 [[shape]]
+name = "fur"
+form = "leaves"
+at = [0.0, 1.2, -0.1]
+size = [0.673, 0.416, 0.554]
+ends = [0.105, 0.02]
+blades = 4909
+stand = 0.4
+color = "#f4f4f5"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 0
+joint = "head"
+
+[[shape]]
 name = "cloud side"
 form = "ball"
 at = [-0.27, 1.13, -0.08]
@@ -167,6 +182,22 @@ mirror = true
 joint = "head"
 
 [[shape]]
+name = "fur"
+form = "leaves"
+at = [-0.27, 1.13, -0.08]
+size = [0.267, 0.317, 0.356]
+ends = [0.105, 0.02]
+blades = 1627
+stand = 0.4
+color = "#f4f4f5"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 1
+joint = "head"
+mirror = true
+
+[[shape]]
 name = "cloud nape"
 form = "ball"
 at = [0.0, 1.04, -0.25]
@@ -176,6 +207,21 @@ texture = "wool"
 cloth = 0.7
 roughness = 0.95
 blend = 0.05
+joint = "head"
+
+[[shape]]
+name = "fur"
+form = "leaves"
+at = [0.0, 1.04, -0.25]
+size = [0.455, 0.317, 0.218]
+ends = [0.105, 0.02]
+blades = 1736
+stand = 0.4
+color = "#e0e8f5"
+top = "#edf4ff"
+roughness = 0.9
+leaf = 0.5
+seed = 2
 joint = "head"
 
 [[shape]]
@@ -192,6 +238,22 @@ mirror = true
 joint = "head"
 
 [[shape]]
+name = "fur"
+form = "leaves"
+at = [-0.12, 1.27, 0.15]
+size = [0.267, 0.188, 0.198]
+ends = [0.105, 0.02]
+blades = 780
+stand = 0.4
+color = "#f4f4f5"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 3
+joint = "head"
+mirror = true
+
+[[shape]]
 name = "cloud top"
 form = "ball"
 at = [0.13, 1.35, -0.1]
@@ -204,6 +266,21 @@ blend = 0.06
 joint = "leaf"
 
 [[shape]]
+name = "fur"
+form = "leaves"
+at = [0.13, 1.35, -0.1]
+size = [0.396, 0.267, 0.356]
+ends = [0.105, 0.02]
+blades = 1901
+stand = 0.4
+color = "#f4f4f5"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 4
+joint = "leaf"
+
+[[shape]]
 name = "cloud curl"
 form = "ball"
 at = [-0.15, 1.34, -0.12]
@@ -213,6 +290,21 @@ texture = "wool"
 cloth = 0.7
 roughness = 0.95
 blend = 0.05
+joint = "leaf"
+
+[[shape]]
+name = "fur"
+form = "leaves"
+at = [-0.15, 1.34, -0.12]
+size = [0.337, 0.238, 0.317]
+ends = [0.105, 0.02]
+blades = 1455
+stand = 0.4
+color = "#f4f4f5"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 5
 joint = "leaf"
 
 [[shape]]

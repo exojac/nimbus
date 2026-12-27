@@ -13,6 +13,20 @@ bumps = 0.07
 grain = 0.35
 
 [[shape]]
+name = "fur"
+form = "leaves"
+at = [0.0, 0.75, 0.0]
+size = [1.238, 0.941, 1.485]
+ends = [0.17, 0.045]
+blades = 4229
+stand = 0.4
+color = "#ededf0"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 0
+
+[[shape]]
 form = "ball"
 at = [-0.35, 1.05, -0.2]
 size = [0.7, 0.6, 0.7]
@@ -22,6 +36,21 @@ cloth = 1.0
 blend = 0.08
 mirror = true
 roughness = 0.95
+
+[[shape]]
+name = "fur"
+form = "leaves"
+at = [-0.35, 1.05, -0.2]
+size = [0.693, 0.594, 0.693]
+ends = [0.17, 0.045]
+blades = 1253
+stand = 0.4
+color = "#ededf0"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 1
+mirror = true
 
 [[shape]]
 form = "ball"
@@ -41,6 +70,20 @@ texture = "wool"
 roughness = 0.95
 cloth = 1.0
 apart = true
+
+[[shape]]
+name = "fur"
+form = "leaves"
+at = [0.0, 1.36, 0.66]
+size = [0.594, 0.337, 0.446]
+ends = [0.17, 0.045]
+blades = 590
+stand = 0.4
+color = "#ededf0"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 2
 
 [[shape]]
 form = "ball"
