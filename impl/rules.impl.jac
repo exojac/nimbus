@@ -249,7 +249,7 @@ impl Nimbus.look -> Look {
     }
     look = mood.look.mixed(mood.look, 0.0);
     flash = self.glow.flash * mood.storm;
-    look.exposure *= 1.0 + 0.5 * flash;
+    look.exposure *= (1.0 + 0.5 * flash) * (1.0 + 0.55 * self.glow.shelter);
     if self.calm > 0.01 {
         (x, y, z) = hero.run.at;
         seen = self.eye();

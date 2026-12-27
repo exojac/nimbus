@@ -3421,11 +3421,11 @@ name = "Wide meadow 1"
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 16.00
+density = 18.00
 seed = 21
 lowest = 1.8
-steep = 34.0
-vary = 0.5
+steep = 36.0
+vary = 0.35
 sway = 0.8
 lean = 0.7
 
@@ -3436,11 +3436,11 @@ name = "Wide meadow 2"
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 16.00
+density = 18.00
 seed = 22
 lowest = 1.8
-steep = 34.0
-vary = 0.5
+steep = 36.0
+vary = 0.35
 sway = 0.8
 lean = 0.7
 
@@ -3451,11 +3451,41 @@ name = "Wide meadow 3"
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 16.00
+density = 18.00
 seed = 23
 lowest = 1.8
-steep = 34.0
-vary = 0.5
+steep = 36.0
+vary = 0.35
+sway = 0.8
+lean = 0.7
+
+[[entity]]
+id = "dress-wide-4"
+name = "Wide meadow 4"
+
+[entity.Scatter]
+mesh = "grass"
+ground = "vale"
+density = 18.00
+seed = 24
+lowest = 1.8
+steep = 36.0
+vary = 0.35
+sway = 0.8
+lean = 0.7
+
+[[entity]]
+id = "dress-wide-5"
+name = "Wide meadow 5"
+
+[entity.Scatter]
+mesh = "grass"
+ground = "vale"
+density = 18.00
+seed = 25
+lowest = 1.8
+steep = 36.0
+vary = 0.35
 sway = 0.8
 lean = 0.7
 

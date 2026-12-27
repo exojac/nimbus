@@ -43,12 +43,18 @@ impl Glow.arrive(stage: Stage, actors: list[Actor]) {
 
 impl Glow.step(stage: Stage, hero: Hero, mood: Mood) {
     self.clock += STEP;
+    (x, y, z) = hero.run.at;
+    if int(self.clock * 60.0) % 8 == 0 {
+        roof = stage.world().ray((x, y + 1.6, z), (0.0, 45.0, 0.0), 1);
+        self.roofed = roof is not None;
+    }
+    self.shelter += ((1.0 if self.roofed else 0.0) - self.shelter) * 0.03;
     self.bolt(stage, hero, mood);
     self.storm(stage, hero, mood);
 }
 
 impl Glow.bolt(stage: Stage, hero: Hero, mood: Mood) {
-    lit = 0.12 + 0.88 * mood.lamp;
+    lit = 0.12 + 0.88 * max(mood.lamp, self.shelter);
     if hero.swung > 0.0 or hero.dashing > 0.0 {
         lit += 1.2;
     }
