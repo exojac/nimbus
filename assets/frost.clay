@@ -43,6 +43,10 @@ color = "#76808f"
 name = "head sky"
 cut = true
 round = 3.0
+top = "#fbfdff"
+texture = "rock"
+top_texture = "snow"
+steep = 46.0
 
 [[shape]]
 form = "drum"
@@ -197,11 +201,15 @@ blocks = [7.0, 9.0]
 form = "drum"
 at = [-66.0, 34.0, -34.0]
 size = [74.0, 24.0, 60.0]
-color = "#fbfdff"
+color = "#76808f"
 name = "lake sky"
 cut = true
 tip = 1.3
 blend = 8.0
+top = "#fbfdff"
+texture = "rock"
+top_texture = "snow"
+steep = 46.0
 
 [[shape]]
 form = "drum"

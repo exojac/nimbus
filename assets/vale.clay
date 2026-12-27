@@ -41,8 +41,14 @@ cut = true
 at = [0.0, 24.0, -96.0]
 size = [84.0, 40.0, 84.0]
 tip = 1.7
-color = "#66923a"
+color = "#c98a56"
 blend = 14.0
+top = "#66923a"
+texture = "strata"
+top_texture = "grass"
+steep = 40.0
+vary = 0.1
+grain = 7.0
 
 [[shape]]
 name = "start meadow"
@@ -77,8 +83,14 @@ cut = true
 at = [0.0, 32.0, 0.0]
 size = [72.0, 44.0, 72.0]
 tip = 1.5
-color = "#66923a"
+color = "#c98a56"
 blend = 8.0
+top = "#66923a"
+texture = "strata"
+top_texture = "grass"
+steep = 40.0
+vary = 0.1
+grain = 7.0
 
 [[shape]]
 name = "plaza hill"
@@ -115,9 +127,14 @@ form = "ball"
 cut = true
 at = [68.0, 7.0, 22.0]
 size = [66.0, 22.0, 52.0]
-color = "#e9d29a"
+color = "#c98a56"
 texture = "strata"
 blend = 8.0
+top = "#d9c08c"
+top_texture = "sand"
+steep = 30.0
+vary = 0.12
+grain = 6.0
 
 [[shape]]
 name = "river"
@@ -126,9 +143,14 @@ cut = true
 at = [72.0, 3.5, 10.0]
 to = [104.0, 2.5, -120.0]
 ends = [7.0, 7.5]
-color = "#e9d29a"
+color = "#c98a56"
 texture = "strata"
 blend = 6.0
+top = "#d9c08c"
+top_texture = "sand"
+steep = 30.0
+vary = 0.12
+grain = 6.0
 
 [[shape]]
 name = "river mouth"
@@ -137,9 +159,14 @@ cut = true
 at = [104.0, 2.5, -112.0]
 to = [96.0, 1.0, -185.0]
 ends = [7.5, 13.0]
-color = "#e9d29a"
+color = "#c98a56"
 texture = "strata"
 blend = 6.0
+top = "#d9c08c"
+top_texture = "sand"
+steep = 30.0
+vary = 0.12
+grain = 6.0
 
 [[shape]]
 name = "mount root"

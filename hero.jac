@@ -16,7 +16,7 @@ obj Blow {
 
 obj Hero {
     has run: Runner,
-        camera: Follower = Follower(),
+        camera: Follower = Follower(away=6.4, rise=1.35),
         hearts: int = 5,
         light: int = 0,
         safe: float = 0.0,
