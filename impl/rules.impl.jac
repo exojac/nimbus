@@ -91,6 +91,10 @@ impl Nimbus.tick(stage: Stage, pad: Pad) {
     self.strikes(stage, hero);
     self.foes.step(stage, hero, self.orbs);
     self.boss.step(stage, hero, self.orbs);
+    fights = self.boss.awake();
+    (x, y, z) = self.boss.at;
+    hero.bulk = (x, y + 2.8, z, 4.0 if fights else 0.0);
+    hero.camera.away = 8.2 if fights else 6.4;
     self.orbs.step(stage, hero);
     self.finds.step(stage, hero, self.foes, self.tale, pad);
     if hero.resting and not rested {
