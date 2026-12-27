@@ -1,52 +1,122 @@
 format = 1
-detail = 0.09
+detail = 0.022
 
 [[shape]]
 form = "limb"
-at = [0.0, -0.1, 0.0]
-to = [0.05, 0.45, 0.0]
-ends = [0.04, 0.03]
-color = "#4c9c3a"
-leaf = 0.8
+at = [0.05, -0.05, 0.007]
+to = [0.168, 0.649, 0.023]
+ends = [0.014, 0.01]
+color = "#4d7a2e"
+leaf = 0.5
 
 [[shape]]
-form = "ball"
-at = [0.18, 0.5, 0.0]
-size = [0.2, 0.1, 0.2]
-color = "#ff8fc0"
-leaf = 0.8
-
-[[shape]]
-form = "ball"
-at = [0.09, 0.5, 0.123]
-size = [0.2, 0.1, 0.2]
-color = "#ff8fc0"
-leaf = 0.8
-
-[[shape]]
-form = "ball"
-at = [-0.055, 0.5, 0.077]
-size = [0.2, 0.1, 0.2]
-color = "#ff8fc0"
-leaf = 0.8
-
-[[shape]]
-form = "ball"
-at = [-0.055, 0.5, -0.077]
-size = [0.2, 0.1, 0.2]
-color = "#ff8fc0"
-leaf = 0.8
-
-[[shape]]
-form = "ball"
-at = [0.09, 0.5, -0.123]
-size = [0.2, 0.1, 0.2]
-color = "#ff8fc0"
-leaf = 0.8
-
-[[shape]]
-form = "ball"
-at = [0.05, 0.54, 0.0]
-size = [0.17, 0.13, 0.17]
-color = "#ffe15a"
+form = "star"
+at = [0.168, 0.649, 0.023]
+turn = [274.819, 58.927, 0]
+size = [0.21, 0.21, 0.05]
+points = 7
+round = 0.012
+color = "#f08bb8"
+leaf = 0.7
+roughness = 0.6
 apart = true
+
+[[shape]]
+form = "ball"
+at = [0.168, 0.661, 0.023]
+size = [0.067, 0.05, 0.067]
+color = "#f6d65a"
+roughness = 0.8
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.144, -0.05, 0.043]
+to = [-0.259, 0.606, 0.078]
+ends = [0.014, 0.01]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "star"
+at = [-0.259, 0.606, 0.078]
+turn = [283.796, 53.285, 0]
+size = [0.18, 0.18, 0.05]
+points = 7
+round = 0.012
+color = "#f08bb8"
+leaf = 0.7
+roughness = 0.6
+apart = true
+
+[[shape]]
+form = "ball"
+at = [-0.259, 0.618, 0.078]
+size = [0.058, 0.05, 0.058]
+color = "#f6d65a"
+roughness = 0.8
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.153, -0.05, -0.115]
+to = [0.248, 0.559, -0.188]
+ends = [0.014, 0.01]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "star"
+at = [0.248, 0.559, -0.188]
+turn = [274.282, 50.074, 0]
+size = [0.207, 0.207, 0.05]
+points = 7
+round = 0.012
+color = "#f08bb8"
+leaf = 0.7
+roughness = 0.6
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.248, 0.571, -0.188]
+size = [0.066, 0.05, 0.066]
+color = "#f6d65a"
+roughness = 0.8
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.015, -0.05, 0.223]
+to = [-0.023, 0.515, 0.342]
+ends = [0.014, 0.01]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "star"
+at = [-0.023, 0.515, 0.342]
+turn = [340.125, 81.55, 0]
+size = [0.18, 0.18, 0.05]
+points = 7
+round = 0.012
+color = "#f08bb8"
+leaf = 0.7
+roughness = 0.6
+apart = true
+
+[[shape]]
+form = "ball"
+at = [-0.023, 0.527, 0.342]
+size = [0.058, 0.05, 0.058]
+color = "#f6d65a"
+roughness = 0.8
+apart = true
+
+[[shape]]
+form = "tuft"
+size = [0.5, 0.3, 0.5]
+blades = 16
+color = "#3a6420"
+top = "#86ad42"
+leaf = 0.55

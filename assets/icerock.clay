@@ -15,3 +15,5 @@ steep = 52.0
 bumps = 0.25
 grain = 0.8
 vary = 0.06
+crag = 0.24
+blocks = [0.7, 0.9]

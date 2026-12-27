@@ -2139,3 +2139,78 @@ at = [0.0, 20.0, 0.0]
 sound = "wind"
 volume = 0.35
 radius = 140.0
+
+[[entity]]
+id = "dress-wide-1"
+name = "Wide moss 1"
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+density = 14.00
+seed = 21
+lowest = 1.4
+steep = 38.0
+vary = 0.5
+sway = 0.5
+lean = 0.7
+
+[[entity]]
+id = "dress-wide-2"
+name = "Wide moss 2"
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+density = 14.00
+seed = 22
+lowest = 1.4
+steep = 38.0
+vary = 0.5
+sway = 0.5
+lean = 0.7
+
+[[entity]]
+id = "dress-wide-3"
+name = "Wide moss 3"
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+density = 14.00
+seed = 23
+lowest = 1.4
+steep = 38.0
+vary = 0.5
+sway = 0.5
+lean = 0.7
+
+[[entity]]
+id = "dress-fern"
+name = "Night ferns"
+
+[entity.Scatter]
+mesh = "nightfern"
+ground = "gloom"
+density = 5.00
+seed = 65
+lowest = 1.4
+steep = 40.0
+vary = 0.5
+sway = 0.3
+lean = 0.6
+
+[[entity]]
+id = "dress-glow"
+name = "Glow bells"
+
+[entity.Scatter]
+mesh = "glowbell"
+ground = "gloom"
+density = 2.00
+seed = 66
+lowest = 1.4
+steep = 34.0
+vary = 0.5
+sway = 0.4
+lean = 0.4

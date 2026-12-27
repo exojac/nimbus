@@ -1879,3 +1879,35 @@ at = [0.0, 20.0, -130.0]
 sound = "wind"
 volume = 0.5
 radius = 60.0
+
+[[entity]]
+id = "dress-wide-1"
+name = "Frosted grass"
+
+[entity.Scatter]
+mesh = "frond"
+ground = "frost"
+density = 3.00
+seed = 21
+lowest = 18.0
+steep = 26.0
+vary = 0.5
+sway = 0.6
+lean = 0.5
+
+[[entity]]
+id = "dress-pebble"
+name = "Ice stones"
+
+[entity.Scatter]
+mesh = "icerock"
+ground = "frost"
+density = 0.30
+seed = 66
+lowest = 18.0
+steep = 40.0
+vary = 0.9
+sway = 0
+lean = 0.8
+trunk = 1.2
+sink = 0.3

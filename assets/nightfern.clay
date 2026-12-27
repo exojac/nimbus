@@ -1,0 +1,118 @@
+format = 1
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [0.620, 0.140, 0.000]
+ends = [0.26, 0.055]
+bend = 0.26
+blades = 34
+color = "#1f2f66"
+top = "#4fd0c0"
+leaf = 0.6
+roughness = 0.5
+seed = 0
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [-0.516, 0.350, 0.473]
+ends = [0.26, 0.055]
+bend = 0.26
+blades = 34
+color = "#1f2f66"
+top = "#4fd0c0"
+leaf = 0.6
+roughness = 0.5
+seed = 1
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [0.068, 0.280, -0.777]
+ends = [0.26, 0.055]
+bend = 0.26
+blades = 34
+color = "#1f2f66"
+top = "#4fd0c0"
+leaf = 0.6
+roughness = 0.5
+seed = 2
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [0.402, 0.210, 0.524]
+ends = [0.26, 0.055]
+bend = 0.26
+blades = 34
+color = "#1f2f66"
+top = "#4fd0c0"
+leaf = 0.6
+roughness = 0.5
+seed = 3
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [-0.729, 0.140, -0.129]
+ends = [0.26, 0.055]
+bend = 0.26
+blades = 34
+color = "#1f2f66"
+top = "#4fd0c0"
+leaf = 0.6
+roughness = 0.5
+seed = 4
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [0.523, 0.350, -0.333]
+ends = [0.26, 0.055]
+bend = 0.26
+blades = 34
+color = "#1f2f66"
+top = "#4fd0c0"
+leaf = 0.6
+roughness = 0.5
+seed = 5
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [-0.182, 0.280, 0.676]
+ends = [0.26, 0.055]
+bend = 0.26
+blades = 34
+color = "#1f2f66"
+top = "#4fd0c0"
+leaf = 0.6
+roughness = 0.5
+seed = 6
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [-0.360, 0.210, -0.692]
+ends = [0.26, 0.055]
+bend = 0.26
+blades = 34
+color = "#1f2f66"
+top = "#4fd0c0"
+leaf = 0.6
+roughness = 0.5
+seed = 7
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [0.620, 0.140, 0.226]
+ends = [0.26, 0.055]
+bend = 0.26
+blades = 34
+color = "#1f2f66"
+top = "#4fd0c0"
+leaf = 0.6
+roughness = 0.5
+seed = 8

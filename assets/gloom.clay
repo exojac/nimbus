@@ -50,6 +50,8 @@ blend = 6.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "drum"
@@ -67,6 +69,8 @@ blend = 10.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "drum"
@@ -84,6 +88,8 @@ blend = 6.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "drum"
@@ -101,6 +107,8 @@ blend = 6.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "drum"
@@ -118,6 +126,8 @@ blend = 6.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "drum"
@@ -135,6 +145,8 @@ blend = 6.0
 bumps = 1.6
 grain = 9.0
 vary = 0.16
+crag = 2.8
+blocks = [6.5, 7.5]
 
 [[shape]]
 form = "ball"
@@ -166,6 +178,8 @@ texture = "rock"
 name = "cave way"
 cut = true
 blend = 1.5
+crag = 1.0
+blocks = [2.6, 2.6]
 
 [[shape]]
 form = "ball"
@@ -178,13 +192,15 @@ coat = 0.7
 name = "cave underglow"
 cut = true
 blend = 3.0
+crag = 1.0
+blocks = [2.6, 2.6]
 
 [[shape]]
 form = "drum"
 at = [-32.0, 4.0, 42.0]
 size = [60.0, 8.0, 52.0]
 color = "#372a66"
-top_texture = "grass"
+top_texture = "rock"
 texture = "rock"
 roughness = 0.25
 coat = 0.7
@@ -205,6 +221,8 @@ texture = "rock"
 name = "cave west way"
 cut = true
 blend = 1.5
+crag = 1.0
+blocks = [2.6, 2.6]
 
 [[shape]]
 form = "limb"
@@ -216,6 +234,8 @@ texture = "rock"
 name = "cave chimney"
 cut = true
 blend = 1.2
+crag = 1.0
+blocks = [2.6, 2.6]
 
 [[shape]]
 name = "root arch"

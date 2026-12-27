@@ -95,6 +95,8 @@ steep = 36.0
 blend = 6.0
 vary = 0.08
 grain = 6.0
+crag = 1.5
+blocks = [4.5, 3.4]
 
 [[shape]]
 name = "plaza stone"
@@ -155,6 +157,8 @@ blend = 14.0
 bumps = 2.4
 grain = 19.0
 vary = 0.12
+crag = 3.6
+blocks = [9.0, 6.5]
 
 [[shape]]
 name = "mount shoulder"
@@ -172,6 +176,8 @@ blend = 9.0
 bumps = 2.2
 grain = 15.0
 vary = 0.12
+crag = 3.6
+blocks = [9.0, 6.5]
 
 [[shape]]
 name = "mount peak"
@@ -189,6 +195,8 @@ blend = 7.0
 bumps = 1.8
 grain = 11.0
 vary = 0.12
+crag = 3.6
+blocks = [9.0, 6.5]
 
 [[shape]]
 name = "cave mouth"
@@ -204,6 +212,8 @@ roughness = 1.0
 bumps = 0.7
 grain = 5.0
 vary = 0.15
+crag = 1.0
+blocks = [2.6, 2.6]
 
 [[shape]]
 name = "cave hall"
@@ -218,6 +228,8 @@ roughness = 1.0
 bumps = 1.8
 grain = 7.0
 vary = 0.25
+crag = 1.0
+blocks = [2.6, 2.6]
 
 [[shape]]
 name = "cave floor"
@@ -226,7 +238,7 @@ at = [-84.0, 5.0, 76.0]
 size = [44.0, 6.0, 40.0]
 round = 1.0
 color = "#6f5480"
-top_texture = "grass"
+top_texture = "rock"
 texture = "rock"
 coat = 0.5
 top = "#8f73a6"
@@ -250,6 +262,8 @@ roughness = 1.0
 bumps = 0.7
 grain = 5.0
 vary = 0.15
+crag = 1.0
+blocks = [2.6, 2.6]
 
 [[shape]]
 name = "cave column 1"
@@ -454,6 +468,8 @@ steep = 40.0
 blend = 4.0
 bumps = 1.2
 grain = 7.0
+crag = 1.4
+blocks = [4.0, 3.0]
 
 [[shape]]
 name = "east head"
@@ -470,6 +486,8 @@ steep = 36.0
 blend = 5.0
 bumps = 0.7
 grain = 7.0
+crag = 1.5
+blocks = [4.5, 3.4]
 
 [[shape]]
 name = "north head"
@@ -486,6 +504,8 @@ steep = 36.0
 blend = 5.0
 bumps = 0.7
 grain = 7.0
+crag = 1.5
+blocks = [4.5, 3.4]
 
 [[shape]]
 name = "west head"
@@ -502,3 +522,5 @@ steep = 36.0
 blend = 5.0
 bumps = 0.7
 grain = 7.0
+crag = 1.5
+blocks = [4.5, 3.4]

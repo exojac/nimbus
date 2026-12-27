@@ -1,0 +1,122 @@
+format = 1
+detail = 0.022
+
+[[shape]]
+form = "limb"
+at = [0.049, -0.05, 0.012]
+to = [0.165, 0.621, 0.04]
+ends = [0.014, 0.01]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "star"
+at = [0.165, 0.621, 0.04]
+turn = [133.116, 71.137, 0]
+size = [0.208, 0.208, 0.05]
+points = 5
+round = 0.012
+color = "#e8502f"
+leaf = 0.7
+roughness = 0.6
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.165, 0.633, 0.04]
+size = [0.066, 0.05, 0.066]
+color = "#2c1c22"
+roughness = 0.8
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.117, -0.05, 0.094]
+to = [-0.211, 0.498, 0.169]
+ends = [0.014, 0.01]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "star"
+at = [-0.211, 0.498, 0.169]
+turn = [301.336, 59.077, 0]
+size = [0.184, 0.184, 0.05]
+points = 5
+round = 0.012
+color = "#e8502f"
+leaf = 0.7
+roughness = 0.6
+apart = true
+
+[[shape]]
+form = "ball"
+at = [-0.211, 0.51, 0.169]
+size = [0.059, 0.05, 0.059]
+color = "#2c1c22"
+roughness = 0.8
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.169, -0.05, -0.09]
+to = [0.275, 0.604, -0.146]
+ends = [0.014, 0.01]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "star"
+at = [0.275, 0.604, -0.146]
+turn = [300.973, 66.672, 0]
+size = [0.208, 0.208, 0.05]
+points = 5
+round = 0.012
+color = "#e8502f"
+leaf = 0.7
+roughness = 0.6
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.275, 0.616, -0.146]
+size = [0.067, 0.05, 0.067]
+color = "#2c1c22"
+roughness = 0.8
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.108, -0.05, 0.196]
+to = [0.166, 0.642, 0.301]
+ends = [0.014, 0.01]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "star"
+at = [0.166, 0.642, 0.301]
+turn = [312.338, 68.311, 0]
+size = [0.214, 0.214, 0.05]
+points = 5
+round = 0.012
+color = "#e8502f"
+leaf = 0.7
+roughness = 0.6
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.166, 0.654, 0.301]
+size = [0.069, 0.05, 0.069]
+color = "#2c1c22"
+roughness = 0.8
+apart = true
+
+[[shape]]
+form = "tuft"
+size = [0.5, 0.3, 0.5]
+blades = 16
+color = "#3a6420"
+top = "#86ad42"
+leaf = 0.55

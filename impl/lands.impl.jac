@@ -67,21 +67,21 @@ impl moods -> dict[str, Mood] {
                 settles=14.0,
             ),
             Look(
-                exposure=0.9, saturation=0.98, contrast=1.05, bloom=0.07, vignette=0.1
+                exposure=0.94, saturation=0.96, contrast=1.14, bloom=0.07, vignette=0.1
             ),
         ),
         "dunes": Mood(
             Sun(
                 azimuth=3.4,
-                elevation=0.2,
-                power=7.0,
+                elevation=0.3,
+                power=6.4,
                 red=1.0,
-                green=0.72,
-                blue=0.42,
+                green=0.79,
+                blue=0.55,
                 haze=0.0022,
                 softness=0.02,
-                aerosol_depth=0.09,
-                sky=1.9,
+                aerosol_depth=0.06,
+                sky=2.2,
                 fill=1.25,
             ),
             Air(
@@ -94,9 +94,9 @@ impl moods -> dict[str, Mood] {
                 mist=0.0022,
                 level=3.0,
                 settles=18.0,
-                tint=(1.3, 0.95, 0.68),
+                tint=(1.04, 1.0, 0.92),
             ),
-            Look(saturation=1.1, warmth=0.1, contrast=1.06, bloom=0.1, vignette=0.16),
+            Look(saturation=1.04, warmth=0.05, contrast=1.14, bloom=0.09, vignette=0.14),
         ),
         "frost": Mood(
             Sun(
@@ -126,8 +126,8 @@ impl moods -> dict[str, Mood] {
             Look(
                 exposure=1.0,
                 warmth=-0.03,
-                contrast=1.08,
-                saturation=1.12,
+                contrast=1.14,
+                saturation=1.0,
                 bloom=0.09,
                 vignette=0.14,
             ),
@@ -155,10 +155,10 @@ impl moods -> dict[str, Mood] {
                 mist=0.009,
                 level=4.0,
                 settles=9.0,
-                tint=(0.62, 0.34, 1.05),
+                tint=(0.6, 0.42, 0.95),
                 stars=0.9,
             ),
-            Look(exposure=1.3, saturation=1.12, bloom=0.13, vignette=0.26),
+            Look(exposure=1.6, saturation=1.0, contrast=1.06, bloom=0.12, vignette=0.2),
             lamp=1.0,
         ),
         "crown": Mood(
