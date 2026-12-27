@@ -18,4 +18,5 @@ obj Screen {
     def way(panel: Panel);
     def news(panel: Panel, tale: Tale);
     def moon(panel: Panel, x: float, y: float, size: float);
+    def heart(panel: Panel, x: float, y: float, size: float, color: int);
 }

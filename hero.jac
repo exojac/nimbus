@@ -38,6 +38,14 @@ obj Hero {
         swung: float = 0.0,
         shake: float = 0.0,
         shaken: float = 0.0,
+        spring: float = 0.0,
+        springing: float = 0.0,
+        tilt: float = 0.0,
+        faced: float = 0.0,
+        strode: float = 0.0,
+        wide: float = 0.0,
+        press: float = 0.0,
+        fell: float = 0.0,
         blow: Blow | None = None,
         solid: list[tuple[float, float, float]] = [];
     def step(stage: Stage, pad: Pad, tale: Tale);
@@ -52,6 +60,7 @@ obj Hero {
     def hurt(stage: Stage, source: tuple[float, float, float], power: int = 1);
     def slip(stage: Stage);
     def show(stage: Stage);
+    def move_like_life(stage: Stage);
     def settle(at: tuple[float, float, float], yaw: float);
     def follow(stage: Stage);
     def eye -> Perspective;

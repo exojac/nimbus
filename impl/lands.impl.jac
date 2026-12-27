@@ -185,10 +185,10 @@ impl moods -> dict[str, Mood] {
                 mist=0.003,
                 level=116.0,
                 settles=14.0,
-                tint=(0.7, 0.42, 1.25),
+                tint=(0.72, 0.56, 1.05),
             ),
             Look(
-                exposure=1.15, contrast=1.12, saturation=1.12, bloom=0.12, vignette=0.24
+                exposure=1.25, contrast=1.14, saturation=1.0, bloom=0.12, vignette=0.24
             ),
             lamp=0.5,
             storm=1.0,
