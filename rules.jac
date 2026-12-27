@@ -5,9 +5,10 @@ They read nothing but the stage and the pad, so Studio can pause, rewind and rep
 """
 import math;
 import from jacgame.camera { Perspective, Sun }
+import from jacgame.deferred { Air, Look }
 import from jacgame.game { Pad, Rules, Stage }
 import from jacgame.hud { Panel }
-import from jacgame.level { Actor }
+import from jacgame.level { Actor, Level }
 
 glob KEYS: dict[str, str] = {
          "KeyW": "ahead",
@@ -28,6 +29,7 @@ glob KEYS: dict[str, str] = {
          "KeyQ": "heal",
          "KeyE": "use",
          "KeyT": "travel",
+         "KeyV": "picture",
          "KeyP": "pause",
          "KeyF": "fullscreen",
      },
@@ -40,6 +42,7 @@ glob KEYS: dict[str, str] = {
          5: "dash",
          6: "use",
          7: "travel",
+         8: "picture",
          9: "pause",
      },
      MOONS: dict[str, int] = {
@@ -55,30 +58,19 @@ glob KEYS: dict[str, str] = {
          (120.0, 119.95, 31.8),
      ];
 
-obj Land {
-    has key: str,
-        name: str,
-        under: str,
-        at: tuple[float, float, float],
-        music: str,
-        elevation: float,
-        power: float,
-        sky: float,
-        fill: float,
-        color: tuple[float, float, float],
-        haze: float;
-}
-
 obj Nimbus(Rules) {
-    has hero: Hero | None = None,
+    has level: Level | None = None,
+        hero: Hero | None = None,
         tale: Tale = Tale(),
         foes: Foes = Foes(),
         orbs: Orbs = Orbs(),
         boss: Boss = Boss(),
         finds: Finds = Finds(),
         screen: Screen = Screen(),
+        glow: Glow = Glow(),
         land: str = "vale",
-        light: list[float] = [],
+        mood: Mood | None = None,
+        calm: float = 0.0,
         waiting: bool = True,
         waited: float = 0.0,
         fade: float = 1.0,
@@ -91,12 +83,15 @@ obj Nimbus(Rules) {
     override def leave(stage: Stage, ids: list[str]);
     override def eye -> Perspective;
     override def sun -> Sun;
+    override def air(scene: Air) -> Air;
+    override def look -> Look;
     override def goal -> str;
     override def hud(panel: Panel);
     def spot(stage: Stage) -> tuple[float, float, float, float];
     def start_at(stage: Stage, hero: Hero);
     def strikes(stage: Stage, hero: Hero);
     def travel(stage: Stage, hero: Hero, pad: Pad);
+    def picture(stage: Stage, pad: Pad);
     def region(stage: Stage, hero: Hero);
     def gates(stage: Stage, hero: Hero);
     def sail(stage: Stage);

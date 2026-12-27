@@ -8,6 +8,8 @@ at = [-0.24, 0.06, 0.0]
 turn = [0.0, 0.0, 32.0]
 size = [0.62, 0.2, 0.12]
 color = "#8fe3ff"
+roughness = 0.3
+coat = 1.0
 glow = 0.7
 mirror = true
 
@@ -18,6 +20,8 @@ at = [-0.2, -0.1, 0.0]
 turn = [0.0, 0.0, 12.0]
 size = [0.44, 0.15, 0.1]
 color = "#d9f7ff"
+roughness = 0.3
+coat = 1.0
 glow = 0.7
 blend = 0.05
 mirror = true

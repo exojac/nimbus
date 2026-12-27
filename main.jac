@@ -28,7 +28,7 @@ glob world: Level = Level(
 
 with entry:__main__ {
     Game(
-        Nimbus(),
+        Nimbus(world),
         world,
         KEYS,
         "Nimbus",

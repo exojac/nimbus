@@ -4,7 +4,7 @@ format = 1
 id = "sea"
 name = "Sea"
 at = [0.0, 0.0, 0.0]
-size = [4000.0, 1.0, 4000.0]
+size = [16000.0, 1.0, 16000.0]
 
 [entity.Water]
 color = [0.02, 0.2, 0.34]
@@ -13,49 +13,16 @@ waves = 0.35
 foam = 0.7
 
 [[entity]]
-id = "sky-day"
-name = "Sky, day"
-at = [-30.0, -150.0, -20.0]
+id = "weather"
+name = "Weather"
 
-[entity.Instance]
-scene = "areas/sky_day"
-reach = 290.0
-
-[[entity]]
-id = "sky-gold"
-name = "Sky, gold"
-at = [430.0, 0.0, 0.0]
-
-[entity.Instance]
-scene = "areas/sky_gold"
-reach = 215.0
-
-[[entity]]
-id = "sky-frost"
-name = "Sky, frost"
-at = [0.0, 0.0, 430.0]
-
-[entity.Instance]
-scene = "areas/sky_frost"
-reach = 215.0
-
-[[entity]]
-id = "sky-gloom"
-name = "Sky, gloom"
-at = [-430.0, 0.0, 0.0]
-
-[entity.Instance]
-scene = "areas/sky_gloom"
-reach = 160.0
-
-[[entity]]
-id = "sky-storm"
-name = "Sky, storm"
-at = [120.0, 150.0, 130.0]
-
-[entity.Instance]
-scene = "areas/sky_storm"
-reach = 125.0
+[entity.Weather]
+clouds = 0.42
+base = 700.0
+height = 900.0
+breadth = 3600.0
+mist = 0.0007
+settles = 14.0
 
 [[entity]]
 id = "hero"

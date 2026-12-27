@@ -3,7 +3,8 @@ import from jacgame.game { Stage }
 
 glob STEP: float = 1.0 / 60.0,
      HEARTS: int = 5,
-     LIGHT: int = 9;
+     LIGHT: int = 9,
+     PICTURES: list[str] = ["low", "medium", "high", "ultra"];
 
 obj Tale {
     has found: set[str] = set(),
@@ -13,6 +14,7 @@ obj Tale {
         home: str = "",
         opened: bool = False,
         won: bool = False,
+        picture: str = "high",
         title: str = "",
         under: str = "",
         shown: float = 0.0,

@@ -5,4 +5,5 @@ form = "tuft"
 size = [0.7, 0.26, 0.7]
 blades = 9
 color = "#7fb9d6"
+leaf = 0.85
 top = "#f2fbff"
