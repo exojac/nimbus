@@ -348,6 +348,7 @@ impl Hero.follow(stage: Stage) {
 
 impl Hero.eye -> Perspective {
     seen = self.camera.eye();
+    seen.far = 9000.0;
     if self.shake > 0.0 {
         seen.y += math.sin(self.shaken * 90.0) * self.shake * 0.3;
         seen.x += math.cos(self.shaken * 73.0) * self.shake * 0.2;

@@ -1,6 +1,7 @@
 """Things that fly and hurt: thrown orbs, spreading rings and bolts from the sky."""
 import math;
 import from jacgame.game { Stage }
+import from jacgame.objects { Lamp }
 
 obj Orb {
     has id: str,

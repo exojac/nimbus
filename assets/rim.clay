@@ -1,0 +1,165 @@
+format = 1
+detail = 0.16
+
+[[shape]]
+name = "rim"
+form = "ring"
+at = [0.0, 0.0, 0.0]
+size = [51.4, 0.95, 51.4]
+color = "#ffc23a"
+metal = 1.0
+roughness = 0.22
+
+[[shape]]
+name = "stud 1"
+form = "ball"
+at = [5.61, 0.32, 24.57]
+size = [1.3, 0.9, 1.3]
+color = "#58c8ff"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 2"
+form = "ball"
+at = [15.71, 0.32, 19.70]
+size = [1.3, 0.9, 1.3]
+color = "#ff4f7d"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 3"
+form = "ball"
+at = [22.70, 0.32, 10.93]
+size = [1.3, 0.9, 1.3]
+color = "#58c8ff"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 4"
+form = "ball"
+at = [25.20, 0.32, 0.00]
+size = [1.3, 0.9, 1.3]
+color = "#ff4f7d"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 5"
+form = "ball"
+at = [22.70, 0.32, -10.93]
+size = [1.3, 0.9, 1.3]
+color = "#58c8ff"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 6"
+form = "ball"
+at = [15.71, 0.32, -19.70]
+size = [1.3, 0.9, 1.3]
+color = "#ff4f7d"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 7"
+form = "ball"
+at = [5.61, 0.32, -24.57]
+size = [1.3, 0.9, 1.3]
+color = "#58c8ff"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 8"
+form = "ball"
+at = [-5.61, 0.32, -24.57]
+size = [1.3, 0.9, 1.3]
+color = "#ff4f7d"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 9"
+form = "ball"
+at = [-15.71, 0.32, -19.70]
+size = [1.3, 0.9, 1.3]
+color = "#58c8ff"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 10"
+form = "ball"
+at = [-22.70, 0.32, -10.93]
+size = [1.3, 0.9, 1.3]
+color = "#ff4f7d"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 11"
+form = "ball"
+at = [-25.20, 0.32, -0.00]
+size = [1.3, 0.9, 1.3]
+color = "#58c8ff"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 12"
+form = "ball"
+at = [-22.70, 0.32, 10.93]
+size = [1.3, 0.9, 1.3]
+color = "#ff4f7d"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 13"
+form = "ball"
+at = [-15.71, 0.32, 19.70]
+size = [1.3, 0.9, 1.3]
+color = "#58c8ff"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true
+
+[[shape]]
+name = "stud 14"
+form = "ball"
+at = [-5.61, 0.32, 24.57]
+size = [1.3, 0.9, 1.3]
+color = "#ff4f7d"
+coat = 1.0
+roughness = 0.25
+glow = 0.9
+apart = true

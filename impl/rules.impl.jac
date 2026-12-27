@@ -1,71 +1,3 @@
-glob LANDS: list[Land] = [
-    Land(
-        "vale",
-        "Clover Vale",
-        "Where the wind learned to sing",
-        (0.0, 0.0, 0.0),
-        "theme",
-        0.78,
-        6.0,
-        0.9,
-        0.85,
-        (1.0, 0.95, 0.84),
-        0.0022,
-    ),
-    Land(
-        "dunes",
-        "Amber Dunes",
-        "The sun forgot to set",
-        (430.0, 0.0, 0.0),
-        "dunes",
-        0.42,
-        6.2,
-        0.9,
-        0.9,
-        (1.0, 0.78, 0.52),
-        0.003,
-    ),
-    Land(
-        "frost",
-        "Frostpeak",
-        "Where the sky keeps its breath",
-        (0.0, 0.0, 430.0),
-        "frost",
-        0.55,
-        6.6,
-        0.8,
-        0.72,
-        (1.0, 0.95, 0.88),
-        0.003,
-    ),
-    Land(
-        "gloom",
-        "Gloomwood",
-        "Lanterns for those who are lost",
-        (-430.0, 0.0, 0.0),
-        "gloom",
-        0.32,
-        2.4,
-        0.8,
-        1.5,
-        (0.72, 0.62, 1.0),
-        0.0055,
-    ),
-    Land(
-        "crown",
-        "Storm Crown",
-        "The Thunderhead is waiting",
-        (120.0, 120.0, 130.0),
-        "crown",
-        0.36,
-        4.2,
-        0.8,
-        1.1,
-        (1.0, 0.72, 0.78),
-        0.003,
-    ),
-];
-
 impl Nimbus.spot(stage: Stage) -> tuple[float, float, float, float] {
     at = self.tale.benches.get(self.tale.home, []);
     if len(at) == 4 {
@@ -79,7 +11,10 @@ impl Nimbus.begin(stage: Stage) {
     (self.tale, self.foes, self.orbs) = (Tale(), Foes(), Orbs());
     (self.boss, self.finds, self.screen) = (Boss(), Finds(), Screen());
     self.tale.load(stage);
-    (self.light, self.land) = ([], "");
+    (self.mood, self.land, self.calm, self.glow) = (None, "", 0.0, Glow());
+    if self.level is not None {
+        self.level.quality = self.tale.picture;
+    }
     (self.sailed, self.cloud, self.aboard) = (0.0, FERRY[0], False);
     hero = Hero(stage.runner("hero", radius=0.34, height=1.3));
     hero.hearts = self.tale.most();
@@ -94,12 +29,14 @@ impl Nimbus.start_at(stage: Stage, hero: Hero) {
     hero.settle((x, y, z), math.radians(yaw));
     hero.solid = [(x, y, z)];
     (self.waiting, self.waited, self.fade) = (True, 0.0, 1.0);
+    (self.mood, self.calm) = (None, 0.0);
 }
 
 impl Nimbus.arrive(stage: Stage, actors: list[Actor]) {
     self.foes.arrive(stage, actors);
     self.finds.arrive(stage, actors, self.tale);
     self.boss.arrive(stage, actors, self.tale.won);
+    self.glow.arrive(stage, actors);
 }
 
 impl Nimbus.leave(stage: Stage, ids: list[str]) {
@@ -124,6 +61,7 @@ impl Nimbus.tick(stage: Stage, pad: Pad) {
         return;
     }
     self.tale.pass_time();
+    self.picture(stage, pad);
     if hero.down > 0.0 {
         hero.down -= STEP;
         self.fade = min(1.0, max(0.0, 1.2 - hero.down));
@@ -244,31 +182,27 @@ impl Nimbus.carry(stage: Stage, hero: Hero, was: tuple[float, float, float]) {
     self.aboard = on;
 }
 
+impl Nimbus.picture(stage: Stage, pad: Pad) {
+    if not pad.pressed("picture") {
+        return;
+    }
+    k = PICTURES.index(self.tale.picture);
+    self.tale.picture = PICTURES[(k + 1) % len(PICTURES)];
+    if self.level is not None {
+        self.level.quality = self.tale.picture;
+    }
+    self.tale.tell("", f"Picture: {self.tale.picture}", 2.0);
+    self.tale.keep(stage);
+}
+
 impl Nimbus.region(stage: Stage, hero: Hero) {
-    (x, y, z) = hero.run.at;
-    best = LANDS[0];
-    near = 1.0e9;
-    for land in LANDS {
-        (lx, ly, lz) = land.at;
-        off = math.dist((x, y * 3.0, z), (lx, ly * 3.0, lz));
-        if off < near {
-            (near, best) = (off, land);
-        }
-    }
-    aim = [
-        best.elevation,
-        best.power,
-        best.sky,
-        best.fill,
-        best.color[0],
-        best.color[1],
-        best.color[2],
-        best.haze,
-    ];
-    if not self.light {
-        self.light = aim;
-    }
-    self.light = [a + (b - a) * 0.02 for (a, b) in zip(self.light, aim)];
+    best = nearest(hero.run.at);
+    mood = self.mood;
+    mood = mood.mixed(best.mood, 0.02) if mood is not None else best.mood;
+    self.mood = mood;
+    still = 1.0 if hero.resting or self.finds.talk.count("|") > 0 else 0.0;
+    self.calm += (still - self.calm) * 0.05;
+    self.glow.step(stage, hero, mood);
     stage.music("boss" if self.boss.awake() else best.music, 0.4);
     if self.land != best.key and not self.waiting and hero.run.grounded {
         self.land = best.key;
@@ -289,18 +223,38 @@ impl Nimbus.eye -> Perspective {
 }
 
 impl Nimbus.sun -> Sun {
-    sun = super.sun();
-    if len(self.light) == 8 {
-        (sun.elevation, sun.power, sun.sky, sun.fill) = (
-            self.light[0],
-            self.light[1],
-            self.light[2],
-            self.light[3],
-        );
-        (sun.red, sun.green, sun.blue) = (self.light[4], self.light[5], self.light[6]);
-        sun.haze = self.light[7];
+    return self.mood.sun if self.mood is not None else super.sun();
+}
+
+impl Nimbus.air(scene: Air) -> Air {
+    return self.mood.air if self.mood is not None else scene;
+}
+
+impl Nimbus.look -> Look {
+    (hero, mood) = (self.hero, self.mood);
+    if hero is None or mood is None {
+        return Look();
     }
-    return sun;
+    look = mood.look.mixed(mood.look, 0.0);
+    flash = self.glow.flash * mood.storm;
+    look.exposure *= 1.0 + 0.5 * flash;
+    if self.calm > 0.01 {
+        (x, y, z) = hero.run.at;
+        seen = self.eye();
+        look.focus = max(0.5, math.dist((seen.x, seen.y, seen.z), (x, y + 0.8, z)));
+        look.aperture = 0.09 * self.calm;
+        look.vignette = min(1.0, look.vignette + 0.18 * self.calm);
+        look.warmth = min(1.0, look.warmth + 0.06 * self.calm);
+    }
+    if hero.dashing > 0.0 or hero.slamming > 0.2 {
+        look.shutter = 0.9;
+    }
+    hurt = max(0.0, hero.safe - 0.7) / 0.6 if hero.shake > 0.0 else 0.0;
+    if hurt > 0.0 {
+        look.saturation *= 1.0 - 0.6 * min(1.0, hurt);
+        look.vignette = min(1.0, look.vignette + 0.35 * min(1.0, hurt));
+    }
+    return look;
 }
 
 impl Nimbus.aim -> tuple[str, float, float] {
@@ -357,6 +311,7 @@ impl Nimbus.hud(panel: Panel) {
         screen.talk = "Move to stand up|Press T to travel to another bench"
             if len(self.tale.benches) > 1
             else "Move to stand up";
+        screen.talk += f"|Press V for the picture: {self.tale.picture}";
     }
     screen.all_moons = sum(MOONS.values());
     screen.hint = "WASD run   Space jump   Click strike   C slam   Mouse looks"

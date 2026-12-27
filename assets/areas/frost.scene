@@ -1790,8 +1790,9 @@ name = "Lamp 1"
 at = [32.0, 34.0, 62.0]
 
 [entity.Light]
+shadow = true
 color = [0.45, 0.8, 1.0]
-power = 900.0
+power = 252.0
 reach = 36.0
 
 [[entity]]
@@ -1800,8 +1801,9 @@ name = "Lamp 2"
 at = [6.0, 30.0, 22.0]
 
 [entity.Light]
+shadow = true
 color = [0.45, 0.8, 1.0]
-power = 500.0
+power = 140.0
 reach = 20.0
 
 [[entity]]
@@ -1810,8 +1812,9 @@ name = "Lamp 3"
 at = [70.0, 30.0, 64.0]
 
 [entity.Light]
+shadow = true
 color = [0.45, 0.8, 1.0]
-power = 500.0
+power = 140.0
 reach = 20.0
 
 [[entity]]
@@ -1820,8 +1823,9 @@ name = "Lamp 4"
 at = [38.0, 71.0, 50.0]
 
 [entity.Light]
+shadow = true
 color = [0.7, 0.85, 1.0]
-power = 600.0
+power = 168.0
 reach = 20.0
 
 [[entity]]

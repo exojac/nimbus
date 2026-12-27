@@ -11,6 +11,14 @@ mesh = "crown"
 [entity.Body]
 
 [[entity]]
+id = "rim"
+name = "Rim"
+at = [0.0, 4.1, 0.0]
+
+[entity.Model]
+mesh = "rim"
+
+[[entity]]
 id = "bench-1"
 name = "Bench 1"
 at = [6.0, 60.0, -86.0]
@@ -280,3 +288,143 @@ density = 40.0
 seed = 4
 vary = 0.5
 sway = 0.7
+
+[[entity]]
+id = "jewel-1"
+name = "Jewel 1"
+at = [5.47, 5.6, 23.98]
+
+[entity.Light]
+color = [0.35, 0.75, 1.0]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-2"
+name = "Jewel 2"
+at = [15.34, 5.6, 19.23]
+
+[entity.Light]
+color = [1.0, 0.3, 0.5]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-3"
+name = "Jewel 3"
+at = [22.16, 5.6, 10.67]
+
+[entity.Light]
+color = [0.35, 0.75, 1.0]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-4"
+name = "Jewel 4"
+at = [24.60, 5.6, 0.00]
+
+[entity.Light]
+color = [1.0, 0.3, 0.5]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-5"
+name = "Jewel 5"
+at = [22.16, 5.6, -10.67]
+
+[entity.Light]
+color = [0.35, 0.75, 1.0]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-6"
+name = "Jewel 6"
+at = [15.34, 5.6, -19.23]
+
+[entity.Light]
+color = [1.0, 0.3, 0.5]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-7"
+name = "Jewel 7"
+at = [5.47, 5.6, -23.98]
+
+[entity.Light]
+color = [0.35, 0.75, 1.0]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-8"
+name = "Jewel 8"
+at = [-5.47, 5.6, -23.98]
+
+[entity.Light]
+color = [1.0, 0.3, 0.5]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-9"
+name = "Jewel 9"
+at = [-15.34, 5.6, -19.23]
+
+[entity.Light]
+color = [0.35, 0.75, 1.0]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-10"
+name = "Jewel 10"
+at = [-22.16, 5.6, -10.67]
+
+[entity.Light]
+color = [1.0, 0.3, 0.5]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-11"
+name = "Jewel 11"
+at = [-24.60, 5.6, -0.00]
+
+[entity.Light]
+color = [0.35, 0.75, 1.0]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-12"
+name = "Jewel 12"
+at = [-22.16, 5.6, 10.67]
+
+[entity.Light]
+color = [1.0, 0.3, 0.5]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-13"
+name = "Jewel 13"
+at = [-15.34, 5.6, 19.23]
+
+[entity.Light]
+color = [0.35, 0.75, 1.0]
+power = 70.0
+reach = 22.0
+
+[[entity]]
+id = "jewel-14"
+name = "Jewel 14"
+at = [-5.47, 5.6, 23.98]
+
+[entity.Light]
+color = [1.0, 0.3, 0.5]
+power = 70.0
+reach = 22.0
