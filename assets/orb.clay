@@ -6,4 +6,6 @@ form = "ball"
 at = [0.0, 0.0, 0.0]
 size = [0.6, 0.6, 0.6]
 color = "#ff5fa8"
+roughness = 0.3
+coat = 1.0
 glow = 2.2

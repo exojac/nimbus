@@ -7,6 +7,8 @@ form = "ball"
 at = [0.0, 0.5, 0.0]
 size = [0.95, 0.84, 0.9]
 color = "#8d5fd3"
+roughness = 0.9
+cloth = 0.9
 top = "#b48cf0"
 steep = 50.0
 
@@ -17,6 +19,8 @@ at = [-0.22, 0.84, 0.0]
 to = [-0.34, 1.12, 0.02]
 ends = [0.1, 0.02]
 color = "#ffe2b8"
+roughness = 0.4
+coat = 0.6
 blend = 0.05
 mirror = true
 
@@ -28,6 +32,8 @@ mirror = true
 at = [-0.22, 0.1, 0.06]
 size = [0.32, 0.22, 0.4]
 color = "#4f3480"
+roughness = 0.9
+cloth = 0.9
 
 [[shape]]
 name = "eye"
@@ -37,6 +43,8 @@ mirror = true
 at = [-0.17, 0.6, 0.38]
 size = [0.2, 0.22, 0.14]
 color = "#fffaf0"
+roughness = 0.2
+coat = 1.0
 
 [[shape]]
 name = "pupil"
@@ -46,7 +54,8 @@ mirror = true
 at = [-0.15, 0.59, 0.445]
 size = [0.09, 0.12, 0.05]
 color = "#24133f"
-roughness = 0.15
+coat = 1.0
+roughness = 0.2
 
 [[shape]]
 name = "brow"
@@ -57,3 +66,5 @@ at = [-0.29, 0.79, 0.35]
 to = [-0.07, 0.71, 0.45]
 ends = [0.035, 0.035]
 color = "#4f3480"
+roughness = 0.9
+cloth = 0.9

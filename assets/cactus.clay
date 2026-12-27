@@ -7,6 +7,8 @@ at = [0.0, -0.4, 0.0]
 to = [0.0, 3.6, 0.0]
 ends = [0.5, 0.42]
 color = "#3f9e68"
+roughness = 0.5
+skin = 0.5
 bumps = 0.05
 grain = 0.35
 
@@ -16,6 +18,8 @@ at = [0.0, 1.4, 0.0]
 to = [1.1, 1.6, 0.0]
 ends = [0.3, 0.3]
 color = "#3f9e68"
+roughness = 0.5
+skin = 0.5
 blend = 0.1
 
 [[shape]]
@@ -24,6 +28,8 @@ at = [1.1, 1.6, 0.0]
 to = [1.15, 2.8, 0.0]
 ends = [0.3, 0.26]
 color = "#3f9e68"
+roughness = 0.5
+skin = 0.5
 blend = 0.1
 
 [[shape]]
@@ -32,6 +38,8 @@ at = [0.0, 2.0, 0.0]
 to = [-1.0, 2.1, 0.0]
 ends = [0.26, 0.26]
 color = "#3f9e68"
+roughness = 0.5
+skin = 0.5
 blend = 0.1
 
 [[shape]]
@@ -40,6 +48,8 @@ at = [-1.0, 2.1, 0.0]
 to = [-1.05, 3.0, 0.0]
 ends = [0.26, 0.22]
 color = "#3f9e68"
+roughness = 0.5
+skin = 0.5
 blend = 0.1
 
 [[shape]]
@@ -47,4 +57,5 @@ form = "ball"
 at = [0.0, 4.05, 0.0]
 size = [0.6, 0.4, 0.6]
 color = "#ff6fa3"
+leaf = 0.8
 apart = true

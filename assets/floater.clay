@@ -6,6 +6,8 @@ form = "ball"
 at = [0.0, 0.75, 0.0]
 size = [0.95, 0.85, 0.95]
 color = "#e24f9c"
+roughness = 0.35
+skin = 0.9
 top = "#ff8fc4"
 steep = 55.0
 
@@ -14,6 +16,8 @@ form = "ring"
 at = [0.0, 0.5, 0.0]
 size = [0.95, 0.22, 0.95]
 color = "#ffd1e6"
+roughness = 0.35
+skin = 0.9
 blend = 0.05
 
 [[shape]]
@@ -22,6 +26,8 @@ at = [0.26, 0.45, 0.26]
 to = [0.34, -0.15, 0.34]
 ends = [0.07, 0.02]
 color = "#ffb0d8"
+roughness = 0.35
+skin = 0.9
 blend = 0.05
 glow = 0.3
 
@@ -31,6 +37,8 @@ at = [-0.26, 0.45, 0.26]
 to = [-0.34, -0.15, 0.34]
 ends = [0.07, 0.02]
 color = "#ffb0d8"
+roughness = 0.35
+skin = 0.9
 blend = 0.05
 glow = 0.3
 
@@ -40,6 +48,8 @@ at = [0.26, 0.45, -0.26]
 to = [0.34, -0.15, -0.34]
 ends = [0.07, 0.02]
 color = "#ffb0d8"
+roughness = 0.35
+skin = 0.9
 blend = 0.05
 glow = 0.3
 
@@ -49,6 +59,8 @@ at = [-0.26, 0.45, -0.26]
 to = [-0.34, -0.15, -0.34]
 ends = [0.07, 0.02]
 color = "#ffb0d8"
+roughness = 0.35
+skin = 0.9
 blend = 0.05
 glow = 0.3
 
@@ -57,6 +69,8 @@ form = "ball"
 at = [-0.18, 0.76, 0.4]
 size = [0.2, 0.26, 0.12]
 color = "#fff6fb"
+roughness = 0.2
+coat = 1.0
 apart = true
 mirror = true
 
@@ -65,5 +79,7 @@ form = "ball"
 at = [-0.17, 0.74, 0.455]
 size = [0.1, 0.15, 0.05]
 color = "#3b0b2c"
+roughness = 0.2
+coat = 1.0
 apart = true
 mirror = true

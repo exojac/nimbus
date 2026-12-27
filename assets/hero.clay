@@ -44,6 +44,8 @@ at = [0.0, 0.42, 0.0]
 to = [0.0, 0.7, 0.0]
 ends = [0.21, 0.13]
 color = "#2f6fd6"
+roughness = 0.9
+cloth = 0.8
 joint = "chest"
 
 [[shape]]
@@ -53,6 +55,8 @@ at = [-0.1, 0.34, 0.0]
 to = [-0.11, 0.12, 0.0]
 ends = [0.08, 0.07]
 color = "#28407e"
+roughness = 0.9
+cloth = 0.8
 blend = 0.04
 mirror = true
 joint = "leg_l"
@@ -65,6 +69,8 @@ mirror = true
 at = [-0.11, 0.08, 0.04]
 size = [0.19, 0.17, 0.28]
 color = "#ffb52e"
+roughness = 0.5
+coat = 0.9
 joint = "leg_l"
 
 [[shape]]
@@ -74,6 +80,8 @@ at = [-0.14, 0.68, 0.0]
 to = [-0.29, 0.5, 0.03]
 ends = [0.06, 0.055]
 color = "#2f6fd6"
+roughness = 0.9
+cloth = 0.8
 blend = 0.05
 mirror = true
 joint = "arm_l"
@@ -86,6 +94,8 @@ mirror = true
 at = [-0.32, 0.45, 0.04]
 size = [0.15, 0.15, 0.15]
 color = "#fff4e2"
+roughness = 0.9
+cloth = 0.5
 joint = "arm_l"
 
 [[shape]]
@@ -95,6 +105,8 @@ apart = true
 at = [0.0, 1.04, 0.0]
 size = [0.58, 0.52, 0.52]
 color = "#ffdcb0"
+roughness = 0.55
+skin = 0.8
 joint = "head"
 
 [[shape]]
@@ -104,6 +116,8 @@ apart = true
 at = [0.0, 0.79, 0.0]
 size = [0.36, 0.11, 0.36]
 color = "#ff5d4d"
+roughness = 0.9
+cloth = 1.0
 joint = "chest"
 
 [[shape]]
@@ -114,6 +128,8 @@ at = [0.0, 0.78, -0.17]
 to = [0.06, 0.52, -0.36]
 ends = [0.05, 0.075]
 color = "#ff5d4d"
+roughness = 0.9
+cloth = 1.0
 joint = "scarf"
 
 [[shape]]
@@ -122,7 +138,8 @@ form = "ball"
 at = [0.0, 1.2, -0.1]
 size = [0.68, 0.42, 0.56]
 color = "#ffffff"
-roughness = 0.9
+cloth = 0.7
+roughness = 0.95
 joint = "head"
 
 [[shape]]
@@ -131,7 +148,8 @@ form = "ball"
 at = [-0.27, 1.13, -0.08]
 size = [0.27, 0.32, 0.36]
 color = "#ffffff"
-roughness = 0.9
+cloth = 0.7
+roughness = 0.95
 blend = 0.05
 mirror = true
 joint = "head"
@@ -142,7 +160,8 @@ form = "ball"
 at = [0.0, 1.04, -0.25]
 size = [0.46, 0.32, 0.22]
 color = "#eaf2ff"
-roughness = 0.9
+cloth = 0.7
+roughness = 0.95
 blend = 0.05
 joint = "head"
 
@@ -152,7 +171,8 @@ form = "ball"
 at = [-0.12, 1.27, 0.15]
 size = [0.27, 0.19, 0.2]
 color = "#ffffff"
-roughness = 0.9
+cloth = 0.7
+roughness = 0.95
 blend = 0.04
 mirror = true
 joint = "head"
@@ -163,7 +183,8 @@ form = "ball"
 at = [0.13, 1.35, -0.1]
 size = [0.4, 0.27, 0.36]
 color = "#ffffff"
-roughness = 0.9
+cloth = 0.7
+roughness = 0.95
 blend = 0.06
 joint = "leaf"
 
@@ -173,7 +194,8 @@ form = "ball"
 at = [-0.15, 1.34, -0.12]
 size = [0.34, 0.24, 0.32]
 color = "#ffffff"
-roughness = 0.9
+cloth = 0.7
+roughness = 0.95
 blend = 0.05
 joint = "leaf"
 
@@ -187,6 +209,8 @@ size = [0.13, 0.13, 0.05]
 points = 5
 round = 0.01
 color = "#ffd84a"
+roughness = 0.24
+metal = 1.0
 glow = 0.4
 joint = "chest"
 
@@ -198,6 +222,8 @@ at = [0.33, 0.45, -0.06]
 to = [0.33, 0.45, 0.16]
 ends = [0.035, 0.045]
 color = "#28407e"
+roughness = 0.3
+coat = 1.0
 joint = "arm_r"
 
 [[shape]]
@@ -208,7 +234,7 @@ at = [0.33, 0.45, 0.16]
 to = [0.33, 0.6, 0.5]
 ends = [0.055, 0.06]
 color = "#ffe15a"
-glow = 1.3
+glow = 2.6
 joint = "arm_r"
 
 [[shape]]
@@ -219,7 +245,7 @@ at = [0.33, 0.6, 0.5]
 to = [0.33, 0.47, 0.56]
 ends = [0.06, 0.06]
 color = "#ffe15a"
-glow = 1.3
+glow = 2.6
 joint = "arm_r"
 
 [[shape]]
@@ -230,7 +256,7 @@ at = [0.33, 0.47, 0.56]
 to = [0.33, 0.62, 1.0]
 ends = [0.06, 0.012]
 color = "#fff0a0"
-glow = 1.6
+glow = 3.4
 joint = "arm_r"
 
 [[shape]]
@@ -241,7 +267,8 @@ mirror = true
 at = [-0.1, 1.04, 0.24]
 size = [0.07, 0.13, 0.045]
 color = "#2a1c18"
-roughness = 0.12
+coat = 1.0
+roughness = 0.3
 joint = "head"
 
 [[shape]]
@@ -263,6 +290,8 @@ mirror = true
 at = [-0.17, 0.96, 0.2]
 size = [0.09, 0.055, 0.04]
 color = "#ff9d86"
+roughness = 0.55
+skin = 0.8
 joint = "head"
 
 [[clip]]

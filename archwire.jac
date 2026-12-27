@@ -1,9 +1,9 @@
 graph layers {
     """What is known of the world and the player: what is there, and what was earned."""
-    layer lore { parts | tale; }
+    layer lore { parts | tale | lands; }
 
     """Everyone and everything that moves by the rules: hero, creatures, boss, finds."""
-    layer cast { hero | orbs | foes | boss | finds; }
+    layer cast { hero | orbs | foes | boss | finds | glow; }
 
     rules | screen | main | trial | page;
 }
@@ -42,9 +42,14 @@ graph import {
     tale ++> foes { STEP, LIGHT }
     tale ++> finds { Tale, STEP, LIGHT }
     tale ++> screen { Tale, LIGHT }
-    tale ++> rules { Tale, STEP }
+    tale ++> rules { Tale, STEP, PICTURES }
+    tale ++> glow { STEP }
+    lands ++> glow { Mood }
+    lands ++> rules { Mood, nearest }
     hero ++> orbs | foes | boss | finds { Hero, Blow }
     hero ++> screen | rules { Hero }
+    hero ++> glow { Hero }
+    glow ++> rules { Glow }
     orbs ++> foes | boss | rules { Orbs }
     foes ++> finds | rules { Foes }
     boss ++> rules { Boss }
