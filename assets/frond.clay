@@ -2,8 +2,9 @@ format = 1
 
 [[shape]]
 form = "tuft"
-size = [0.7, 0.26, 0.7]
-blades = 9
-color = "#7fb9d6"
-leaf = 0.85
-top = "#f2fbff"
+size = [1.1, 0.34, 1.1]
+blades = 54
+color = "#6f97a8"
+leaf = 0.7
+top = "#eef7fb"
+roughness = 0.6

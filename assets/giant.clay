@@ -7,6 +7,7 @@ at = [0.0, -3.0, 0.0]
 to = [1.5, 17.0, 1.0]
 ends = [3.6, 2.0]
 color = "#8a5a35"
+texture = "bark"
 vary = 0.14
 grain = 1.5
 
@@ -16,6 +17,7 @@ at = [0.0, 1.5, 0.0]
 to = [7.5, -1.8, 1.5]
 ends = [1.8, 0.6]
 color = "#8a5a35"
+texture = "bark"
 blend = 1.2
 
 [[shape]]
@@ -24,6 +26,7 @@ at = [0.0, 1.5, 0.0]
 to = [-6.0, -1.8, 4.5]
 ends = [1.8, 0.6]
 color = "#8a5a35"
+texture = "bark"
 blend = 1.2
 
 [[shape]]
@@ -32,6 +35,7 @@ at = [0.0, 1.5, 0.0]
 to = [-2.25, -1.8, -7.5]
 ends = [1.8, 0.6]
 color = "#8a5a35"
+texture = "bark"
 blend = 1.2
 
 [[shape]]
@@ -40,6 +44,7 @@ at = [0.0, 1.5, 0.0]
 to = [3.75, -1.8, 6.75]
 ends = [1.8, 0.6]
 color = "#8a5a35"
+texture = "bark"
 blend = 1.2
 
 [[shape]]
@@ -48,6 +53,7 @@ at = [1.0, 11.0, 1.0]
 to = [10.0, 15.0, -4.0]
 ends = [1.2, 0.8]
 color = "#8a5a35"
+texture = "bark"
 blend = 1.0
 
 [[shape]]
@@ -56,6 +62,7 @@ at = [1.0, 9.0, 1.0]
 to = [-9.0, 13.5, 4.0]
 ends = [1.2, 0.8]
 color = "#8a5a35"
+texture = "bark"
 blend = 1.0
 
 [[shape]]
@@ -63,6 +70,8 @@ form = "ball"
 at = [2.0, 21.0, 1.0]
 size = [21.0, 10.0, 21.0]
 color = "#2f9450"
+top_texture = "leaves"
+texture = "leaves"
 leaf = 0.65
 top = "#93dc5c"
 steep = 58.0
@@ -75,6 +84,8 @@ form = "ball"
 at = [11.0, 16.5, -5.0]
 size = [13.0, 6.0, 13.0]
 color = "#2f9450"
+top_texture = "leaves"
+texture = "leaves"
 leaf = 0.65
 top = "#93dc5c"
 steep = 58.0
@@ -87,6 +98,8 @@ form = "ball"
 at = [-10.0, 15.5, 5.0]
 size = [13.0, 6.0, 13.0]
 color = "#2f9450"
+top_texture = "leaves"
+texture = "leaves"
 leaf = 0.65
 top = "#93dc5c"
 steep = 58.0
@@ -99,6 +112,8 @@ form = "ball"
 at = [4.0, 26.0, 2.0]
 size = [12.0, 6.0, 12.0]
 color = "#2f9450"
+top_texture = "leaves"
+texture = "leaves"
 leaf = 0.65
 top = "#93dc5c"
 steep = 58.0
