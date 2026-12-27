@@ -6,6 +6,7 @@ form = "ball"
 at = [0.0, 0.0, 0.0]
 size = [1.25, 1.25, 0.5]
 color = "#ffd23f"
+texture = "metal"
 metal = 0.6
 glow = 0.55
 roughness = 0.22

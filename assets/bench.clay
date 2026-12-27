@@ -8,6 +8,7 @@ at = [0.0, 0.5, 0.0]
 size = [1.7, 0.14, 0.55]
 round = 0.06
 color = "#a8693d"
+texture = "wood"
 roughness = 0.55
 coat = 0.7
 
@@ -19,6 +20,7 @@ turn = [0.0, -8.0, 0.0]
 size = [1.7, 0.4, 0.1]
 round = 0.05
 color = "#a8693d"
+texture = "wood"
 roughness = 0.55
 coat = 0.7
 
@@ -29,6 +31,7 @@ at = [-0.68, 0.45, -0.16]
 size = [0.13, 1.0, 0.13]
 round = 0.04
 color = "#5f4a5e"
+texture = "metal"
 roughness = 0.45
 coat = 0.5
 mirror = true
@@ -40,6 +43,7 @@ at = [1.15, 0.0, -0.2]
 to = [1.15, 1.9, -0.2]
 ends = [0.07, 0.05]
 color = "#5f4a5e"
+texture = "metal"
 roughness = 0.45
 coat = 0.5
 

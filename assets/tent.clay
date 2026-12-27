@@ -6,6 +6,8 @@ form = "drum"
 at = [0.0, 1.6, 0.0]
 size = [5.0, 3.4, 5.0]
 color = "#d9483b"
+wrap = 0.9
+texture = "cloth"
 roughness = 0.9
 cloth = 1.0
 tip = 0.05
@@ -16,6 +18,8 @@ form = "drum"
 at = [0.0, 1.62, 0.0]
 size = [5.05, 3.4, 1.0]
 color = "#fff0d2"
+wrap = 0.9
+texture = "cloth"
 roughness = 0.9
 cloth = 1.0
 tip = 0.05
@@ -35,6 +39,7 @@ at = [0.0, 3.2, 0.0]
 to = [0.0, 4.2, 0.0]
 ends = [0.06, 0.05]
 color = "#7c4a2c"
+texture = "wood"
 
 [[shape]]
 form = "star"
