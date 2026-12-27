@@ -1,0 +1,88 @@
+format = 1
+detail = 0.16
+
+[[shape]]
+form = "box"
+at = [0.0, -0.3, -1.6]
+size = [4.4, 0.5, 6.8]
+color = "#a8693d"
+round = 0.1
+
+[[shape]]
+form = "box"
+at = [-0.15, -0.04, -4.5]
+size = [4.5, 0.16, 0.8]
+color = "#bb7d48"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, -3.5]
+size = [4.5, 0.16, 0.8]
+color = "#c98a52"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.15, -0.04, -2.5]
+size = [4.5, 0.16, 0.8]
+color = "#bb7d48"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [-0.15, -0.04, -1.5]
+size = [4.5, 0.16, 0.8]
+color = "#c98a52"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, -0.5]
+size = [4.5, 0.16, 0.8]
+color = "#bb7d48"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.15, -0.04, 0.5]
+size = [4.5, 0.16, 0.8]
+color = "#c98a52"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [-0.15, -0.04, 1.5]
+size = [4.5, 0.16, 0.8]
+color = "#bb7d48"
+round = 0.05
+
+[[shape]]
+form = "limb"
+at = [-1.9, 0.1, -4.5]
+to = [-1.9, 1.15, -4.5]
+ends = [0.13, 0.11]
+color = "#7c4a2c"
+mirror = true
+
+[[shape]]
+form = "limb"
+at = [-1.9, 0.1, 1.0]
+to = [-2.1, 0.9, 1.2]
+ends = [0.13, 0.11]
+color = "#7c4a2c"
+mirror = true
+
+[[shape]]
+form = "box"
+at = [1.2, -0.2, 2.2]
+size = [0.7, 0.16, 1.8]
+color = "#c98a52"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [-1.0, -0.25, 2.0]
+size = [0.7, 0.16, 1.4]
+color = "#c98a52"
+round = 0.05

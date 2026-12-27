@@ -1,0 +1,13 @@
+[project]
+name = "Nimbus"
+
+[spaces.web]
+files = ["world.scene", "assets"]
+exclude = ["*.blend", "*.blend[0-9]", "*.fbx", "*.obj", "*.mtl"]
+
+[spaces.page.ui]
+plugin = "dom"
+
+[spaces.page.document]
+title = "Nimbus"
+lang = "en"

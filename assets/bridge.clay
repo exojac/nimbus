@@ -1,0 +1,111 @@
+format = 1
+detail = 0.16
+
+[[shape]]
+form = "box"
+at = [0.0, -0.3, 0.0]
+size = [4.4, 0.5, 10.0]
+color = "#a8693d"
+round = 0.1
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, -4.5]
+size = [4.5, 0.16, 0.8]
+color = "#bb7d48"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, -3.5]
+size = [4.5, 0.16, 0.8]
+color = "#c98a52"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, -2.5]
+size = [4.5, 0.16, 0.8]
+color = "#bb7d48"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, -1.5]
+size = [4.5, 0.16, 0.8]
+color = "#c98a52"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, -0.5]
+size = [4.5, 0.16, 0.8]
+color = "#bb7d48"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, 0.5]
+size = [4.5, 0.16, 0.8]
+color = "#c98a52"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, 1.5]
+size = [4.5, 0.16, 0.8]
+color = "#bb7d48"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, 2.5]
+size = [4.5, 0.16, 0.8]
+color = "#c98a52"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, 3.5]
+size = [4.5, 0.16, 0.8]
+color = "#bb7d48"
+round = 0.05
+
+[[shape]]
+form = "box"
+at = [0.0, -0.04, 4.5]
+size = [4.5, 0.16, 0.8]
+color = "#c98a52"
+round = 0.05
+
+[[shape]]
+form = "limb"
+at = [-1.9, 0.1, -4.5]
+to = [-1.9, 1.15, -4.5]
+ends = [0.13, 0.11]
+color = "#7c4a2c"
+mirror = true
+
+[[shape]]
+form = "limb"
+at = [-1.9, 0.1, 0.0]
+to = [-1.9, 1.15, 0.0]
+ends = [0.13, 0.11]
+color = "#7c4a2c"
+mirror = true
+
+[[shape]]
+form = "limb"
+at = [-1.9, 0.1, 4.5]
+to = [-1.9, 1.15, 4.5]
+ends = [0.13, 0.11]
+color = "#7c4a2c"
+mirror = true
+
+[[shape]]
+form = "limb"
+at = [-1.9, 1.05, -4.9]
+to = [-1.9, 1.05, 4.9]
+ends = [0.08, 0.08]
+color = "#e8d6b0"
+mirror = true

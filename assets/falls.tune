@@ -1,0 +1,9 @@
+format = 1
+tempo = 60
+echo = 0
+
+[[voice]]
+wave = "noise"
+volume = 0.5
+bright = 2400
+notes = "x:12"

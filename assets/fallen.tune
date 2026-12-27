@@ -1,0 +1,13 @@
+format = 1
+tempo = 90
+echo = 0.4
+
+[[voice]]
+wave = "flute"
+volume = 0.4
+notes = "eb5:0.5 d5:0.5 c5:0.5 g4:2"
+
+[[voice]]
+wave = "pad"
+volume = 0.35
+notes = "c3+eb3+g3:3.5"

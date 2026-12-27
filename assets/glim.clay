@@ -1,0 +1,10 @@
+format = 1
+detail = 0.05
+
+[[shape]]
+form = "star"
+size = [0.44, 0.44, 0.18]
+points = 4
+round = 0.04
+color = "#8fe9ff"
+glow = 1.2

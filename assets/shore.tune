@@ -1,0 +1,19 @@
+# Waves that swell and fall away, and a bird now and then. `>` slides from one note to another.
+format = 1
+tempo = 60
+echo = 0
+
+[[voice]]
+name = "surf"
+wave = "noise"
+volume = 0.5
+bright = 900
+sway = 7
+notes = "x:28"
+
+[[voice]]
+name = "bird"
+wave = "sine"
+volume = 0.05
+echo = 0.4
+notes = ".:9 e7>a7:0.12 .:0.1 e7>a7:0.12 .:0.1 g7>d7:0.2 .:18.36"

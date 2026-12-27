@@ -1,0 +1,18 @@
+format = 1
+tempo = 132
+echo = 0.4
+
+[[voice]]
+wave = "bell"
+volume = 0.45
+notes = "c5:0.5 e5:0.5 g5:0.5 c6:1 g5:0.5 c6:0.5 e6:3"
+
+[[voice]]
+wave = "pad"
+volume = 0.35
+notes = "c3+g3+e4:3 | f3+c4+a4:1 c3+g3+e4+c5:3"
+
+[[voice]]
+wave = "pluck"
+volume = 0.4
+notes = ".:3 c4:0.25 e4:0.25 g4:0.25 c5:0.25 e5:0.25 g5:0.25 c6:2"

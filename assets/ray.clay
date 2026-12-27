@@ -1,0 +1,28 @@
+format = 1
+detail = 0.2
+
+[[shape]]
+form = "limb"
+at = [0.0, 0.0, 0.0]
+to = [0.5, 8.0, 0.0]
+ends = [0.35, 0.3]
+color = "#fff4b8"
+glow = 3.0
+
+[[shape]]
+form = "limb"
+at = [0.5, 8.0, 0.0]
+to = [-0.6, 9.0, 0.0]
+ends = [0.3, 0.3]
+color = "#fff4b8"
+glow = 3.0
+blend = 0.1
+
+[[shape]]
+form = "limb"
+at = [-0.6, 9.0, 0.0]
+to = [0.2, 26.0, 0.0]
+ends = [0.3, 0.4]
+color = "#fff4b8"
+glow = 3.0
+blend = 0.1

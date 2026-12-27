@@ -1,0 +1,1155 @@
+format = 1
+
+[[entity]]
+id = "sea"
+name = "Sea"
+at = [0.0, 0.0, 0.0]
+size = [4000.0, 1.0, 4000.0]
+
+[entity.Water]
+color = [0.02, 0.2, 0.34]
+clear = 7.0
+waves = 0.35
+foam = 0.7
+
+[[entity]]
+id = "sky-day"
+name = "Sky, day"
+at = [-30.0, -150.0, -20.0]
+
+[entity.Instance]
+scene = "areas/sky_day"
+reach = 290.0
+
+[[entity]]
+id = "sky-gold"
+name = "Sky, gold"
+at = [430.0, 0.0, 0.0]
+
+[entity.Instance]
+scene = "areas/sky_gold"
+reach = 215.0
+
+[[entity]]
+id = "sky-frost"
+name = "Sky, frost"
+at = [0.0, 0.0, 430.0]
+
+[entity.Instance]
+scene = "areas/sky_frost"
+reach = 215.0
+
+[[entity]]
+id = "sky-gloom"
+name = "Sky, gloom"
+at = [-430.0, 0.0, 0.0]
+
+[entity.Instance]
+scene = "areas/sky_gloom"
+reach = 160.0
+
+[[entity]]
+id = "sky-storm"
+name = "Sky, storm"
+at = [120.0, 150.0, 130.0]
+
+[entity.Instance]
+scene = "areas/sky_storm"
+reach = 125.0
+
+[[entity]]
+id = "hero"
+name = "Hero"
+at = [0.0, 14.0, -108.0]
+
+[entity.Model]
+mesh = "hero"
+
+[entity.Animator]
+moves = "hero"
+
+[[entity]]
+id = "vale"
+name = "Vale"
+at = [0.0, 0.0, 0.0]
+
+[entity.Instance]
+scene = "areas/vale"
+reach = 310.0
+far = "vale-far"
+
+[[entity]]
+id = "dunes"
+name = "Dunes"
+at = [430.0, 0.0, 0.0]
+
+[entity.Instance]
+scene = "areas/dunes"
+reach = 310.0
+far = "dunes-far"
+
+[[entity]]
+id = "frost"
+name = "Frost"
+at = [0.0, 0.0, 430.0]
+
+[entity.Instance]
+scene = "areas/frost"
+reach = 310.0
+far = "frost-far"
+
+[[entity]]
+id = "gloom"
+name = "Gloom"
+at = [-430.0, 0.0, 0.0]
+
+[entity.Instance]
+scene = "areas/gloom"
+reach = 310.0
+far = "gloom-far"
+
+[[entity]]
+id = "crown"
+name = "Storm Crown"
+at = [120.0, 120.0, 130.0]
+
+[entity.Instance]
+scene = "areas/crown"
+reach = 420.0
+far = "crown-far"
+
+[[entity]]
+id = "east-1"
+name = "East 1"
+at = [195.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "east-2"
+name = "East 2"
+at = [190.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-3"
+name = "East 3"
+at = [185.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "east-4"
+name = "East 4"
+at = [180.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-5"
+name = "East 5"
+at = [175.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "east-6"
+name = "East 6"
+at = [170.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-7"
+name = "East 7"
+at = [165.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "east-8"
+name = "East 8"
+at = [160.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-9"
+name = "East 9"
+at = [155.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "east-10"
+name = "East 10"
+at = [150.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-11"
+name = "East 11"
+at = [205.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge_end"
+
+[entity.Body]
+
+[[entity]]
+id = "east-12"
+name = "East 12"
+at = [218.8, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge_end"
+
+[entity.Body]
+
+[[entity]]
+id = "east-13"
+name = "East 13"
+at = [200.2, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-14"
+name = "East 14"
+at = [223.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-15"
+name = "East 15"
+at = [228.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "east-16"
+name = "East 16"
+at = [223.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-17"
+name = "East 17"
+at = [238.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "east-18"
+name = "East 18"
+at = [233.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-19"
+name = "East 19"
+at = [248.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "east-20"
+name = "East 20"
+at = [243.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-21"
+name = "East 21"
+at = [258.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "east-22"
+name = "East 22"
+at = [253.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-23"
+name = "East 23"
+at = [268.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "east-24"
+name = "East 24"
+at = [263.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "east-25"
+name = "East 25"
+at = [278.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "east-26"
+name = "East 26"
+at = [273.8, 10.0, 0.0]
+turn = [90.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-1"
+name = "North 1"
+at = [0.0, 10.0, 163.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-2"
+name = "North 2"
+at = [0.0, 10.0, 158.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-3"
+name = "North 3"
+at = [0.0, 10.0, 173.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-4"
+name = "North 4"
+at = [0.0, 10.0, 168.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-5"
+name = "North 5"
+at = [0.0, 10.0, 183.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-6"
+name = "North 6"
+at = [0.0, 10.0, 178.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-7"
+name = "North 7"
+at = [0.0, 10.0, 193.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-8"
+name = "North 8"
+at = [0.0, 10.0, 188.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-9"
+name = "North 9"
+at = [0.0, 10.0, 203.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-10"
+name = "North 10"
+at = [0.0, 10.0, 198.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-11"
+name = "North 11"
+at = [0.0, 10.0, 213.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-12"
+name = "North 12"
+at = [0.0, 10.0, 208.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-13"
+name = "North 13"
+at = [0.0, 10.0, 223.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-14"
+name = "North 14"
+at = [0.0, 10.0, 218.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-15"
+name = "North 15"
+at = [0.0, 10.0, 233.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-16"
+name = "North 16"
+at = [0.0, 10.0, 228.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-17"
+name = "North 17"
+at = [0.0, 10.0, 243.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-18"
+name = "North 18"
+at = [0.0, 10.0, 238.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-19"
+name = "North 19"
+at = [0.0, 10.0, 253.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-20"
+name = "North 20"
+at = [0.0, 10.0, 248.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-21"
+name = "North 21"
+at = [0.0, 10.0, 263.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-22"
+name = "North 22"
+at = [0.0, 10.0, 258.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-23"
+name = "North 23"
+at = [0.0, 10.0, 273.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-24"
+name = "North 24"
+at = [0.0, 10.0, 268.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "north-25"
+name = "North 25"
+at = [0.0, 10.0, 283.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "north-26"
+name = "North 26"
+at = [0.0, 10.0, 278.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-1"
+name = "West 1"
+at = [-195.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "west-2"
+name = "West 2"
+at = [-190.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-3"
+name = "West 3"
+at = [-185.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "west-4"
+name = "West 4"
+at = [-180.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-5"
+name = "West 5"
+at = [-175.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "west-6"
+name = "West 6"
+at = [-170.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-7"
+name = "West 7"
+at = [-165.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "west-8"
+name = "West 8"
+at = [-160.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-9"
+name = "West 9"
+at = [-155.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "west-10"
+name = "West 10"
+at = [-150.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-11"
+name = "West 11"
+at = [-205.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge_end"
+
+[entity.Body]
+
+[[entity]]
+id = "west-12"
+name = "West 12"
+at = [-224.6, 10.0, 0.0]
+turn = [450.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge_end"
+
+[entity.Body]
+
+[[entity]]
+id = "west-13"
+name = "West 13"
+at = [-200.2, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-14"
+name = "West 14"
+at = [-229.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-15"
+name = "West 15"
+at = [-234.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "west-16"
+name = "West 16"
+at = [-229.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-17"
+name = "West 17"
+at = [-244.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "west-18"
+name = "West 18"
+at = [-239.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-19"
+name = "West 19"
+at = [-254.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "west-20"
+name = "West 20"
+at = [-249.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-21"
+name = "West 21"
+at = [-264.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "west-22"
+name = "West 22"
+at = [-259.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-23"
+name = "West 23"
+at = [-274.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "west-24"
+name = "West 24"
+at = [-269.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "west-25"
+name = "West 25"
+at = [-284.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bridge"
+
+[entity.Body]
+
+[[entity]]
+id = "west-26"
+name = "West 26"
+at = [-279.6, 10.0, 0.0]
+turn = [270.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pier"
+
+[entity.Body]
+
+[[entity]]
+id = "cloud-1"
+name = "Cloud 1"
+at = [-160.0, 95.0, -40.0]
+turn = [0.0, 0.0, 0.0]
+size = [1.3, 1.3, 1.3]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, -160.0, 95.0, -40.0, 0.0, 0.0, 0.0, 1.3, 1.3, 1.3, 90.0, -110.0, 99.0, -28.0, 0.0, 0.0, 0.0, 1.3, 1.3, 1.3, 180.0, -160.0, 95.0, -40.0, 0.0, 0.0, 0.0, 1.3, 1.3, 1.3]
+loop = true
+
+[[entity]]
+id = "cloud-2"
+name = "Cloud 2"
+at = [190.0, 110.0, -120.0]
+turn = [37.0, 0.0, 0.0]
+size = [1.6, 1.6, 1.6]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, 190.0, 110.0, -120.0, 37.0, 0.0, 0.0, 1.6, 1.6, 1.6, 90.0, 240.0, 114.0, -108.0, 37.0, 0.0, 0.0, 1.6, 1.6, 1.6, 180.0, 190.0, 110.0, -120.0, 37.0, 0.0, 0.0, 1.6, 1.6, 1.6]
+loop = true
+
+[[entity]]
+id = "cloud-3"
+name = "Cloud 3"
+at = [-60.0, 130.0, 220.0]
+turn = [74.0, 0.0, 0.0]
+size = [1.9, 1.9, 1.9]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, -60.0, 130.0, 220.0, 74.0, 0.0, 0.0, 1.9, 1.9, 1.9, 90.0, -10.0, 134.0, 232.0, 74.0, 0.0, 0.0, 1.9, 1.9, 1.9, 180.0, -60.0, 130.0, 220.0, 74.0, 0.0, 0.0, 1.9, 1.9, 1.9]
+loop = true
+
+[[entity]]
+id = "cloud-4"
+name = "Cloud 4"
+at = [260.0, 100.0, 160.0]
+turn = [111.0, 0.0, 0.0]
+size = [1.4, 1.4, 1.4]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, 260.0, 100.0, 160.0, 111.0, 0.0, 0.0, 1.4, 1.4, 1.4, 90.0, 310.0, 104.0, 172.0, 111.0, 0.0, 0.0, 1.4, 1.4, 1.4, 180.0, 260.0, 100.0, 160.0, 111.0, 0.0, 0.0, 1.4, 1.4, 1.4]
+loop = true
+
+[[entity]]
+id = "cloud-5"
+name = "Cloud 5"
+at = [-260.0, 120.0, 140.0]
+turn = [148.0, 0.0, 0.0]
+size = [1.7, 1.7, 1.7]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, -260.0, 120.0, 140.0, 148.0, 0.0, 0.0, 1.7, 1.7, 1.7, 90.0, -210.0, 124.0, 152.0, 148.0, 0.0, 0.0, 1.7, 1.7, 1.7, 180.0, -260.0, 120.0, 140.0, 148.0, 0.0, 0.0, 1.7, 1.7, 1.7]
+loop = true
+
+[[entity]]
+id = "cloud-6"
+name = "Cloud 6"
+at = [40.0, 120.0, -260.0]
+turn = [185.0, 0.0, 0.0]
+size = [1.8, 1.8, 1.8]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, 40.0, 120.0, -260.0, 185.0, 0.0, 0.0, 1.8, 1.8, 1.8, 90.0, 90.0, 124.0, -248.0, 185.0, 0.0, 0.0, 1.8, 1.8, 1.8, 180.0, 40.0, 120.0, -260.0, 185.0, 0.0, 0.0, 1.8, 1.8, 1.8]
+loop = true
+
+[[entity]]
+id = "cloud-7"
+name = "Cloud 7"
+at = [-220.0, 100.0, -240.0]
+turn = [222.0, 0.0, 0.0]
+size = [1.5, 1.5, 1.5]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, -220.0, 100.0, -240.0, 222.0, 0.0, 0.0, 1.5, 1.5, 1.5, 90.0, -170.0, 104.0, -228.0, 222.0, 0.0, 0.0, 1.5, 1.5, 1.5, 180.0, -220.0, 100.0, -240.0, 222.0, 0.0, 0.0, 1.5, 1.5, 1.5]
+loop = true
+
+[[entity]]
+id = "cloud-8"
+name = "Cloud 8"
+at = [320.0, 130.0, -220.0]
+turn = [259.0, 0.0, 0.0]
+size = [2.1, 2.1, 2.1]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, 320.0, 130.0, -220.0, 259.0, 0.0, 0.0, 2.1, 2.1, 2.1, 90.0, 370.0, 134.0, -208.0, 259.0, 0.0, 0.0, 2.1, 2.1, 2.1, 180.0, 320.0, 130.0, -220.0, 259.0, 0.0, 0.0, 2.1, 2.1, 2.1]
+loop = true
+
+[[entity]]
+id = "cloud-9"
+name = "Cloud 9"
+at = [150.0, 90.0, 330.0]
+turn = [296.0, 0.0, 0.0]
+size = [1.4, 1.4, 1.4]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, 150.0, 90.0, 330.0, 296.0, 0.0, 0.0, 1.4, 1.4, 1.4, 90.0, 200.0, 94.0, 342.0, 296.0, 0.0, 0.0, 1.4, 1.4, 1.4, 180.0, 150.0, 90.0, 330.0, 296.0, 0.0, 0.0, 1.4, 1.4, 1.4]
+loop = true
+
+[[entity]]
+id = "cloud-10"
+name = "Cloud 10"
+at = [-330.0, 110.0, -120.0]
+turn = [333.0, 0.0, 0.0]
+size = [1.6, 1.6, 1.6]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, -330.0, 110.0, -120.0, 333.0, 0.0, 0.0, 1.6, 1.6, 1.6, 90.0, -280.0, 114.0, -108.0, 333.0, 0.0, 0.0, 1.6, 1.6, 1.6, 180.0, -330.0, 110.0, -120.0, 333.0, 0.0, 0.0, 1.6, 1.6, 1.6]
+loop = true
+
+[[entity]]
+id = "cloud-11"
+name = "Cloud 11"
+at = [560.0, 120.0, 150.0]
+turn = [370.0, 0.0, 0.0]
+size = [2.0, 2.0, 2.0]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, 560.0, 120.0, 150.0, 370.0, 0.0, 0.0, 2.0, 2.0, 2.0, 90.0, 610.0, 124.0, 162.0, 370.0, 0.0, 0.0, 2.0, 2.0, 2.0, 180.0, 560.0, 120.0, 150.0, 370.0, 0.0, 0.0, 2.0, 2.0, 2.0]
+loop = true
+
+[[entity]]
+id = "cloud-12"
+name = "Cloud 12"
+at = [-150.0, 120.0, 560.0]
+turn = [407.0, 0.0, 0.0]
+size = [2.0, 2.0, 2.0]
+
+[entity.Model]
+mesh = "cloud"
+
+[entity.Sequence]
+keys = [0.0, -150.0, 120.0, 560.0, 407.0, 0.0, 0.0, 2.0, 2.0, 2.0, 90.0, -100.0, 124.0, 572.0, 407.0, 0.0, 0.0, 2.0, 2.0, 2.0, 180.0, -150.0, 120.0, 560.0, 407.0, 0.0, 0.0, 2.0, 2.0, 2.0]
+loop = true
+
+[[entity]]
+id = "ferry"
+name = "Cloud ferry"
+at = [0.0, 11.75, -1.0]
+
+[entity.Model]
+mesh = "raft"
+
+[entity.Body]

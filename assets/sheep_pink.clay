@@ -1,0 +1,74 @@
+format = 1
+detail = 0.05
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.75, 0.0]
+size = [1.25, 0.95, 1.5]
+color = "#ff9ccb"
+roughness = 0.95
+bumps = 0.07
+grain = 0.35
+
+[[shape]]
+form = "ball"
+at = [-0.35, 1.05, -0.2]
+size = [0.7, 0.6, 0.7]
+color = "#ff9ccb"
+blend = 0.08
+mirror = true
+roughness = 0.95
+
+[[shape]]
+form = "ball"
+at = [0.0, 1.1, 0.75]
+size = [0.55, 0.6, 0.5]
+color = "#ffe3c2"
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.0, 1.36, 0.66]
+size = [0.6, 0.34, 0.45]
+color = "#ff9ccb"
+apart = true
+
+[[shape]]
+form = "ball"
+at = [-0.38, 1.12, 0.7]
+size = [0.3, 0.12, 0.18]
+color = "#ffe3c2"
+apart = true
+mirror = true
+
+[[shape]]
+form = "ball"
+at = [-0.13, 1.13, 0.98]
+size = [0.08, 0.14, 0.05]
+color = "#2a1c18"
+apart = true
+mirror = true
+
+[[shape]]
+form = "limb"
+at = [-0.3, 0.4, -0.4]
+to = [-0.3, 0.05, -0.4]
+ends = [0.1, 0.11]
+color = "#8a4a6e"
+mirror = true
+
+[[shape]]
+form = "limb"
+at = [-0.3, 0.4, 0.4]
+to = [-0.3, 0.05, 0.4]
+ends = [0.1, 0.11]
+color = "#8a4a6e"
+mirror = true
+
+[[shape]]
+form = "ring"
+at = [0.0, 0.86, 0.62]
+size = [0.55, 0.12, 0.4]
+color = "#ffcf3f"
+apart = true
+turn = [0.0, 60.0, 0.0]

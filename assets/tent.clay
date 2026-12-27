@@ -1,0 +1,43 @@
+format = 1
+detail = 0.2
+
+[[shape]]
+form = "drum"
+at = [0.0, 1.6, 0.0]
+size = [5.0, 3.4, 5.0]
+color = "#d9483b"
+tip = 0.05
+round = 0.1
+
+[[shape]]
+form = "drum"
+at = [0.0, 1.62, 0.0]
+size = [5.05, 3.4, 1.0]
+color = "#fff0d2"
+tip = 0.05
+round = 0.1
+
+[[shape]]
+form = "box"
+at = [0.0, 0.8, 2.4]
+size = [1.4, 2.4, 1.6]
+color = "#5a2b30"
+cut = true
+blend = 0.05
+
+[[shape]]
+form = "limb"
+at = [0.0, 3.2, 0.0]
+to = [0.0, 4.2, 0.0]
+ends = [0.06, 0.05]
+color = "#7c4a2c"
+
+[[shape]]
+form = "star"
+at = [0.0, 4.4, 0.0]
+size = [0.6, 0.6, 0.2]
+color = "#ffd23f"
+points = 5
+round = 0.03
+glow = 0.4
+apart = true

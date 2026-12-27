@@ -1,0 +1,447 @@
+format = 1
+detail = 0.032
+
+[[joint]]
+name = "hips"
+at = [0.0, 0.42, 0.0]
+
+[[joint]]
+name = "chest"
+parent = "hips"
+at = [0.0, 0.58, 0.0]
+
+[[joint]]
+name = "head"
+parent = "chest"
+at = [0.0, 0.8, 0.0]
+
+[[joint]]
+name = "leaf"
+parent = "head"
+at = [0.0, 1.28, -0.04]
+
+[[joint]]
+name = "scarf"
+parent = "chest"
+at = [0.0, 0.78, -0.16]
+
+[[joint]]
+name = "arm_l"
+parent = "chest"
+at = [-0.17, 0.7, 0.0]
+mirror = true
+
+[[joint]]
+name = "leg_l"
+parent = "hips"
+at = [-0.1, 0.36, 0.0]
+mirror = true
+
+[[shape]]
+name = "tunic"
+form = "limb"
+at = [0.0, 0.42, 0.0]
+to = [0.0, 0.7, 0.0]
+ends = [0.21, 0.13]
+color = "#2f6fd6"
+joint = "chest"
+
+[[shape]]
+name = "leg"
+form = "limb"
+at = [-0.1, 0.34, 0.0]
+to = [-0.11, 0.12, 0.0]
+ends = [0.08, 0.07]
+color = "#28407e"
+blend = 0.04
+mirror = true
+joint = "leg_l"
+
+[[shape]]
+name = "boot"
+form = "ball"
+apart = true
+mirror = true
+at = [-0.11, 0.08, 0.04]
+size = [0.19, 0.17, 0.28]
+color = "#ffb52e"
+joint = "leg_l"
+
+[[shape]]
+name = "sleeve"
+form = "limb"
+at = [-0.14, 0.68, 0.0]
+to = [-0.29, 0.5, 0.03]
+ends = [0.06, 0.055]
+color = "#2f6fd6"
+blend = 0.05
+mirror = true
+joint = "arm_l"
+
+[[shape]]
+name = "glove"
+form = "ball"
+apart = true
+mirror = true
+at = [-0.32, 0.45, 0.04]
+size = [0.15, 0.15, 0.15]
+color = "#fff4e2"
+joint = "arm_l"
+
+[[shape]]
+name = "head"
+form = "ball"
+apart = true
+at = [0.0, 1.04, 0.0]
+size = [0.58, 0.52, 0.52]
+color = "#ffdcb0"
+joint = "head"
+
+[[shape]]
+name = "scarf"
+form = "ring"
+apart = true
+at = [0.0, 0.79, 0.0]
+size = [0.36, 0.11, 0.36]
+color = "#ff5d4d"
+joint = "chest"
+
+[[shape]]
+name = "scarf tail"
+form = "limb"
+apart = true
+at = [0.0, 0.78, -0.17]
+to = [0.06, 0.52, -0.36]
+ends = [0.05, 0.075]
+color = "#ff5d4d"
+joint = "scarf"
+
+[[shape]]
+name = "cloud hair"
+form = "ball"
+at = [0.0, 1.2, -0.1]
+size = [0.68, 0.42, 0.56]
+color = "#ffffff"
+roughness = 0.9
+joint = "head"
+
+[[shape]]
+name = "cloud side"
+form = "ball"
+at = [-0.27, 1.13, -0.08]
+size = [0.27, 0.32, 0.36]
+color = "#ffffff"
+roughness = 0.9
+blend = 0.05
+mirror = true
+joint = "head"
+
+[[shape]]
+name = "cloud nape"
+form = "ball"
+at = [0.0, 1.04, -0.25]
+size = [0.46, 0.32, 0.22]
+color = "#eaf2ff"
+roughness = 0.9
+blend = 0.05
+joint = "head"
+
+[[shape]]
+name = "cloud fringe"
+form = "ball"
+at = [-0.12, 1.27, 0.15]
+size = [0.27, 0.19, 0.2]
+color = "#ffffff"
+roughness = 0.9
+blend = 0.04
+mirror = true
+joint = "head"
+
+[[shape]]
+name = "cloud top"
+form = "ball"
+at = [0.13, 1.35, -0.1]
+size = [0.4, 0.27, 0.36]
+color = "#ffffff"
+roughness = 0.9
+blend = 0.06
+joint = "leaf"
+
+[[shape]]
+name = "cloud curl"
+form = "ball"
+at = [-0.15, 1.34, -0.12]
+size = [0.34, 0.24, 0.32]
+color = "#ffffff"
+roughness = 0.9
+blend = 0.05
+joint = "leaf"
+
+[[shape]]
+name = "badge"
+form = "star"
+apart = true
+at = [0.0, 0.62, 0.195]
+turn = [0.0, 12.0, 0.0]
+size = [0.13, 0.13, 0.05]
+points = 5
+round = 0.01
+color = "#ffd84a"
+glow = 0.4
+joint = "chest"
+
+[[shape]]
+name = "hilt"
+form = "limb"
+apart = true
+at = [0.33, 0.45, -0.06]
+to = [0.33, 0.45, 0.16]
+ends = [0.035, 0.045]
+color = "#28407e"
+joint = "arm_r"
+
+[[shape]]
+name = "bolt root"
+form = "limb"
+apart = true
+at = [0.33, 0.45, 0.16]
+to = [0.33, 0.6, 0.5]
+ends = [0.055, 0.06]
+color = "#ffe15a"
+glow = 1.3
+joint = "arm_r"
+
+[[shape]]
+name = "bolt mid"
+form = "limb"
+apart = true
+at = [0.33, 0.6, 0.5]
+to = [0.33, 0.47, 0.56]
+ends = [0.06, 0.06]
+color = "#ffe15a"
+glow = 1.3
+joint = "arm_r"
+
+[[shape]]
+name = "bolt tip"
+form = "limb"
+apart = true
+at = [0.33, 0.47, 0.56]
+to = [0.33, 0.62, 1.0]
+ends = [0.06, 0.012]
+color = "#fff0a0"
+glow = 1.6
+joint = "arm_r"
+
+[[shape]]
+name = "eye"
+form = "ball"
+apart = true
+mirror = true
+at = [-0.1, 1.04, 0.24]
+size = [0.07, 0.13, 0.045]
+color = "#2a1c18"
+roughness = 0.12
+joint = "head"
+
+[[shape]]
+name = "glint"
+form = "ball"
+apart = true
+mirror = true
+at = [-0.088, 1.075, 0.262]
+size = [0.022, 0.03, 0.014]
+color = "#ffffff"
+glow = 0.6
+joint = "head"
+
+[[shape]]
+name = "cheek"
+form = "ball"
+apart = true
+mirror = true
+at = [-0.17, 0.96, 0.2]
+size = [0.09, 0.055, 0.04]
+color = "#ff9d86"
+joint = "head"
+
+[[clip]]
+name = "idle"
+seconds = 2.0
+
+[clip.turn]
+arm_l = [[0.0, 0.0, 0.0, -8.0], [1.0, 0.0, 0.0, -14.0]]
+arm_r = [[0.0, 0.0, 0.0, 8.0], [1.0, 0.0, 0.0, 14.0]]
+leaf = [[0.0, 0.0, 6.0, 0.0], [1.0, 0.0, -6.0, 0.0]]
+
+[clip.size]
+chest = [[0.0, 1.0, 1.0, 1.0], [1.0, 1.02, 0.98, 1.02]]
+
+[[clip]]
+name = "run"
+seconds = 0.46
+opposite = true
+
+[clip.turn]
+hips = [[0.0, 0.0, 12.0, 0.0]]
+arm_l = [[0.0, 0.0, 62.0, -20.0], [0.23, 0.0, -62.0, -20.0]]
+leg_l = [[0.0, 0.0, -58.0, 0.0], [0.23, 0.0, 58.0, 0.0]]
+scarf = [[0.0, 0.0, 48.0, 0.0], [0.115, 0.0, 62.0, 0.0], [0.23, 0.0, 48.0, 0.0], [0.345, 0.0, 62.0, 0.0]]
+leaf = [[0.0, 0.0, -22.0, 0.0], [0.115, 0.0, -36.0, 0.0], [0.23, 0.0, -22.0, 0.0], [0.345, 0.0, -36.0, 0.0]]
+
+[clip.move]
+hips = [[0.0, 0.0, 0.0, 0.0], [0.115, 0.0, 0.07, 0.0], [0.23, 0.0, 0.0, 0.0], [0.345, 0.0, 0.07, 0.0]]
+
+[[clip]]
+name = "rise"
+seconds = 0.4
+loop = false
+
+[clip.turn]
+arm_l = [[0.0, 0.0, -60.0, -40.0], [0.4, 0.0, -150.0, -30.0]]
+arm_r = [[0.0, 0.0, -60.0, 40.0], [0.4, 0.0, -150.0, 30.0]]
+leg_l = [[0.0, 0.0, 30.0, 0.0], [0.4, 0.0, -55.0, 0.0]]
+leg_r = [[0.0, 0.0, 30.0, 0.0], [0.4, 0.0, 25.0, 0.0]]
+
+[clip.size]
+hips = [[0.0, 0.84, 1.22, 0.84], [0.25, 1.0, 1.0, 1.0]]
+
+[[clip]]
+name = "fall"
+seconds = 0.5
+
+[clip.turn]
+arm_l = [[0.0, 0.0, 0.0, -100.0], [0.25, 0.0, 0.0, -120.0]]
+arm_r = [[0.0, 0.0, 0.0, 100.0], [0.25, 0.0, 0.0, 120.0]]
+leg_l = [[0.0, 0.0, -22.0, -8.0]]
+leg_r = [[0.0, 0.0, 18.0, 8.0]]
+scarf = [[0.0, 0.0, 95.0, 0.0], [0.25, 0.0, 110.0, 0.0]]
+leaf = [[0.0, 0.0, 0.0, 14.0], [0.25, 0.0, 0.0, -14.0]]
+
+[[clip]]
+name = "strike"
+seconds = 0.28
+loop = false
+
+[clip.turn]
+chest = [[0.0, 45.0, 0.0, 0.0], [0.1, -55.0, 10.0, 0.0], [0.28, 0.0, 0.0, 0.0]]
+arm_r = [[0.0, 60.0, -80.0, 30.0], [0.1, -70.0, -80.0, 0.0], [0.28, 0.0, 0.0, 10.0]]
+arm_l = [[0.0, 0.0, 20.0, -30.0], [0.1, 0.0, 60.0, -40.0], [0.28, 0.0, 0.0, -10.0]]
+
+[[clip]]
+name = "backhand"
+seconds = 0.28
+loop = false
+
+[clip.turn]
+chest = [[0.0, -50.0, 0.0, 0.0], [0.1, 60.0, 6.0, 0.0], [0.28, 0.0, 0.0, 0.0]]
+arm_r = [[0.0, -70.0, -90.0, 0.0], [0.1, 60.0, -80.0, 20.0], [0.28, 0.0, 0.0, 10.0]]
+leg_l = [[0.0, 0.0, -20.0, 0.0], [0.28, 0.0, 0.0, 0.0]]
+
+[[clip]]
+name = "plunge"
+seconds = 0.3
+loop = false
+
+[clip.turn]
+chest = [[0.0, 0.0, 20.0, 0.0], [0.3, 0.0, 10.0, 0.0]]
+arm_r = [[0.0, 0.0, -140.0, 0.0], [0.08, 0.0, 30.0, 0.0], [0.3, 0.0, 10.0, 0.0]]
+leg_l = [[0.0, 0.0, -70.0, 0.0], [0.3, 0.0, -30.0, 0.0]]
+leg_r = [[0.0, 0.0, -50.0, 0.0], [0.3, 0.0, -20.0, 0.0]]
+
+[[clip]]
+name = "flip"
+seconds = 0.6
+loop = false
+
+[clip.turn]
+hips = [[0.0, 0.0, 0.0, 0.0], [0.15, 0.0, 90.0, 0.0], [0.3, 0.0, 180.0, 0.0], [0.45, 0.0, 270.0, 0.0], [0.6, 0.0, 360.0, 0.0]]
+leg_l = [[0.0, 0.0, -100.0, 0.0], [0.45, 0.0, -100.0, 0.0], [0.6, 0.0, -10.0, 0.0]]
+leg_r = [[0.0, 0.0, -100.0, 0.0], [0.45, 0.0, -100.0, 0.0], [0.6, 0.0, 10.0, 0.0]]
+arm_l = [[0.0, 0.0, -80.0, 10.0], [0.45, 0.0, -80.0, 10.0], [0.6, 0.0, 0.0, -90.0]]
+arm_r = [[0.0, 0.0, -80.0, -10.0], [0.45, 0.0, -80.0, -10.0], [0.6, 0.0, 0.0, 90.0]]
+
+[[clip]]
+name = "dash"
+seconds = 0.2
+
+[clip.turn]
+hips = [[0.0, 0.0, 62.0, 0.0]]
+head = [[0.0, 0.0, -45.0, 0.0]]
+arm_l = [[0.0, 0.0, 95.0, -20.0]]
+arm_r = [[0.0, 0.0, 95.0, 20.0]]
+leg_l = [[0.0, 0.0, 14.0, 0.0], [0.1, 0.0, -4.0, 0.0]]
+leg_r = [[0.0, 0.0, -4.0, 0.0], [0.1, 0.0, 14.0, 0.0]]
+scarf = [[0.0, 0.0, 60.0, 0.0], [0.1, 0.0, 80.0, 0.0]]
+leaf = [[0.0, 0.0, -50.0, 0.0]]
+
+[[clip]]
+name = "slam"
+seconds = 0.3
+loop = false
+
+[clip.turn]
+hips = [[0.0, 0.0, 0.0, 0.0], [0.1, 0.0, 180.0, 0.0], [0.2, 0.0, 360.0, 0.0]]
+leg_l = [[0.0, 0.0, -110.0, -10.0]]
+leg_r = [[0.0, 0.0, -110.0, 10.0]]
+arm_l = [[0.0, 0.0, -160.0, -20.0]]
+arm_r = [[0.0, 0.0, -160.0, 20.0]]
+
+[[clip]]
+name = "cling"
+seconds = 1.0
+
+[clip.turn]
+chest = [[0.0, 35.0, -6.0, 0.0]]
+arm_l = [[0.0, 0.0, -130.0, -20.0]]
+arm_r = [[0.0, 0.0, 30.0, 50.0]]
+leg_l = [[0.0, 0.0, -70.0, 0.0]]
+leg_r = [[0.0, 0.0, -20.0, 0.0]]
+head = [[0.0, 40.0, 0.0, 0.0]]
+
+[[clip]]
+name = "swim"
+seconds = 0.9
+
+[clip.turn]
+hips = [[0.0, 0.0, 58.0, 0.0]]
+head = [[0.0, 0.0, -48.0, 0.0]]
+arm_l = [[0.0, 0.0, -170.0, -10.0], [0.3, 0.0, -90.0, -90.0], [0.6, 0.0, 10.0, -20.0]]
+arm_r = [[0.0, 0.0, -170.0, 10.0], [0.3, 0.0, -90.0, 90.0], [0.6, 0.0, 10.0, 20.0]]
+leg_l = [[0.0, 0.0, 25.0, 0.0], [0.45, 0.0, -20.0, 0.0]]
+leg_r = [[0.0, 0.0, -20.0, 0.0], [0.45, 0.0, 25.0, 0.0]]
+
+[[clip]]
+name = "sit"
+seconds = 2.4
+
+[clip.turn]
+leg_l = [[0.0, 0.0, -85.0, -6.0]]
+leg_r = [[0.0, 0.0, -85.0, 6.0]]
+arm_l = [[0.0, 0.0, -30.0, -6.0]]
+arm_r = [[0.0, 0.0, 10.0, 12.0]]
+head = [[0.0, 0.0, 6.0, 4.0], [1.2, 0.0, 12.0, -3.0]]
+
+[[clip]]
+name = "cheer"
+seconds = 1.0
+
+[clip.turn]
+arm_l = [[0.0, 0.0, 0.0, -150.0], [0.25, 0.0, 0.0, -170.0], [0.5, 0.0, 0.0, -150.0], [0.75, 0.0, 0.0, -170.0]]
+arm_r = [[0.0, 0.0, -150.0, 20.0]]
+leaf = [[0.0, 0.0, 0.0, 14.0], [0.5, 0.0, 0.0, -14.0]]
+
+[clip.move]
+hips = [[0.0, 0.0, 0.0, 0.0], [0.25, 0.0, 0.22, 0.0], [0.5, 0.0, 0.0, 0.0], [0.75, 0.0, 0.22, 0.0]]
+
+[[clip]]
+name = "ouch"
+seconds = 0.4
+loop = false
+
+[clip.turn]
+hips = [[0.0, 0.0, -35.0, 0.0], [0.4, 0.0, -10.0, 0.0]]
+arm_l = [[0.0, 0.0, -90.0, -50.0]]
+arm_r = [[0.0, 0.0, -90.0, 50.0]]
+leg_l = [[0.0, 0.0, -50.0, 0.0]]
+leg_r = [[0.0, 0.0, -30.0, 0.0]]

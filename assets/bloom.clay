@@ -1,0 +1,46 @@
+format = 1
+detail = 0.09
+
+[[shape]]
+form = "limb"
+at = [0.0, -0.1, 0.0]
+to = [0.05, 0.45, 0.0]
+ends = [0.04, 0.03]
+color = "#4c9c3a"
+
+[[shape]]
+form = "ball"
+at = [0.18, 0.5, 0.0]
+size = [0.2, 0.1, 0.2]
+color = "#ff8fc0"
+
+[[shape]]
+form = "ball"
+at = [0.09, 0.5, 0.123]
+size = [0.2, 0.1, 0.2]
+color = "#ff8fc0"
+
+[[shape]]
+form = "ball"
+at = [-0.055, 0.5, 0.077]
+size = [0.2, 0.1, 0.2]
+color = "#ff8fc0"
+
+[[shape]]
+form = "ball"
+at = [-0.055, 0.5, -0.077]
+size = [0.2, 0.1, 0.2]
+color = "#ff8fc0"
+
+[[shape]]
+form = "ball"
+at = [0.09, 0.5, -0.123]
+size = [0.2, 0.1, 0.2]
+color = "#ff8fc0"
+
+[[shape]]
+form = "ball"
+at = [0.05, 0.54, 0.0]
+size = [0.17, 0.13, 0.17]
+color = "#ffe15a"
+apart = true

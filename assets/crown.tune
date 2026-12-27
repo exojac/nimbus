@@ -1,0 +1,26 @@
+format = 1
+tempo = 76
+echo = 0.45
+
+[[voice]]
+wave = "pad"
+volume = 0.3
+bright = 1000
+notes = "c3+g3+eb4:4 | ab2+eb3+c4:4 | f2+c3+ab3:4 | g2+d3+b3:4"
+
+[[voice]]
+wave = "bell"
+volume = 0.22
+notes = ".:1 g5 eb5 c5 | .:1 ab5 eb5 c5 | .:1 f5 c5 ab4 | .:1 d5 b4 g4"
+
+[[voice]]
+wave = "bass"
+volume = 0.36
+notes = "c2:4 | ab1:4 | f1:4 | g1:4"
+
+[[voice]]
+wave = "noise"
+volume = 0.08
+bright = 500
+sway = 6
+notes = "x:16"

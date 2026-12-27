@@ -1,0 +1,9 @@
+format = 1
+detail = 0.3
+
+[[shape]]
+form = "ring"
+at = [0.0, 0.0, 0.0]
+size = [10.0, 0.9, 10.0]
+color = "#ffd05a"
+glow = 1.6

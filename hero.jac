@@ -1,0 +1,59 @@
+"""The hero: running, jumps, abilities, swimming, striking, healing and being hurt."""
+import math;
+import from jacgame.camera { Perspective }
+import from jacgame.game { Pad, Stage }
+import from jacgame.objects { Coat }
+import from jacgame.runner { Follower, Runner }
+
+glob JUMPS: list[float] = [2.7, 3.3, 4.7];
+
+obj Blow {
+    has at: tuple[float, float, float],
+        reach: float,
+        power: int = 1,
+        down: bool = False;
+}
+
+obj Hero {
+    has run: Runner,
+        camera: Follower = Follower(),
+        hearts: int = 5,
+        light: int = 0,
+        safe: float = 0.0,
+        spare: bool = True,
+        wing: bool = True,
+        chain: int = 0,
+        stood: float = 1.0,
+        cooled: float = 0.0,
+        dashed: float = 0.0,
+        dashing: float = 0.0,
+        slamming: float = 0.0,
+        healing: float = 0.0,
+        breath: float = 1.0,
+        swimming: bool = False,
+        resting: bool = False,
+        cheer: float = 0.0,
+        down: float = 0.0,
+        side: bool = False,
+        swung: float = 0.0,
+        shake: float = 0.0,
+        shaken: float = 0.0,
+        blow: Blow | None = None,
+        solid: list[tuple[float, float, float]] = [];
+    def step(stage: Stage, pad: Pad, tale: Tale);
+    def jumps(stage: Stage, pad: Pad, tale: Tale);
+    def dash(stage: Stage, pad: Pad, tale: Tale);
+    def slam(stage: Stage, pad: Pad);
+    def swim(stage: Stage, pad: Pad);
+    def strike(stage: Stage, pad: Pad);
+    def heal(stage: Stage, pad: Pad, tale: Tale);
+    def connect(stage: Stage, count: int);
+    def bounce(stage: Stage, rise: float);
+    def hurt(stage: Stage, source: tuple[float, float, float], power: int = 1);
+    def slip(stage: Stage);
+    def show(stage: Stage);
+    def settle(at: tuple[float, float, float], yaw: float);
+    def follow(stage: Stage);
+    def eye -> Perspective;
+    def busy -> bool;
+}

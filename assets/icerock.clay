@@ -1,0 +1,13 @@
+format = 1
+detail = 0.16
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.0, 0.0]
+size = [2.0, 1.5, 1.7]
+color = "#7fa6c9"
+top = "#f6fcff"
+steep = 52.0
+bumps = 0.25
+grain = 0.8
+vary = 0.06

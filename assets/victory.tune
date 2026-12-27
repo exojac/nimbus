@@ -1,0 +1,19 @@
+format = 1
+tempo = 140
+echo = 0.4
+
+[[voice]]
+wave = "bell"
+volume = 0.4
+notes = "c5:0.5 c5:0.5 c5:0.5 e5:1 d5:0.5 e5:0.5 g5:4"
+
+[[voice]]
+wave = "saw"
+volume = 0.2
+bright = 2200
+notes = "c4+e4+g4:1.5 f4+a4+c5:1 g4+b4+d5:1 c4+e4+g4+c5:4"
+
+[[voice]]
+wave = "kick"
+volume = 0.4
+notes = "x:1.5 x x x"

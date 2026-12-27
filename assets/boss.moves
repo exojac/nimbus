@@ -1,0 +1,58 @@
+format = 1
+start = "idle"
+
+[[act]]
+name = "idle"
+clip = "idle"
+
+[[turn]]
+to = "idle"
+when = "idle"
+fade = 0.12
+
+[[act]]
+name = "draw"
+clip = "draw"
+loop = false
+
+[[turn]]
+to = "draw"
+when = "draw"
+fade = 0.12
+
+[[act]]
+name = "slam"
+clip = "slam"
+loop = false
+
+[[turn]]
+to = "slam"
+when = "slam"
+fade = 0.12
+
+[[act]]
+name = "charge"
+clip = "charge"
+
+[[turn]]
+to = "charge"
+when = "charge"
+fade = 0.12
+
+[[act]]
+name = "roar"
+clip = "roar"
+
+[[turn]]
+to = "roar"
+when = "roar"
+fade = 0.12
+
+[[act]]
+name = "stun"
+clip = "stun"
+
+[[turn]]
+to = "stun"
+when = "stun"
+fade = 0.12

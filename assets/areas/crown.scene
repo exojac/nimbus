@@ -1,0 +1,282 @@
+format = 1
+
+[[entity]]
+id = "crown"
+name = "Storm Crown"
+at = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "crown"
+
+[entity.Body]
+
+[[entity]]
+id = "bench-1"
+name = "Bench 1"
+at = [6.0, 60.0, -86.0]
+turn = [210.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bench"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Bench]
+
+[[entity]]
+id = "sign-1"
+name = "Sign 1"
+at = [-5.0, 60.0, -82.0]
+turn = [20.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "sign"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Talk]
+said = "The Thunderhead sleeps in the ring.|When it strikes the edge, it is dazed. Hit hard then."
+reach = 4.5
+
+[[entity]]
+id = "tyrant"
+name = "The Thunderhead"
+at = [0.0, 4.15, 4.0]
+turn = [180.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "boss"
+
+[entity.Animator]
+moves = "boss"
+
+[entity.Tyrant]
+health = 40
+arena = 23.0
+holds = "moon-1"
+
+[[entity]]
+id = "moon-1"
+name = "The Crown Moon"
+at = [0.0, 20.0, 4.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.4
+
+[entity.Moon]
+
+[[entity]]
+id = "moon-2"
+name = "Behind the storm"
+at = [0.0, 20.0, 30.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Moon]
+
+[[entity]]
+id = "moon-3"
+name = "On the way up"
+at = [-13.0, 20.0, -63.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Moon]
+
+[[entity]]
+id = "glim-1"
+name = "Glim 1"
+at = [-4.0, 10.0, -76.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-2"
+name = "Glim 2"
+at = [-8.5, 10.0, -71.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-3"
+name = "Glim 3"
+at = [-13.0, 10.0, -66.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-4"
+name = "Glim 4"
+at = [-11.0, 12.0, -60.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-5"
+name = "Glim 5"
+at = [-6.667, 12.0, -56.667]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-6"
+name = "Glim 6"
+at = [-2.333, 12.0, -53.333]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-7"
+name = "Glim 7"
+at = [2.0, 12.0, -50.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-8"
+name = "Glim 8"
+at = [4.0, 12.0, -44.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-9"
+name = "Glim 9"
+at = [2.667, 12.0, -38.667]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-10"
+name = "Glim 10"
+at = [1.333, 12.0, -33.333]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-11"
+name = "Glim 11"
+at = [0.0, 12.0, -28.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "air-1"
+name = "Air 1"
+at = [0.0, 12.0, 0.0]
+
+[entity.Particles]
+effect = "storm"
+
+[[entity]]
+id = "air-2"
+name = "Air 2"
+at = [0.0, 8.0, -60.0]
+
+[entity.Particles]
+effect = "storm"
+
+[[entity]]
+id = "sound-1"
+name = "Sound 1"
+at = [0.0, 8.0, 0.0]
+
+[entity.Speaker]
+sound = "wind"
+volume = 0.8
+radius = 90.0
+
+[[entity]]
+id = "moss-1"
+name = "Moss 1"
+at = [0.0, 0.0, -84.0]
+
+[entity.Scatter]
+mesh = "frond"
+ground = "crown"
+radius = 10.0
+density = 40.0
+seed = 4
+vary = 0.5
+sway = 0.7

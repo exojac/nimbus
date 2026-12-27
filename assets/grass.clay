@@ -1,0 +1,8 @@
+format = 1
+
+[[shape]]
+form = "tuft"
+size = [0.9, 0.42, 0.9]
+blades = 14
+color = "#4c9c3a"
+top = "#a4e069"

@@ -1,0 +1,214 @@
+format = 1
+detail = 4.0
+
+[[shape]]
+form = "drum"
+at = [0.0, -3.0, 0.0]
+size = [64.0, 14.0, 64.0]
+color = "#4a4170"
+name = "arena"
+tip = 1.0
+round = 2.0
+top = "#a98fc9"
+steep = 44.0
+blend = 3.0
+vary = 0.12
+bumps = 0.4
+grain = 8.0
+
+[[shape]]
+form = "drum"
+at = [0.0, -30.48, 0.0]
+size = [60.8, 51.2, 60.8]
+color = "#4a4170"
+name = "arena under"
+turn = [0.0, 180.0, 0.0]
+tip = 0.08
+round = 2.0
+blend = 5.0
+bumps = 2.0
+grain = 9.0
+vary = 0.14
+
+[[shape]]
+form = "drum"
+at = [0.0, 24.0, 0.0]
+size = [54.0, 40.0, 54.0]
+color = "#a98fc9"
+name = "arena sky"
+cut = true
+
+[[shape]]
+form = "drum"
+at = [0.0, 3.2, 0.0]
+size = [50.0, 1.8, 50.0]
+color = "#d8cbe8"
+name = "arena floor"
+round = 0.4
+vary = 0.05
+
+[[shape]]
+form = "ring"
+at = [0.0, 4.1, 0.0]
+size = [50.6, 0.8, 50.6]
+color = "#ffcf3f"
+name = "arena rim"
+metal = 0.4
+roughness = 0.4
+
+[[shape]]
+form = "drum"
+at = [0.0, -4.0, -84.0]
+size = [20.0, 8.0, 20.0]
+color = "#4a4170"
+name = "dock"
+tip = 1.0
+round = 2.0
+top = "#a98fc9"
+steep = 44.0
+blend = 3.0
+vary = 0.12
+bumps = 0.4
+grain = 8.0
+
+[[shape]]
+form = "drum"
+at = [0.0, -14.4, -84.0]
+size = [19.0, 16.0, 19.0]
+color = "#4a4170"
+name = "dock under"
+turn = [0.0, 180.0, 0.0]
+tip = 0.08
+round = 2.0
+blend = 5.0
+bumps = 2.0
+grain = 9.0
+vary = 0.14
+
+[[shape]]
+form = "drum"
+at = [-13.0, -1.5, -63.0]
+size = [11.0, 7.0, 11.0]
+color = "#4a4170"
+name = "step one"
+tip = 1.0
+round = 2.0
+top = "#a98fc9"
+steep = 44.0
+blend = 3.0
+vary = 0.12
+bumps = 0.4
+grain = 8.0
+
+[[shape]]
+form = "drum"
+at = [-13.0, -8.52, -63.0]
+size = [10.45, 8.8, 10.45]
+color = "#4a4170"
+name = "step one under"
+turn = [0.0, 180.0, 0.0]
+tip = 0.08
+round = 2.0
+blend = 5.0
+bumps = 2.0
+grain = 9.0
+vary = 0.14
+
+[[shape]]
+form = "drum"
+at = [4.0, -0.5, -47.0]
+size = [12.0, 8.0, 12.0]
+color = "#4a4170"
+name = "step two"
+tip = 1.0
+round = 2.0
+top = "#a98fc9"
+steep = 44.0
+blend = 3.0
+vary = 0.12
+bumps = 0.4
+grain = 8.0
+
+[[shape]]
+form = "drum"
+at = [4.0, -8.34, -47.0]
+size = [11.4, 9.6, 11.4]
+color = "#4a4170"
+name = "step two under"
+turn = [0.0, 180.0, 0.0]
+tip = 0.08
+round = 2.0
+blend = 5.0
+bumps = 2.0
+grain = 9.0
+vary = 0.14
+
+[[shape]]
+form = "drum"
+at = [0.0, 9.0, 26.5]
+size = [3.4, 14.0, 3.4]
+color = "#c9b8de"
+name = "crown spike"
+tip = 0.35
+round = 0.3
+blend = 0.6
+
+[[shape]]
+form = "drum"
+at = [17.072, 9.0, 20.268]
+size = [3.4, 14.0, 3.4]
+color = "#c9b8de"
+name = "crown spike"
+tip = 0.35
+round = 0.3
+blend = 0.6
+
+[[shape]]
+form = "drum"
+at = [26.114, 9.0, 4.504]
+size = [3.4, 14.0, 3.4]
+color = "#c9b8de"
+name = "crown spike"
+tip = 0.35
+round = 0.3
+blend = 0.6
+
+[[shape]]
+form = "drum"
+at = [22.875, 9.0, -13.378]
+size = [3.4, 14.0, 3.4]
+color = "#c9b8de"
+name = "crown spike"
+tip = 0.35
+round = 0.3
+blend = 0.6
+
+[[shape]]
+form = "drum"
+at = [-22.832, 9.0, -13.451]
+size = [3.4, 14.0, 3.4]
+color = "#c9b8de"
+name = "crown spike"
+tip = 0.35
+round = 0.3
+blend = 0.6
+
+[[shape]]
+form = "drum"
+at = [-26.129, 9.0, 4.421]
+size = [3.4, 14.0, 3.4]
+color = "#c9b8de"
+name = "crown spike"
+tip = 0.35
+round = 0.3
+blend = 0.6
+
+[[shape]]
+form = "drum"
+at = [-17.136, 9.0, 20.214]
+size = [3.4, 14.0, 3.4]
+color = "#c9b8de"
+name = "crown spike"
+tip = 0.35
+round = 0.3
+blend = 0.6

@@ -1,0 +1,2135 @@
+format = 1
+
+[[entity]]
+id = "gloom"
+name = "Gloomwood"
+at = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "gloom"
+
+[entity.Body]
+
+[[entity]]
+id = "bench-1"
+name = "Bench 1"
+at = [128.0, 60.0, 9.0]
+turn = [-120.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bench"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Bench]
+
+[[entity]]
+id = "bench-2"
+name = "Bench 2"
+at = [-16.0, 16.0, 26.0]
+turn = [200.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bench"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Bench]
+
+[[entity]]
+id = "bench-3"
+name = "Bench 3"
+at = [-96.0, 60.0, 86.0]
+turn = [130.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bench"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Bench]
+
+[[entity]]
+id = "friend-1"
+name = "Friend 1"
+at = [120.0, 60.0, -8.0]
+turn = [80.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "sheep"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Talk]
+said = "Shh. The wood is listening.|The red caps throw you high. Follow the lights,|and look for the way under the hill."
+reach = 4.5
+
+[[entity]]
+id = "sign-1"
+name = "Sign 1"
+at = [30.0, 60.0, 8.0]
+turn = [-60.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "sign"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Talk]
+said = "The Underglow. Brutes sleep here.|Watch them draw back, and step aside."
+reach = 4.5
+
+[[entity]]
+id = "sign-2"
+name = "Sign 2"
+at = [52.0, 60.0, 82.0]
+turn = [200.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "sign"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Talk]
+said = "The Elder. Its cap touches the stars."
+reach = 4.5
+
+[[entity]]
+id = "elder-1"
+name = "Elder 1"
+at = [70.0, 25.8, 96.0]
+turn = [0.0, 0.0, 0.0]
+size = [3.6, 3.6, 3.6]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[[entity]]
+id = "moon-1"
+name = "The lantern path"
+at = [94.0, 60.0, 6.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Moon]
+
+[[entity]]
+id = "moon-2"
+name = "Under the Elder"
+at = [62.0, 40.0, 86.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Moon]
+
+[[entity]]
+id = "moon-3"
+name = "On the cap of the Elder"
+at = [70.0, 110.0, 96.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Moon]
+
+[[entity]]
+id = "moon-4"
+name = "Violet glass on the ridge"
+at = [34.0, 60.0, -98.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.3
+
+[entity.Moon]
+
+[[entity]]
+id = "prison-1"
+name = "Prison 1"
+at = [34.0, 60.0, -98.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "prison"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Crystal]
+holds = "moon-4"
+blows = 3
+
+[[entity]]
+id = "moon-5"
+name = "The Underglow"
+at = [-34.0, 16.0, 58.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Moon]
+
+[[entity]]
+id = "moon-6"
+name = "The chimney of the hill"
+at = [-34.0, 51.0, 46.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Moon]
+
+[[entity]]
+id = "bell-1"
+name = "Bell 1"
+at = [-44.0, 16.0, 34.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "bell"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Bell]
+holds = "moon-6"
+seconds = 26.0
+
+[[entity]]
+id = "moon-7"
+name = "The lantern choir"
+at = [-124.0, 60.0, 70.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Moon]
+
+[[entity]]
+id = "floater-1"
+name = "Floater 1"
+at = [-130.0, 60.0, 64.0]
+
+[entity.Model]
+mesh = "floater"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "floater"
+reach = 15.0
+speed = 3.6
+health = 2
+guards = "moon-7"
+
+[[entity]]
+id = "floater-2"
+name = "Floater 2"
+at = [-116.0, 60.0, 66.0]
+
+[entity.Model]
+mesh = "floater"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "floater"
+reach = 15.0
+speed = 3.6
+health = 2
+guards = "moon-7"
+
+[[entity]]
+id = "floater-3"
+name = "Floater 3"
+at = [-124.0, 60.0, 80.0]
+
+[entity.Model]
+mesh = "floater"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "floater"
+reach = 15.0
+speed = 3.6
+health = 2
+guards = "moon-7"
+
+[[entity]]
+id = "shroom-1"
+name = "Shroom 1"
+at = [4.0, 60.0, -26.0]
+turn = [36.0, 0.0, 0.0]
+size = [0.8, 0.8, 0.8]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-2"
+name = "Shroom 2"
+at = [16.0, 60.0, -38.0]
+turn = [144.0, 0.0, 0.0]
+size = [1.0, 1.0, 1.0]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-3"
+name = "Shroom 3"
+at = [2.0, 60.0, -50.0]
+turn = [18.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-4"
+name = "Shroom 4"
+at = [-16.0, 60.0, -44.0]
+turn = [-144.0, 0.0, 0.0]
+size = [1.0, 1.0, 1.0]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-5"
+name = "Shroom 5"
+at = [-26.0, 60.0, -30.0]
+turn = [-234.0, 0.0, 0.0]
+size = [0.8, 0.8, 0.8]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "moon-8"
+name = "Pieces on the caps"
+at = [-8.0, 60.0, -36.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Moon]
+
+[[entity]]
+id = "piece-1"
+name = "Moon piece 1"
+at = [4.0, 60.0, -26.0]
+
+[entity.Model]
+mesh = "piece"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Piece]
+of = "moon-8"
+
+[[entity]]
+id = "piece-2"
+name = "Moon piece 2"
+at = [16.0, 60.0, -38.0]
+
+[entity.Model]
+mesh = "piece"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Piece]
+of = "moon-8"
+
+[[entity]]
+id = "piece-3"
+name = "Moon piece 3"
+at = [2.0, 60.0, -50.0]
+
+[entity.Model]
+mesh = "piece"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Piece]
+of = "moon-8"
+
+[[entity]]
+id = "piece-4"
+name = "Moon piece 4"
+at = [-16.0, 60.0, -44.0]
+
+[entity.Model]
+mesh = "piece"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Piece]
+of = "moon-8"
+
+[[entity]]
+id = "piece-5"
+name = "Moon piece 5"
+at = [-26.0, 60.0, -30.0]
+
+[entity.Model]
+mesh = "piece"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Piece]
+of = "moon-8"
+
+[[entity]]
+id = "spring-1"
+name = "Spring 1"
+at = [-2.0, 60.0, -34.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "spring"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Spring]
+rise = 10.0
+
+[[entity]]
+id = "spring-2"
+name = "Spring 2"
+at = [10.0, 60.0, -30.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "spring"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Spring]
+rise = 12.0
+
+[[entity]]
+id = "spring-3"
+name = "Spring 3"
+at = [-10.0, 60.0, -52.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "spring"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Spring]
+rise = 14.0
+
+[[entity]]
+id = "slab-1"
+name = "Slab 1"
+at = [44.0, 0.5, 20.0]
+
+[entity.Model]
+mesh = "slab"
+
+[entity.Body]
+
+[[entity]]
+id = "moon-9"
+name = "The black mirror"
+at = [44.0, 6.0, 20.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.1
+
+[entity.Moon]
+
+[[entity]]
+id = "slab-2"
+name = "Slab 2"
+at = [-60.0, 0.5, -74.0]
+
+[entity.Model]
+mesh = "slab"
+
+[entity.Body]
+
+[[entity]]
+id = "moon-10"
+name = "The other mirror"
+at = [-60.0, 6.0, -74.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.1
+
+[entity.Moon]
+
+[[entity]]
+id = "moon-11"
+name = "Over the root arch"
+at = [92.0, 60.0, -50.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Moon]
+
+[[entity]]
+id = "moon-12"
+name = "The west ridge"
+at = [-116.0, 60.0, -30.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Moon]
+
+[[entity]]
+id = "moon-13"
+name = "The last shore"
+at = [8.0, 60.0, 146.0]
+
+[entity.Model]
+mesh = "moon"
+
+[entity.Stand]
+lift = 1.0
+
+[entity.Moon]
+
+[[entity]]
+id = "heart-1"
+name = "Heart vessel"
+at = [-52.0, 70.0, 50.0]
+
+[entity.Model]
+mesh = "heart"
+
+[entity.Stand]
+lift = 1.1
+
+[entity.Heart]
+
+[[entity]]
+id = "spring-4"
+name = "Spring 4"
+at = [57.0, 42.0, 87.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "spring"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Spring]
+rise = 46.0
+
+[[entity]]
+id = "spring-5"
+name = "Spring 5"
+at = [46.0, 60.0, 72.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "spring"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Spring]
+rise = 26.0
+
+[[entity]]
+id = "spring-6"
+name = "Spring 6"
+at = [84.0, 42.0, 108.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "spring"
+
+[entity.Body]
+
+[entity.Stand]
+
+[entity.Spring]
+rise = 46.0
+
+[[entity]]
+id = "shroom-6"
+name = "Shroom 6"
+at = [100.0, 60.0, 24.0]
+turn = [500.0, 0.0, 0.0]
+size = [1.1, 1.1, 1.1]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-7"
+name = "Shroom 7"
+at = [80.0, 60.0, -16.0]
+turn = [400.0, 0.0, 0.0]
+size = [1.3, 1.3, 1.3]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-8"
+name = "Shroom 8"
+at = [112.0, 60.0, -30.0]
+turn = [560.0, 0.0, 0.0]
+size = [0.9, 0.9, 0.9]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-9"
+name = "Shroom 9"
+at = [60.0, 60.0, -30.0]
+turn = [300.0, 0.0, 0.0]
+size = [1.4, 1.4, 1.4]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-10"
+name = "Shroom 10"
+at = [20.0, 60.0, 60.0]
+turn = [100.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-11"
+name = "Shroom 11"
+at = [-80.0, 60.0, 10.0]
+turn = [-400.0, 0.0, 0.0]
+size = [1.3, 1.3, 1.3]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-12"
+name = "Shroom 12"
+at = [-96.0, 60.0, 40.0]
+turn = [-480.0, 0.0, 0.0]
+size = [1.0, 1.0, 1.0]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-13"
+name = "Shroom 13"
+at = [-30.0, 60.0, -90.0]
+turn = [-150.0, 0.0, 0.0]
+size = [1.3, 1.3, 1.3]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-14"
+name = "Shroom 14"
+at = [-90.0, 60.0, -60.0]
+turn = [-450.0, 0.0, 0.0]
+size = [1.4, 1.4, 1.4]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-15"
+name = "Shroom 15"
+at = [-20.0, 60.0, 110.0]
+turn = [-100.0, 0.0, 0.0]
+size = [1.5, 1.5, 1.5]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-16"
+name = "Shroom 16"
+at = [30.0, 60.0, 124.0]
+turn = [150.0, 0.0, 0.0]
+size = [1.1, 1.1, 1.1]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-17"
+name = "Shroom 17"
+at = [-70.0, 60.0, 116.0]
+turn = [-350.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-18"
+name = "Shroom 18"
+at = [110.0, 60.0, 60.0]
+turn = [550.0, 0.0, 0.0]
+size = [1.3, 1.3, 1.3]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-19"
+name = "Shroom 19"
+at = [118.0, 60.0, 96.0]
+turn = [590.0, 0.0, 0.0]
+size = [0.9, 0.9, 0.9]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "shroom-20"
+name = "Shroom 20"
+at = [0.0, 60.0, -126.0]
+turn = [0.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "shroom"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "glim-1"
+name = "Glim 1"
+at = [150.0, 60.0, 0.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-2"
+name = "Glim 2"
+at = [140.8, 60.0, 0.8]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-3"
+name = "Glim 3"
+at = [131.6, 60.0, 1.6]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-4"
+name = "Glim 4"
+at = [122.4, 60.0, 2.4]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-5"
+name = "Glim 5"
+at = [113.2, 60.0, 3.2]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-6"
+name = "Glim 6"
+at = [104.0, 60.0, 4.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-7"
+name = "Glim 7"
+at = [90.0, 60.0, 2.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-8"
+name = "Glim 8"
+at = [80.667, 60.0, 2.667]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-9"
+name = "Glim 9"
+at = [71.333, 60.0, 3.333]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-10"
+name = "Glim 10"
+at = [62.0, 60.0, 4.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-11"
+name = "Glim 11"
+at = [52.667, 60.0, 4.667]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-12"
+name = "Glim 12"
+at = [43.333, 60.0, 5.333]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-13"
+name = "Glim 13"
+at = [34.0, 60.0, 6.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-14"
+name = "Glim 14"
+at = [24.0, 14.0, 14.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-15"
+name = "Glim 15"
+at = [16.4, 14.0, 18.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-16"
+name = "Glim 16"
+at = [8.8, 14.0, 22.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-17"
+name = "Glim 17"
+at = [1.2, 14.0, 26.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-18"
+name = "Glim 18"
+at = [-6.4, 14.0, 30.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-19"
+name = "Glim 19"
+at = [-14.0, 14.0, 34.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-20"
+name = "Glim 20"
+at = [-32.0, 14.0, 58.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-21"
+name = "Glim 21"
+at = [-23.771, 14.0, 55.326]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-22"
+name = "Glim 22"
+at = [-18.685, 14.0, 48.326]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-23"
+name = "Glim 23"
+at = [-18.685, 14.0, 39.674]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-24"
+name = "Glim 24"
+at = [-23.771, 14.0, 32.674]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-25"
+name = "Glim 25"
+at = [-32.0, 14.0, 30.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-26"
+name = "Glim 26"
+at = [-40.229, 14.0, 32.674]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-27"
+name = "Glim 27"
+at = [-45.315, 14.0, 39.674]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-28"
+name = "Glim 28"
+at = [-45.315, 14.0, 48.326]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-29"
+name = "Glim 29"
+at = [-40.229, 14.0, 55.326]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-30"
+name = "Glim 30"
+at = [44.0, 3.0, 32.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-31"
+name = "Glim 31"
+at = [52.485, 3.0, 28.485]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-32"
+name = "Glim 32"
+at = [56.0, 3.0, 20.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-33"
+name = "Glim 33"
+at = [52.485, 3.0, 11.515]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-34"
+name = "Glim 34"
+at = [44.0, 3.0, 8.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-35"
+name = "Glim 35"
+at = [35.515, 3.0, 11.515]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-36"
+name = "Glim 36"
+at = [32.0, 3.0, 20.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-37"
+name = "Glim 37"
+at = [35.515, 3.0, 28.485]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-38"
+name = "Glim 38"
+at = [-46.0, 14.0, 50.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-39"
+name = "Glim 39"
+at = [-53.6, 14.0, 54.8]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-40"
+name = "Glim 40"
+at = [-61.2, 14.0, 59.6]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-41"
+name = "Glim 41"
+at = [-68.8, 14.0, 64.4]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-42"
+name = "Glim 42"
+at = [-76.4, 14.0, 69.2]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-43"
+name = "Glim 43"
+at = [-84.0, 14.0, 74.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-44"
+name = "Glim 44"
+at = [-60.0, 3.0, -65.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-45"
+name = "Glim 45"
+at = [-52.206, 3.0, -69.5]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-46"
+name = "Glim 46"
+at = [-52.206, 3.0, -78.5]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-47"
+name = "Glim 47"
+at = [-60.0, 3.0, -83.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-48"
+name = "Glim 48"
+at = [-67.794, 3.0, -78.5]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-49"
+name = "Glim 49"
+at = [-67.794, 3.0, -69.5]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-50"
+name = "Glim 50"
+at = [60.0, 60.0, 70.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-51"
+name = "Glim 51"
+at = [60.0, 60.0, 77.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "glim-52"
+name = "Glim 52"
+at = [60.0, 60.0, 84.0]
+
+[entity.Model]
+mesh = "glim"
+
+[entity.Stand]
+lift = 0.8
+
+[entity.Glim]
+
+[[entity]]
+id = "floater-4"
+name = "Floater 4"
+at = [84.0, 60.0, 16.0]
+
+[entity.Model]
+mesh = "floater"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "floater"
+reach = 15.0
+speed = 3.6
+health = 2
+
+[[entity]]
+id = "floater-5"
+name = "Floater 5"
+at = [70.0, 60.0, -40.0]
+
+[entity.Model]
+mesh = "floater"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "floater"
+reach = 15.0
+speed = 3.6
+health = 2
+
+[[entity]]
+id = "floater-6"
+name = "Floater 6"
+at = [16.0, 60.0, 96.0]
+
+[entity.Model]
+mesh = "floater"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "floater"
+reach = 15.0
+speed = 3.6
+health = 2
+
+[[entity]]
+id = "floater-7"
+name = "Floater 7"
+at = [-96.0, 60.0, -6.0]
+
+[entity.Model]
+mesh = "floater"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "floater"
+reach = 15.0
+speed = 3.6
+health = 2
+
+[[entity]]
+id = "floater-8"
+name = "Floater 8"
+at = [-40.0, 60.0, -110.0]
+
+[entity.Model]
+mesh = "floater"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "floater"
+reach = 15.0
+speed = 3.6
+health = 2
+
+[[entity]]
+id = "floater-9"
+name = "Floater 9"
+at = [40.0, 60.0, -60.0]
+
+[entity.Model]
+mesh = "floater"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "floater"
+reach = 15.0
+speed = 3.6
+health = 2
+
+[[entity]]
+id = "hopper-1"
+name = "Hopper 1"
+at = [104.0, 60.0, -16.0]
+
+[entity.Model]
+mesh = "hopper"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "hopper"
+reach = 12.0
+speed = 3.4
+health = 3
+
+[[entity]]
+id = "hopper-2"
+name = "Hopper 2"
+at = [50.0, 60.0, 56.0]
+
+[entity.Model]
+mesh = "hopper"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "hopper"
+reach = 12.0
+speed = 3.4
+health = 3
+
+[[entity]]
+id = "hopper-3"
+name = "Hopper 3"
+at = [-70.0, 60.0, -40.0]
+
+[entity.Model]
+mesh = "hopper"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "hopper"
+reach = 12.0
+speed = 3.4
+health = 3
+
+[[entity]]
+id = "hopper-4"
+name = "Hopper 4"
+at = [-10.0, 60.0, 86.0]
+
+[entity.Model]
+mesh = "hopper"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "hopper"
+reach = 12.0
+speed = 3.4
+health = 3
+
+[[entity]]
+id = "hopper-5"
+name = "Hopper 5"
+at = [96.0, 60.0, 70.0]
+
+[entity.Model]
+mesh = "hopper"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "hopper"
+reach = 12.0
+speed = 3.4
+health = 3
+
+[[entity]]
+id = "hopper-6"
+name = "Hopper 6"
+at = [-120.0, 60.0, -80.0]
+
+[entity.Model]
+mesh = "hopper"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "hopper"
+reach = 12.0
+speed = 3.4
+health = 3
+
+[[entity]]
+id = "brute-1"
+name = "Brute 1"
+at = [-40.0, 16.0, 52.0]
+
+[entity.Model]
+mesh = "brute"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "brute"
+reach = 14.0
+speed = 2.6
+health = 9
+
+[[entity]]
+id = "brute-2"
+name = "Brute 2"
+at = [-18.0, 16.0, 48.0]
+
+[entity.Model]
+mesh = "brute"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "brute"
+reach = 14.0
+speed = 2.6
+health = 9
+
+[[entity]]
+id = "brute-3"
+name = "Brute 3"
+at = [-90.0, 60.0, 56.0]
+
+[entity.Model]
+mesh = "brute"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "brute"
+reach = 14.0
+speed = 2.6
+health = 9
+
+[[entity]]
+id = "brute-4"
+name = "Brute 4"
+at = [30.0, 60.0, -90.0]
+
+[entity.Model]
+mesh = "brute"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "brute"
+reach = 14.0
+speed = 2.6
+health = 9
+
+[[entity]]
+id = "brute-5"
+name = "Brute 5"
+at = [6.0, 60.0, 120.0]
+
+[entity.Model]
+mesh = "brute"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "brute"
+reach = 14.0
+speed = 2.6
+health = 9
+
+[[entity]]
+id = "puff-1"
+name = "Puff 1"
+at = [110.0, 60.0, 14.0]
+
+[entity.Model]
+mesh = "roamer"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "puff"
+reach = 11.0
+speed = 3.8
+health = 2
+
+[[entity]]
+id = "puff-2"
+name = "Puff 2"
+at = [74.0, 60.0, 20.0]
+
+[entity.Model]
+mesh = "roamer"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "puff"
+reach = 11.0
+speed = 3.8
+health = 2
+
+[[entity]]
+id = "puff-3"
+name = "Puff 3"
+at = [-60.0, 60.0, 100.0]
+
+[entity.Model]
+mesh = "roamer"
+
+[entity.Stand]
+
+[entity.Foe]
+kind = "puff"
+reach = 11.0
+speed = 3.8
+health = 2
+
+[[entity]]
+id = "lights-1"
+name = "Lights 1"
+at = [90.0, 0.0, 0.0]
+
+[entity.Scatter]
+mesh = "shroomlet"
+ground = "gloom"
+radius = 50.0
+density = 2.2
+seed = 4
+lowest = 1.2
+steep = 30.0
+vary = 0.6
+sway = 0.04
+
+[[entity]]
+id = "lights-2"
+name = "Lights 2"
+at = [-60.0, 0.0, -20.0]
+
+[entity.Scatter]
+mesh = "shroomlet"
+ground = "gloom"
+radius = 54.0
+density = 2.2
+seed = 5
+lowest = 1.2
+steep = 30.0
+vary = 0.6
+sway = 0.04
+
+[[entity]]
+id = "lights-3"
+name = "Lights 3"
+at = [20.0, 0.0, 100.0]
+
+[entity.Scatter]
+mesh = "shroomlet"
+ground = "gloom"
+radius = 50.0
+density = 2.2
+seed = 6
+lowest = 1.2
+steep = 30.0
+vary = 0.6
+sway = 0.04
+
+[[entity]]
+id = "lights-4"
+name = "Lights 4"
+at = [-40.0, 0.0, -100.0]
+
+[entity.Scatter]
+mesh = "shroomlet"
+ground = "gloom"
+radius = 44.0
+density = 2.2
+seed = 7
+lowest = 1.2
+steep = 30.0
+vary = 0.6
+sway = 0.04
+
+[[entity]]
+id = "lights-5"
+name = "Lights 5"
+at = [-32.0, 0.0, 42.0]
+
+[entity.Scatter]
+mesh = "shroomlet"
+ground = "gloom"
+radius = 30.0
+density = 2.2
+seed = 8
+lowest = 1.2
+steep = 30.0
+vary = 0.6
+sway = 0.04
+
+[[entity]]
+id = "moss-1"
+name = "Moss 1"
+at = [100.0, 0.0, 0.0]
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+radius = 40.0
+density = 70.0
+seed = 4
+lowest = 1.4
+steep = 30.0
+vary = 0.5
+lean = 0.5
+sway = 0.7
+
+[[entity]]
+id = "moss-2"
+name = "Moss 2"
+at = [20.0, 0.0, -30.0]
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+radius = 40.0
+density = 70.0
+seed = 5
+lowest = 1.4
+steep = 30.0
+vary = 0.5
+lean = 0.5
+sway = 0.7
+
+[[entity]]
+id = "moss-3"
+name = "Moss 3"
+at = [-80.0, 0.0, -20.0]
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+radius = 44.0
+density = 70.0
+seed = 6
+lowest = 1.4
+steep = 30.0
+vary = 0.5
+lean = 0.5
+sway = 0.7
+
+[[entity]]
+id = "moss-4"
+name = "Moss 4"
+at = [10.0, 0.0, 100.0]
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+radius = 44.0
+density = 70.0
+seed = 7
+lowest = 1.4
+steep = 30.0
+vary = 0.5
+lean = 0.5
+sway = 0.7
+
+[[entity]]
+id = "moss-5"
+name = "Moss 5"
+at = [-100.0, 0.0, 70.0]
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+radius = 36.0
+density = 70.0
+seed = 8
+lowest = 1.4
+steep = 30.0
+vary = 0.5
+lean = 0.5
+sway = 0.7
+
+[[entity]]
+id = "stones-1"
+name = "Stones 1"
+at = [0.0, 0.0, 0.0]
+
+[entity.Scatter]
+mesh = "rock"
+ground = "gloom"
+radius = 0.0
+density = 0.08
+seed = 4
+lowest = 0.6
+vary = 0.8
+sink = 0.3
+trunk = 1.5
+
+[[entity]]
+id = "lamp-1"
+name = "Lamp 1"
+at = [-32.0, 20.0, 44.0]
+
+[entity.Light]
+color = [0.35, 1.0, 0.85]
+power = 1600.0
+reach = 40.0
+
+[[entity]]
+id = "lamp-2"
+name = "Lamp 2"
+at = [4.0, 15.0, 24.0]
+
+[entity.Light]
+color = [0.7, 0.4, 1.0]
+power = 500.0
+reach = 22.0
+
+[[entity]]
+id = "lamp-3"
+name = "Lamp 3"
+at = [-66.0, 16.0, 62.0]
+
+[entity.Light]
+color = [0.7, 0.4, 1.0]
+power = 500.0
+reach = 22.0
+
+[[entity]]
+id = "lamp-4"
+name = "Lamp 4"
+at = [70.0, 44.0, 96.0]
+
+[entity.Light]
+color = [0.8, 0.45, 1.0]
+power = 2600.0
+reach = 46.0
+
+[[entity]]
+id = "lamp-5"
+name = "Lamp 5"
+at = [4.0, 12.0, -38.0]
+
+[entity.Light]
+color = [0.9, 0.4, 0.8]
+power = 900.0
+reach = 34.0
+
+[[entity]]
+id = "lamp-6"
+name = "Lamp 6"
+at = [100.0, 14.0, 8.0]
+
+[entity.Light]
+color = [0.4, 1.0, 0.9]
+power = 700.0
+reach = 28.0
+
+[[entity]]
+id = "air-1"
+name = "Air 1"
+at = [90.0, 8.0, 0.0]
+
+[entity.Particles]
+effect = "spores"
+
+[[entity]]
+id = "air-2"
+name = "Air 2"
+at = [0.0, 10.0, -36.0]
+
+[entity.Particles]
+effect = "spores"
+
+[[entity]]
+id = "air-3"
+name = "Air 3"
+at = [-32.0, 12.0, 44.0]
+
+[entity.Particles]
+effect = "spores"
+
+[[entity]]
+id = "air-4"
+name = "Air 4"
+at = [66.0, 30.0, 92.0]
+
+[entity.Particles]
+effect = "spores"
+
+[[entity]]
+id = "air-5"
+name = "Air 5"
+at = [-80.0, 10.0, -20.0]
+
+[entity.Particles]
+effect = "spores"
+
+[[entity]]
+id = "sound-1"
+name = "Sound 1"
+at = [0.0, 20.0, 0.0]
+
+[entity.Speaker]
+sound = "wind"
+volume = 0.35
+radius = 140.0

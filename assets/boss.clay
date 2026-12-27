@@ -1,0 +1,278 @@
+format = 1
+detail = 0.13
+
+[[joint]]
+name = "body"
+at = [0.0, 2.4, 0.0]
+
+[[joint]]
+name = "head"
+parent = "body"
+at = [0.0, 3.6, 0.4]
+
+[[joint]]
+name = "arm_l"
+parent = "body"
+at = [-2.2, 2.9, 0.0]
+mirror = true
+
+[[shape]]
+form = "ball"
+at = [0.0, 2.5, 0.0]
+size = [4.6, 3.4, 3.6]
+color = "#2b2f5e"
+top = "#4a5398"
+steep = 50.0
+joint = "body"
+roughness = 0.9
+
+[[shape]]
+form = "ball"
+at = [-1.6, 1.7, 0.2]
+size = [2.4, 2.0, 2.4]
+color = "#2b2f5e"
+top = "#4a5398"
+steep = 50.0
+blend = 0.3
+mirror = true
+joint = "body"
+roughness = 0.9
+
+[[shape]]
+form = "ball"
+at = [0.0, 1.3, 0.2]
+size = [2.6, 1.7, 2.4]
+color = "#2b2f5e"
+blend = 0.3
+joint = "body"
+roughness = 0.9
+
+[[shape]]
+form = "ball"
+at = [-1.2, 3.7, -0.5]
+size = [2.1, 1.7, 1.9]
+color = "#2b2f5e"
+top = "#4a5398"
+steep = 50.0
+blend = 0.3
+mirror = true
+joint = "body"
+roughness = 0.9
+
+[[shape]]
+form = "limb"
+at = [0.0, 1.0, 0.0]
+to = [0.3, 0.1, -0.6]
+ends = [0.7, 0.1]
+color = "#2b2f5e"
+blend = 0.4
+joint = "body"
+roughness = 0.9
+
+[[shape]]
+form = "ball"
+at = [0.0, 3.3, 1.1]
+size = [2.7, 2.5, 1.7]
+color = "#f6efe2"
+apart = true
+joint = "head"
+
+[[shape]]
+form = "limb"
+at = [-0.9, 4.1, 1.0]
+to = [-2.0, 5.4, 1.1]
+ends = [0.32, 0.05]
+color = "#f6efe2"
+apart = true
+mirror = true
+joint = "head"
+
+[[shape]]
+form = "ball"
+at = [-0.6, 3.3, 1.82]
+size = [0.62, 0.95, 0.36]
+color = "#120e22"
+apart = true
+mirror = true
+turn = [0.0, 0.0, -14.0]
+joint = "head"
+
+[[shape]]
+form = "ball"
+at = [-0.56, 3.24, 1.98]
+size = [0.22, 0.32, 0.12]
+color = "#ffd84a"
+apart = true
+mirror = true
+glow = 2.0
+joint = "head"
+
+[[shape]]
+form = "box"
+at = [0.0, 2.42, 1.68]
+size = [1.0, 0.12, 0.3]
+color = "#120e22"
+apart = true
+round = 0.05
+joint = "head"
+
+[[shape]]
+form = "ring"
+at = [0.0, 4.55, 0.9]
+size = [1.7, 0.34, 1.5]
+color = "#ffcf3f"
+apart = true
+joint = "head"
+metal = 0.6
+roughness = 0.3
+
+[[shape]]
+form = "star"
+at = [0.0, 4.95, 1.6]
+size = [0.6, 0.8, 0.24]
+color = "#ffcf3f"
+points = 4
+round = 0.03
+apart = true
+joint = "head"
+metal = 0.6
+roughness = 0.3
+
+[[shape]]
+form = "star"
+at = [-0.75, 4.95, 1.25]
+size = [0.6, 0.8, 0.24]
+color = "#ffcf3f"
+points = 4
+round = 0.03
+apart = true
+joint = "head"
+metal = 0.6
+roughness = 0.3
+
+[[shape]]
+form = "star"
+at = [0.75, 4.95, 1.25]
+size = [0.6, 0.8, 0.24]
+color = "#ffcf3f"
+points = 4
+round = 0.03
+apart = true
+joint = "head"
+metal = 0.6
+roughness = 0.3
+
+[[shape]]
+form = "ball"
+at = [-3.2, 2.0, 0.7]
+size = [1.6, 1.5, 1.7]
+color = "#4a5398"
+apart = true
+mirror = true
+joint = "arm_l"
+roughness = 0.9
+
+[[shape]]
+form = "limb"
+at = [-3.65, 1.7, 1.2]
+to = [-3.79, 1.2, 1.95]
+ends = [0.24, 0.06]
+color = "#ffd84a"
+apart = true
+mirror = true
+joint = "arm_l"
+glow = 0.5
+
+[[shape]]
+form = "limb"
+at = [-3.2, 1.7, 1.2]
+to = [-3.25, 1.2, 1.95]
+ends = [0.24, 0.06]
+color = "#ffd84a"
+apart = true
+mirror = true
+joint = "arm_l"
+glow = 0.5
+
+[[shape]]
+form = "limb"
+at = [-2.75, 1.7, 1.2]
+to = [-2.71, 1.2, 1.95]
+ends = [0.24, 0.06]
+color = "#ffd84a"
+apart = true
+mirror = true
+joint = "arm_l"
+glow = 0.5
+
+[[clip]]
+name = "idle"
+seconds = 2.4
+
+[clip.turn]
+arm_l = [[0.0, 0.0, 0.0, -6.0], [1.2, 0.0, 0.0, 6.0]]
+arm_r = [[0.0, 0.0, 0.0, 6.0], [1.2, 0.0, 0.0, -6.0]]
+head = [[0.0, 0.0, 4.0, 0.0], [1.2, 0.0, -4.0, 0.0]]
+
+[clip.move]
+body = [[0.0, 0.0, 0.0, 0.0], [1.2, 0.0, 0.35, 0.0]]
+
+[[clip]]
+name = "draw"
+seconds = 0.7
+loop = false
+
+[clip.turn]
+body = [[0.0, 0.0, 0.0, 0.0], [0.5, 0.0, -20.0, 0.0]]
+arm_l = [[0.0, 0.0, 0.0, 0.0], [0.5, 0.0, -150.0, -20.0]]
+arm_r = [[0.0, 0.0, 0.0, 0.0], [0.5, 0.0, -150.0, 20.0]]
+
+[clip.move]
+body = [[0.0, 0.0, 0.0, 0.0], [0.5, 0.0, 0.5, -0.6]]
+
+[[clip]]
+name = "slam"
+seconds = 0.6
+loop = false
+
+[clip.turn]
+body = [[0.0, 0.0, -20.0, 0.0], [0.15, 0.0, 24.0, 0.0], [0.6, 0.0, 14.0, 0.0]]
+arm_l = [[0.0, 0.0, -150.0, -20.0], [0.15, 0.0, -40.0, 0.0], [0.6, 0.0, -30.0, 0.0]]
+arm_r = [[0.0, 0.0, -150.0, 20.0], [0.15, 0.0, -40.0, 0.0], [0.6, 0.0, -30.0, 0.0]]
+
+[clip.size]
+body = [[0.0, 1.0, 1.0, 1.0], [0.15, 1.2, 0.75, 1.2], [0.6, 1.0, 1.0, 1.0]]
+
+[[clip]]
+name = "charge"
+seconds = 0.4
+
+[clip.turn]
+body = [[0.0, 0.0, 26.0, 0.0]]
+arm_l = [[0.0, 0.0, 60.0, -20.0], [0.2, 0.0, 75.0, -20.0]]
+arm_r = [[0.0, 0.0, 75.0, 20.0], [0.2, 0.0, 60.0, 20.0]]
+
+[[clip]]
+name = "roar"
+seconds = 1.0
+
+[clip.turn]
+head = [[0.0, 0.0, -18.0, -6.0], [0.12, 0.0, -22.0, 6.0], [0.24, 0.0, -18.0, -6.0], [0.36, 0.0, -22.0, 6.0], [0.48, 0.0, -18.0, -6.0], [0.6, 0.0, -22.0, 6.0], [0.8, 0.0, -18.0, 0.0]]
+arm_l = [[0.0, 0.0, 0.0, -60.0]]
+arm_r = [[0.0, 0.0, 0.0, 60.0]]
+
+[clip.size]
+body = [[0.0, 1.1, 1.1, 1.1], [0.5, 1.16, 1.12, 1.16]]
+
+[[clip]]
+name = "stun"
+seconds = 1.6
+
+[clip.turn]
+body = [[0.0, 0.0, 20.0, -6.0], [0.8, 0.0, 20.0, 6.0]]
+head = [[0.0, 0.0, 20.0, -10.0], [0.8, 0.0, 20.0, 10.0]]
+arm_l = [[0.0, 0.0, -20.0, 0.0]]
+arm_r = [[0.0, 0.0, -20.0, 0.0]]
+
+[clip.move]
+body = [[0.0, 0.0, -0.9, 0.0], [0.8, 0.0, -0.8, 0.0]]

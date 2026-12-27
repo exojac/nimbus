@@ -1,0 +1,40 @@
+format = 1
+tempo = 148
+echo = 0.15
+
+[[voice]]
+wave = "saw"
+volume = 0.16
+bright = 1800
+notes = "c4:0.5 .:0.5 c4:0.5 eb4:0.5 .:0.5 g4:0.5 f#4:0.5 f4:0.5 | c4:0.5 .:0.5 c4:0.5 eb4:0.5 .:0.5 bb4:0.5 ab4:0.5 g4:0.5 | ab3:0.5 .:0.5 ab3:0.5 c4:0.5 .:0.5 eb4:0.5 d4:0.5 c4:0.5 | g3:0.5 .:0.5 b3:0.5 d4:0.5 .:0.5 f4:0.5 eb4:0.5 d4:0.5"
+
+[[voice]]
+wave = "bass"
+volume = 0.42
+notes = "c2:0.5 c2:0.5 c3:0.5 c2:0.5 c2:0.5 c2:0.5 eb2:0.5 g2:0.5 | c2:0.5 c2:0.5 c3:0.5 c2:0.5 c2:0.5 c2:0.5 bb1:0.5 b1:0.5 | ab1:0.5 ab1:0.5 ab2:0.5 ab1:0.5 ab1:0.5 ab1:0.5 c2:0.5 eb2:0.5 | g1:0.5 g1:0.5 g2:0.5 g1:0.5 g1:0.5 g1:0.5 b1:0.5 d2:0.5"
+
+[[voice]]
+wave = "pad"
+volume = 0.24
+bright = 1500
+notes = "c3+eb3+g3:4 | c3+eb3+g3:4 | ab2+c3+eb3:4 | g2+b2+d3:4"
+
+[[voice]]
+wave = "flute"
+volume = 0.26
+notes = ".:16 | g5:1.5 f5:0.5 eb5 c5 | d5:1 eb5 g5:2 | ab5:1.5 g5:0.5 eb5 c5 | b4:2 d5:2 | g5:1.5 ab5:0.5 bb5 g5 | c6:3 bb5 | ab5:1 g5 f5 eb5 | d5:4"
+
+[[voice]]
+wave = "kick"
+volume = 0.42
+notes = "x x x x"
+
+[[voice]]
+wave = "snare"
+volume = 0.24
+notes = ". x . x"
+
+[[voice]]
+wave = "hat"
+volume = 0.12
+notes = "x:0.5"

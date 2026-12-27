@@ -1,0 +1,20 @@
+format = 1
+detail = 0.4
+
+[[shape]]
+form = "drum"
+at = [0.0, -14.0, 0.0]
+size = [3.4, 28.0, 3.4]
+color = "#b9a48e"
+tip = 0.8
+round = 0.4
+bumps = 0.2
+grain = 2.0
+vary = 0.1
+
+[[shape]]
+form = "drum"
+at = [0.0, -0.55, 0.0]
+size = [5.4, 0.9, 4.0]
+color = "#d3bfa6"
+round = 0.3

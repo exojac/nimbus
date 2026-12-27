@@ -1,0 +1,275 @@
+format = 1
+start = "go"
+
+[[act]]
+name = "go"
+by = "speed"
+clips = [["idle", 0.0], ["run", 7.0]]
+
+[[act]]
+name = "rise"
+clip = "rise"
+loop = false
+
+[[act]]
+name = "fall"
+clip = "fall"
+
+[[act]]
+name = "strike"
+clip = "strike"
+loop = false
+
+[[act]]
+name = "backhand"
+clip = "backhand"
+loop = false
+
+[[act]]
+name = "plunge"
+clip = "plunge"
+loop = false
+
+[[act]]
+name = "flip"
+clip = "flip"
+loop = false
+
+[[act]]
+name = "dash"
+clip = "dash"
+
+[[act]]
+name = "slam"
+clip = "slam"
+loop = false
+
+[[act]]
+name = "cling"
+clip = "cling"
+
+[[act]]
+name = "swim"
+clip = "swim"
+
+[[act]]
+name = "sit"
+clip = "sit"
+
+[[act]]
+name = "cheer"
+clip = "cheer"
+
+[[act]]
+name = "ouch"
+clip = "ouch"
+loop = false
+
+[[turn]]
+to = "strike"
+when = "strike"
+fade = 0.04
+
+[[turn]]
+to = "backhand"
+when = "backhand"
+fade = 0.04
+
+[[turn]]
+to = "plunge"
+when = "plunge"
+fade = 0.04
+
+[[turn]]
+to = "flip"
+when = "flip"
+fade = 0.06
+
+[[turn]]
+to = "ouch"
+when = "ouch"
+fade = 0.04
+
+[[turn]]
+to = "slam"
+when = "slam"
+fade = 0.04
+
+[[turn]]
+to = "dash"
+when = "dash"
+fade = 0.04
+
+[[turn]]
+from = "strike"
+to = "go"
+when = "done"
+fade = 0.12
+
+[[turn]]
+from = "backhand"
+to = "go"
+when = "done"
+fade = 0.12
+
+[[turn]]
+from = "plunge"
+to = "fall"
+when = "done"
+fade = 0.12
+
+[[turn]]
+from = "plunge"
+to = "go"
+when = "air < 0.5 and done"
+fade = 0.1
+
+[[turn]]
+from = "ouch"
+to = "go"
+when = "done"
+fade = 0.12
+
+[[turn]]
+from = "flip"
+to = "fall"
+when = "done"
+fade = 0.12
+
+[[turn]]
+from = "flip"
+to = "go"
+when = "air < 0.5"
+fade = 0.08
+
+[[turn]]
+from = "slam"
+to = "go"
+when = "air < 0.5"
+fade = 0.1
+
+[[turn]]
+from = "dash"
+to = "go"
+when = "dashing < 0.5"
+fade = 0.1
+
+[[turn]]
+from = "go"
+to = "cling"
+when = "clinging > 0.5"
+fade = 0.06
+
+[[turn]]
+from = "go"
+to = "swim"
+when = "swimming > 0.5"
+fade = 0.15
+
+[[turn]]
+from = "rise"
+to = "cling"
+when = "clinging > 0.5"
+fade = 0.06
+
+[[turn]]
+from = "rise"
+to = "swim"
+when = "swimming > 0.5"
+fade = 0.15
+
+[[turn]]
+from = "fall"
+to = "cling"
+when = "clinging > 0.5"
+fade = 0.06
+
+[[turn]]
+from = "fall"
+to = "swim"
+when = "swimming > 0.5"
+fade = 0.15
+
+[[turn]]
+from = "flip"
+to = "cling"
+when = "clinging > 0.5"
+fade = 0.06
+
+[[turn]]
+from = "flip"
+to = "swim"
+when = "swimming > 0.5"
+fade = 0.15
+
+[[turn]]
+from = "cling"
+to = "fall"
+when = "clinging < 0.5"
+fade = 0.06
+
+[[turn]]
+from = "swim"
+to = "go"
+when = "swimming < 0.5"
+fade = 0.12
+
+[[turn]]
+from = "go"
+to = "sit"
+when = "sitting > 0.5"
+fade = 0.2
+
+[[turn]]
+from = "sit"
+to = "go"
+when = "sitting < 0.5"
+fade = 0.15
+
+[[turn]]
+from = "go"
+to = "cheer"
+when = "cheering > 0.5"
+fade = 0.12
+
+[[turn]]
+from = "cheer"
+to = "go"
+when = "cheering < 0.5"
+fade = 0.15
+
+[[turn]]
+from = "go"
+to = "rise"
+when = "air > 0.5 and rise > 0.5"
+fade = 0.05
+
+[[turn]]
+from = "go"
+to = "fall"
+when = "air > 0.5 and rise < 0.5"
+fade = 0.15
+
+[[turn]]
+from = "rise"
+to = "fall"
+when = "rise < 0.5"
+fade = 0.15
+
+[[turn]]
+from = "rise"
+to = "go"
+when = "air < 0.5"
+fade = 0.08
+
+[[turn]]
+from = "fall"
+to = "rise"
+when = "rise > 0.5"
+fade = 0.05
+
+[[turn]]
+from = "fall"
+to = "go"
+when = "air < 0.5"
+fade = 0.08

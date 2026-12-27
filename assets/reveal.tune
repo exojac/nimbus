@@ -1,0 +1,8 @@
+format = 1
+tempo = 180
+echo = 0.4
+
+[[voice]]
+wave = "bell"
+volume = 0.4
+notes = "e6:0.25 g6:0.25 b6:0.25 e7:1.5"

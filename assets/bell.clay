@@ -1,0 +1,44 @@
+format = 1
+detail = 0.06
+
+[[shape]]
+form = "limb"
+at = [-0.7, -0.4, 0.0]
+to = [-0.7, 1.9, 0.0]
+ends = [0.09, 0.08]
+color = "#7c4a2c"
+mirror = true
+
+[[shape]]
+form = "limb"
+at = [-0.85, 1.85, 0.0]
+to = [0.85, 1.85, 0.0]
+ends = [0.09, 0.09]
+color = "#7c4a2c"
+
+[[shape]]
+form = "drum"
+at = [0.0, 1.2, 0.0]
+size = [0.85, 0.8, 0.85]
+color = "#ffcf3f"
+tip = 0.55
+round = 0.08
+metal = 0.7
+roughness = 0.3
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.76, 0.0]
+size = [0.22, 0.22, 0.22]
+color = "#a8693d"
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.0, 1.55, 0.0]
+size = [0.45, 0.3, 0.45]
+color = "#ffcf3f"
+apart = true
+metal = 0.7
+roughness = 0.3

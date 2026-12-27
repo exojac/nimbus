@@ -1,0 +1,53 @@
+format = 1
+detail = 0.45
+
+[[shape]]
+form = "ball"
+at = [0.45, 9.0, 0.0]
+size = [9.0, 4.68, 9.0]
+color = "#7a3fd0"
+top = "#a566f0"
+steep = 60.0
+glow = 0.18
+
+[[shape]]
+form = "drum"
+at = [0.45, 6.3, 0.0]
+size = [11.7, 3.78, 11.7]
+color = "#e8dcff"
+cut = true
+blend = 0.18
+glow = 0.27
+
+[[shape]]
+form = "limb"
+at = [0.0, -0.4, 0.0]
+to = [0.45, 9.0, 0.0]
+ends = [1.17, 0.72]
+color = "#e8dcff"
+glow = 0.1
+blend = 0.18
+
+[[shape]]
+form = "ball"
+at = [3.42, 10.53, 0.0]
+size = [1.53, 0.99, 1.53]
+color = "#fff0ff"
+glow = 0.18
+blend = 0.01
+
+[[shape]]
+form = "ball"
+at = [-1.035, 10.53, 2.584]
+size = [1.53, 0.99, 1.53]
+color = "#fff0ff"
+glow = 0.18
+blend = 0.01
+
+[[shape]]
+form = "ball"
+at = [-1.035, 10.53, -2.584]
+size = [1.53, 0.99, 1.53]
+color = "#fff0ff"
+glow = 0.18
+blend = 0.01

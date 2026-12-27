@@ -1,0 +1,30 @@
+format = 1
+tempo = 66
+echo = 0.5
+
+[[voice]]
+wave = "pad"
+volume = 0.3
+bright = 800
+attack = 1.2
+notes = "a2+e3+c4:8 | f2+c3+ab3:8 | d3+a3+f4:8 | e3+b3+g#4:8"
+
+[[voice]]
+wave = "bell"
+volume = 0.24
+notes = ".:2 a5 e5 | .:3 c6 | .:2 ab5 f5 | .:4 | .:1 d5 a5 f5 | .:4 | .:2 g#5 b5 | e5:2 .:2"
+
+[[voice]]
+wave = "marimba"
+volume = 0.24
+notes = "a3:0.5 .:0.5 e4:0.5 .:1.5 c4:0.5 .:0.5"
+
+[[voice]]
+wave = "flute"
+volume = 0.22
+notes = ".:64 | e5:3 d5 | c5:2 a4:2 | c5:3 ab4 | f4:4 | f5:3 e5 | d5:2 a4:2 | b4:2 d5 b4 | g#4:4"
+
+[[voice]]
+wave = "bass"
+volume = 0.32
+notes = "a1:8 | f1:8 | d2:8 | e2:8"

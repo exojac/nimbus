@@ -1,0 +1,9 @@
+format = 1
+detail = 0.06
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.0, 0.0]
+size = [0.6, 0.6, 0.6]
+color = "#ff5fa8"
+glow = 2.2

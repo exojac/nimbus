@@ -1,0 +1,48 @@
+format = 1
+detail = 0.3
+
+[[shape]]
+form = "limb"
+at = [0.0, -0.6, 0.0]
+to = [0.0, 2.0, 0.0]
+ends = [0.4, 0.3]
+color = "#7a5140"
+
+[[shape]]
+form = "drum"
+at = [0.0, 2.4, 0.0]
+size = [4.0, 2.4, 4.0]
+color = "#2c7d73"
+tip = 0.12
+round = 0.3
+top = "#f4fbff"
+steep = 66.0
+blend = 0.12
+bumps = 0.14
+grain = 1.1
+
+[[shape]]
+form = "drum"
+at = [0.0, 4.0, 0.0]
+size = [3.1, 2.2, 3.1]
+color = "#2c7d73"
+tip = 0.12
+round = 0.3
+top = "#f4fbff"
+steep = 66.0
+blend = 0.12
+bumps = 0.14
+grain = 1.1
+
+[[shape]]
+form = "drum"
+at = [0.0, 5.5, 0.0]
+size = [2.1, 2.2, 2.1]
+color = "#2c7d73"
+tip = 0.12
+round = 0.3
+top = "#f4fbff"
+steep = 66.0
+blend = 0.12
+bumps = 0.14
+grain = 1.1

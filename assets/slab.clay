@@ -1,0 +1,19 @@
+format = 1
+detail = 0.25
+
+[[shape]]
+form = "drum"
+at = [0.0, -0.6, 0.0]
+size = [4.6, 1.2, 4.6]
+color = "#e0a066"
+top = "#f3cf8e"
+round = 0.3
+bumps = 0.1
+grain = 1.5
+
+[[shape]]
+form = "ring"
+at = [0.0, 0.02, 0.0]
+size = [3.2, 0.14, 3.2]
+color = "#c9713f"
+apart = true

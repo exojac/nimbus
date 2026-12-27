@@ -1,0 +1,39 @@
+format = 1
+tempo = 88
+echo = 0.35
+
+[[voice]]
+wave = "pad"
+volume = 0.22
+bright = 1100
+notes = "d3+a3+f#4:4 | d3+a3+f#4:4 | eb3+bb3+g4:4 | d3+a3+f#4:4 | c3+g3+eb4:4 | eb3+bb3+g4:4 | d3+a3+f#4:8"
+
+[[voice]]
+wave = "marimba"
+volume = 0.34
+notes = "d4:0.5 a4:0.5 d5:0.5 a4:0.5 f#4:0.5 a4:0.5 d5:0.5 a4:0.5 | d4:0.5 a4:0.5 eb5:0.5 d5:0.5 f#4:0.5 a4:0.5 d5:0.5 a4:0.5 | eb4:0.5 bb4:0.5 eb5:0.5 bb4:0.5 g4:0.5 bb4:0.5 eb5:0.5 bb4:0.5 | d4:0.5 a4:0.5 d5:0.5 a4:0.5 f#4:0.5 a4:0.5 f#4:0.5 d4:0.5"
+
+[[voice]]
+wave = "flute"
+volume = 0.33
+notes = ".:16 | d5:1.5 eb5:0.5 f#5 g5 | a5:2 g5:0.5 f#5:0.5 eb5 | g5:1.5 f#5:0.5 eb5 d5 | d5:3 . | c5:1 d5 eb5 g5 | bb5:1.5 a5:0.5 g5 eb5 | f#5:1.5 g5:0.25 f#5:0.25 eb5 d5 | d5:3 ."
+
+[[voice]]
+wave = "bass"
+volume = 0.36
+notes = "d2:1.5 d2:0.5 a1 d2"
+
+[[voice]]
+wave = "kick"
+volume = 0.32
+notes = "x:1.5 x:0.5 x:2"
+
+[[voice]]
+wave = "hat"
+volume = 0.1
+notes = "x:0.5 x:0.25 x:0.25 x:0.5 x:0.5"
+
+[[voice]]
+wave = "snare"
+volume = 0.12
+notes = ".:3 x:0.5 x:0.5"
