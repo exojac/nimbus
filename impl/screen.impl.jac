@@ -157,7 +157,7 @@ impl Screen.way(panel: Panel) {
 
 impl Screen.news(panel: Panel, tale: Tale) {
     (x, tall) = (panel.width / 2.0, panel.height);
-    if tale.shown > 0.0 {
+    if tale.shown > 0.0 and self.boss <= 0.0 {
         seen = min(1.0, tale.shown * 1.4);
         if tale.title {
             size = 66.0;

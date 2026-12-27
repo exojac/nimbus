@@ -386,11 +386,42 @@ impl Hero.move_like_life(stage: Stage) {
 impl Hero.follow(stage: Stage) {
     run = self.run;
     self.camera.follow(stage.world(), run.at, run.facing, run.pace(), STEP);
+    clear = self.clearing();
+    self.room += (clear - self.room) * (0.4 if clear < self.room else 0.07);
+}
+
+impl Hero.clearing -> float {
+    (cx, cy, cz, wide) = self.bulk;
+    seen = self.camera.eye();
+    (fx, fy, fz) = self.camera.focus;
+    (dx, dy, dz) = (seen.x - fx, seen.y - fy, seen.z - fz);
+    long = math.hypot(dx, dy, dz);
+    if wide <= 0.0 or long < 0.1 {
+        return 1.0;
+    }
+    (dx, dy, dz) = (dx / long, dy / long, dz / long);
+    (ox, oy, oz) = (fx - cx, fy - cy, fz - cz);
+    along = ox * dx + oy * dy + oz * dz;
+    left = along * along - (ox * ox + oy * oy + oz * oz - wide * wide);
+    if left <= 0.0 {
+        return 1.0;
+    }
+    enters = -along - math.sqrt(left);
+    if enters <= 0.0 or enters >= long {
+        return 1.0;
+    }
+    return max(1.5, enters - 0.3) / long;
 }
 
 impl Hero.eye -> Perspective {
     seen = self.camera.eye();
     seen.far = 9000.0;
+    if self.room < 0.999 {
+        (fx, fy, fz) = self.camera.focus;
+        seen.x = fx + (seen.x - fx) * self.room;
+        seen.y = fy + (seen.y - fy) * self.room;
+        seen.z = fz + (seen.z - fz) * self.room;
+    }
     seen.fov += 0.16 * self.wide;
     if self.shake > 0.0 {
         seen.y += math.sin(self.shaken * 90.0) * self.shake * 0.3;

@@ -45,6 +45,8 @@ obj Hero {
         strode: float = 0.0,
         wide: float = 0.0,
         press: float = 0.0,
+        bulk: tuple[float, float, float, float] = (0.0, 0.0, 0.0, 0.0),
+        room: float = 1.0,
         fell: float = 0.0,
         blow: Blow | None = None,
         solid: list[tuple[float, float, float]] = [];
@@ -63,6 +65,7 @@ obj Hero {
     def move_like_life(stage: Stage);
     def settle(at: tuple[float, float, float], yaw: float);
     def follow(stage: Stage);
+    def clearing -> float;
     def eye -> Perspective;
     def busy -> bool;
 }

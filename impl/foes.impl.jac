@@ -329,7 +329,7 @@ impl Foes.paint(stage: Stage, beast: Beast) {
     }
     beast.coated = coat;
     if coat == "hit" {
-        stage.paint(beast.id, Coat(1.0, 1.0, 1.0, emission=0.9, amount=0.9));
+        stage.paint(beast.id, Coat(1.0, 1.0, 1.0, emission=0.45, amount=0.65));
     } elif coat == "aim" {
         stage.paint(beast.id, Coat(1.0, 0.3, 0.15, emission=0.7, amount=0.45));
     } else {
