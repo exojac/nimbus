@@ -29,7 +29,7 @@ ends = [0.13, 0.014]
 blades = 53
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 0
 
 [[shape]]
@@ -50,7 +50,7 @@ ends = [0.13, 0.014]
 blades = 53
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 1
 
 [[shape]]
@@ -71,7 +71,7 @@ ends = [0.13, 0.014]
 blades = 53
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 2
 
 [[shape]]
@@ -92,7 +92,7 @@ ends = [0.13, 0.014]
 blades = 53
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 3
 
 [[shape]]
@@ -113,7 +113,7 @@ ends = [0.13, 0.014]
 blades = 53
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 4
 
 [[shape]]
@@ -134,7 +134,7 @@ ends = [0.13, 0.014]
 blades = 53
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 5
 
 [[shape]]
@@ -155,7 +155,7 @@ ends = [0.13, 0.014]
 blades = 53
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 6
 
 [[shape]]
@@ -176,7 +176,7 @@ ends = [0.13, 0.014]
 blades = 53
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 7
 
 [[shape]]
@@ -197,7 +197,7 @@ ends = [0.13, 0.014]
 blades = 53
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 8
 
 [[shape]]
@@ -218,7 +218,7 @@ ends = [0.13, 0.014]
 blades = 53
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 9
 
 [[shape]]
@@ -329,7 +329,7 @@ ends = [0.13, 0.014]
 blades = 18
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 0
 
 [[shape]]
@@ -350,7 +350,7 @@ ends = [0.13, 0.014]
 blades = 18
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 1
 
 [[shape]]
@@ -371,7 +371,7 @@ ends = [0.13, 0.014]
 blades = 18
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 2
 
 [[shape]]
@@ -392,7 +392,7 @@ ends = [0.13, 0.014]
 blades = 18
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 3
 
 [[shape]]
@@ -413,7 +413,7 @@ ends = [0.13, 0.014]
 blades = 18
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 4
 
 [[shape]]
@@ -434,7 +434,7 @@ ends = [0.13, 0.014]
 blades = 18
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 5
 
 [[shape]]
@@ -455,7 +455,7 @@ ends = [0.13, 0.014]
 blades = 18
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 6
 
 [[shape]]
@@ -476,7 +476,7 @@ ends = [0.13, 0.014]
 blades = 18
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 7
 
 [[shape]]
@@ -587,7 +587,7 @@ ends = [0.13, 0.014]
 blades = 13
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 0
 
 [[shape]]
@@ -608,7 +608,7 @@ ends = [0.13, 0.014]
 blades = 13
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 1
 
 [[shape]]
@@ -629,7 +629,7 @@ ends = [0.13, 0.014]
 blades = 13
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 2
 
 [[shape]]
@@ -650,7 +650,7 @@ ends = [0.13, 0.014]
 blades = 13
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 3
 
 [[shape]]
@@ -671,7 +671,7 @@ ends = [0.13, 0.014]
 blades = 13
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 4
 
 [[shape]]
@@ -692,7 +692,7 @@ ends = [0.13, 0.014]
 blades = 13
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 5
 
 [[shape]]
@@ -713,7 +713,7 @@ ends = [0.13, 0.014]
 blades = 13
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 6
 
 [[shape]]
@@ -734,7 +734,7 @@ ends = [0.13, 0.014]
 blades = 13
 color = "#e9dcb0"
 top = "#fff6d8"
-roughness = 0.6
+roughness = 0.66
 seed = 7
 
 [[shape]]
@@ -747,7 +747,7 @@ color = "#d8447a"
 top = "#ffc2d4"
 leaf = 0.7
 bumps = 0.0
-roughness = 0.55
+roughness = 0.66
 seed = 1
 
 [[shape]]
@@ -760,7 +760,7 @@ color = "#d8447a"
 top = "#ffc2d4"
 leaf = 0.7
 bumps = 0.0
-roughness = 0.55
+roughness = 0.66
 seed = 1
 
 [[shape]]
@@ -773,5 +773,5 @@ color = "#d8447a"
 top = "#ffc2d4"
 leaf = 0.7
 bumps = 0.0
-roughness = 0.55
+roughness = 0.66
 seed = 1
