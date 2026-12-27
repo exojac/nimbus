@@ -28,7 +28,7 @@ color = "#17463f"
 top = "#dfeef2"
 leaf = 0.45
 bumps = 0.35
-roughness = 0.55
+roughness = 0.66
 seed = 0
 
 [[shape]]
@@ -48,7 +48,7 @@ color = "#17463f"
 top = "#dfeef2"
 leaf = 0.45
 bumps = 0.35
-roughness = 0.55
+roughness = 0.66
 seed = 1
 
 [[shape]]
@@ -68,7 +68,7 @@ color = "#17463f"
 top = "#dfeef2"
 leaf = 0.45
 bumps = 0.35
-roughness = 0.55
+roughness = 0.66
 seed = 2
 
 [[shape]]
@@ -88,7 +88,7 @@ color = "#17463f"
 top = "#dfeef2"
 leaf = 0.45
 bumps = 0.35
-roughness = 0.55
+roughness = 0.66
 seed = 3
 
 [[shape]]
@@ -108,7 +108,7 @@ color = "#17463f"
 top = "#dfeef2"
 leaf = 0.45
 bumps = 0.35
-roughness = 0.55
+roughness = 0.66
 seed = 4
 
 [[shape]]
@@ -128,7 +128,7 @@ color = "#17463f"
 top = "#dfeef2"
 leaf = 0.45
 bumps = 0.35
-roughness = 0.55
+roughness = 0.66
 seed = 5
 
 [[shape]]
@@ -148,5 +148,5 @@ color = "#17463f"
 top = "#dfeef2"
 leaf = 0.45
 bumps = 0.35
-roughness = 0.55
+roughness = 0.66
 seed = 6

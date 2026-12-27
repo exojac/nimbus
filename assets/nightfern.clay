@@ -10,7 +10,7 @@ blades = 34
 color = "#1f2f66"
 top = "#4fd0c0"
 leaf = 0.6
-roughness = 0.5
+roughness = 0.66
 seed = 0
 
 [[shape]]
@@ -23,7 +23,7 @@ blades = 34
 color = "#1f2f66"
 top = "#4fd0c0"
 leaf = 0.6
-roughness = 0.5
+roughness = 0.66
 seed = 1
 
 [[shape]]
@@ -36,7 +36,7 @@ blades = 34
 color = "#1f2f66"
 top = "#4fd0c0"
 leaf = 0.6
-roughness = 0.5
+roughness = 0.66
 seed = 2
 
 [[shape]]
@@ -49,7 +49,7 @@ blades = 34
 color = "#1f2f66"
 top = "#4fd0c0"
 leaf = 0.6
-roughness = 0.5
+roughness = 0.66
 seed = 3
 
 [[shape]]
@@ -62,7 +62,7 @@ blades = 34
 color = "#1f2f66"
 top = "#4fd0c0"
 leaf = 0.6
-roughness = 0.5
+roughness = 0.66
 seed = 4
 
 [[shape]]
@@ -75,7 +75,7 @@ blades = 34
 color = "#1f2f66"
 top = "#4fd0c0"
 leaf = 0.6
-roughness = 0.5
+roughness = 0.66
 seed = 5
 
 [[shape]]
@@ -88,7 +88,7 @@ blades = 34
 color = "#1f2f66"
 top = "#4fd0c0"
 leaf = 0.6
-roughness = 0.5
+roughness = 0.66
 seed = 6
 
 [[shape]]
@@ -101,7 +101,7 @@ blades = 34
 color = "#1f2f66"
 top = "#4fd0c0"
 leaf = 0.6
-roughness = 0.5
+roughness = 0.66
 seed = 7
 
 [[shape]]
@@ -114,5 +114,5 @@ blades = 34
 color = "#1f2f66"
 top = "#4fd0c0"
 leaf = 0.6
-roughness = 0.5
+roughness = 0.66
 seed = 8

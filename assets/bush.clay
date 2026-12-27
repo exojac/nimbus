@@ -18,7 +18,7 @@ color = "#3a6622"
 top = "#a6bf50"
 leaf = 0.6
 bumps = 0.35
-roughness = 0.55
+roughness = 0.66
 seed = 0
 
 [[shape]]
@@ -38,7 +38,7 @@ color = "#3a6622"
 top = "#a6bf50"
 leaf = 0.6
 bumps = 0.35
-roughness = 0.55
+roughness = 0.66
 seed = 1
 
 [[shape]]
@@ -58,5 +58,5 @@ color = "#3a6622"
 top = "#a6bf50"
 leaf = 0.6
 bumps = 0.35
-roughness = 0.55
+roughness = 0.66
 seed = 2
