@@ -429,27 +429,29 @@ blend = 9.0
 form = "limb"
 at = [40.0, 11.0, 40.0]
 to = [72.0, 13.0, 92.0]
-ends = [6.2, 8.7]
-color = "#8d7c72"
-texture = "rock"
+ends = [6.9, 9.4]
+color = "#b98a68"
+texture = "strata"
 name = "cave tunnel"
 cut = true
 blend = 1.5
 crag = 0.8
-blocks = [2.4, 2.0]
+blocks = [3.4, 2.4]
+ledges = [2.6, 1.0]
 
 [[shape]]
 form = "limb"
 at = [72.0, 13.0, 92.0]
 to = [112.0, 11.0, 122.0]
-ends = [8.7, 6.2]
-color = "#8d7c72"
-texture = "rock"
+ends = [9.4, 6.9]
+color = "#b98a68"
+texture = "strata"
 name = "cave tunnel east"
 cut = true
 blend = 1.5
 crag = 0.8
-blocks = [2.4, 2.0]
+blocks = [3.4, 2.4]
+ledges = [2.6, 1.0]
 
 [[shape]]
 form = "drum"
@@ -468,14 +470,15 @@ blend = 2.0
 form = "limb"
 at = [-54.0, 9.0, -106.0]
 to = [-54.0, 8.0, -56.0]
-ends = [4.9, 4.9]
-color = "#8d7c72"
-texture = "rock"
+ends = [5.6, 5.6]
+color = "#b98a68"
+texture = "strata"
 name = "cave south"
 cut = true
 blend = 1.2
 crag = 0.8
-blocks = [2.4, 2.0]
+blocks = [3.4, 2.4]
+ledges = [2.6, 1.0]
 
 [[shape]]
 name = "ramp south"
@@ -547,3 +550,29 @@ roughness = 1.0
 vary = 0.12
 grain = 4.0
 seed = 5
+
+[[shape]]
+name = "tunnel floor"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[-56, -132], [-54, -106], [-54, -56], [-52, -28]]
+color = "#c39c6a"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 4
+
+[[shape]]
+name = "cave floor"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[38, 38], [54, 64], [72, 92], [92, 108], [114, 124]]
+color = "#c39c6a"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 4

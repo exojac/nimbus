@@ -185,14 +185,15 @@ blend = 8.0
 form = "limb"
 at = [24.0, 11.0, 14.0]
 to = [-30.0, 12.0, 40.0]
-ends = [6.7, 9.7]
+ends = [7.4, 10.4]
 color = "#544a70"
 texture = "rock"
 name = "cave way"
 cut = true
 blend = 1.5
 crag = 0.8
-blocks = [2.4, 2.0]
+blocks = [3.4, 2.4]
+ledges = [2.6, 1.0]
 
 [[shape]]
 form = "ball"
@@ -228,14 +229,15 @@ grain = 9.0
 form = "limb"
 at = [-40.0, 14.0, 46.0]
 to = [-92.0, 12.0, 78.0]
-ends = [7.7, 6.2]
+ends = [8.4, 6.9]
 color = "#544a70"
 texture = "rock"
 name = "cave west way"
 cut = true
 blend = 1.5
 crag = 0.8
-blocks = [2.4, 2.0]
+blocks = [3.4, 2.4]
+ledges = [2.6, 1.0]
 
 [[shape]]
 form = "limb"

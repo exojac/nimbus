@@ -243,7 +243,7 @@ form = "limb"
 cut = true
 at = [-34.0, 12.0, 34.0]
 to = [-66.0, 12.0, 62.0]
-ends = [5.7, 6.7]
+ends = [6.4, 7.4]
 color = "#75697c"
 texture = "rock"
 blend = 1.5
@@ -252,7 +252,8 @@ bumps = 0.7
 grain = 5.0
 vary = 0.15
 crag = 0.8
-blocks = [2.4, 2.0]
+blocks = [3.4, 2.4]
+ledges = [2.6, 1.0]
 
 [[shape]]
 name = "cave hall"
@@ -293,7 +294,7 @@ form = "limb"
 cut = true
 at = [-84.0, 13.0, 84.0]
 to = [-108.0, 12.0, 142.0]
-ends = [5.7, 6.7]
+ends = [6.4, 7.4]
 color = "#75697c"
 texture = "rock"
 blend = 1.5
@@ -302,7 +303,8 @@ bumps = 0.7
 grain = 5.0
 vary = 0.15
 crag = 0.8
-blocks = [2.4, 2.0]
+blocks = [3.4, 2.4]
+ledges = [2.6, 1.0]
 
 [[shape]]
 name = "cave column 1"
