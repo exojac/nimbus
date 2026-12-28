@@ -46,7 +46,7 @@ impl Orbs.step(stage: Stage, hero: Hero) {
         if int(orb.left * 60.0) % 3 == 0 {
             stage.puff(stage.effect("trail"), orb.at);
         }
-        stage.light(orb.id, Lamp(*orb.at, 11.0, 16.0, 4.0, 10.0, radius=0.4));
+        stage.light(orb.id, Lamp(*orb.at, 8.0, 5.0, 1.4, 3.4, radius=0.4));
         if math.dist(orb.at, chest) < 0.85 {
             hero.hurt(stage, orb.at);
             orb.left = 0.0;

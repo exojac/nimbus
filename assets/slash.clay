@@ -2,32 +2,433 @@ format = 1
 detail = 0.03
 
 [[shape]]
-form = "ball"
-at = [0.0, 0.0, 0.0]
-size = [3.7, 0.07, 3.7]
-color = "#ffe9a0"
+form = "limb"
+at = [-1.589, 0, -0.845]
+to = [-1.728, 0, -0.504]
+ends = [0.006, 0.006]
+color = "#fff2c0"
 glow = 7.0
+apart = true
 
 [[shape]]
-form = "ball"
-at = [0.0, 0.0, -0.2]
-size = [3.62, 1.0, 3.5]
-color = "#ffd45a"
-cut = true
+form = "limb"
+at = [-1.728, 0, -0.504]
+to = [-1.794, 0, -0.141]
+ends = [0.006, 0.010]
+color = "#fff2c0"
 glow = 7.0
+apart = true
 
 [[shape]]
-form = "ball"
-at = [0.0, 0.03, -0.12]
-size = [3.0, 0.05, 3.0]
-color = "#8fdcff"
+form = "limb"
+at = [-1.794, 0, -0.141]
+to = [-1.786, 0, 0.227]
+ends = [0.010, 0.018]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.786, 0, 0.227]
+to = [-1.702, 0, 0.586]
+ends = [0.018, 0.028]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.702, 0, 0.586]
+to = [-1.547, 0, 0.92]
+ends = [0.028, 0.040]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.547, 0, 0.92]
+to = [-1.327, 0, 1.216]
+ends = [0.040, 0.052]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.327, 0, 1.216]
+to = [-1.052, 0, 1.461]
+ends = [0.052, 0.063]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.052, 0, 1.461]
+to = [-0.732, 0, 1.644]
+ends = [0.063, 0.073]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.732, 0, 1.644]
+to = [-0.382, 0, 1.759]
+ends = [0.073, 0.081]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.382, 0, 1.759]
+to = [-0.016, 0, 1.8]
+ends = [0.081, 0.085]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.016, 0, 1.8]
+to = [0.351, 0, 1.765]
+ends = [0.085, 0.084]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.351, 0, 1.765]
+to = [0.703, 0, 1.657]
+ends = [0.084, 0.078]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.703, 0, 1.657]
+to = [1.026, 0, 1.479]
+ends = [0.078, 0.066]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [1.026, 0, 1.479]
+to = [1.306, 0, 1.239]
+ends = [0.066, 0.048]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [1.306, 0, 1.239]
+to = [1.531, 0, 0.947]
+ends = [0.048, 0.026]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [1.531, 0, 0.947]
+to = [1.691, 0, 0.616]
+ends = [0.026, 0.006]
+color = "#fff2c0"
+glow = 7.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.572, 0, -0.392]
+to = [-1.615, 0, -0.127]
+ends = [0.006, 0.006]
+color = "#ffb52e"
 glow = 4.0
 apart = true
 
 [[shape]]
-form = "ball"
-at = [0.0, 0.03, -0.24]
-size = [2.96, 1.0, 2.92]
-color = "#8fdcff"
-cut = true
+form = "limb"
+at = [-1.615, 0, -0.127]
+to = [-1.614, 0, 0.141]
+ends = [0.006, 0.006]
+color = "#ffb52e"
 glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.614, 0, 0.141]
+to = [-1.568, 0, 0.406]
+ends = [0.006, 0.011]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.568, 0, 0.406]
+to = [-1.48, 0, 0.659]
+ends = [0.011, 0.017]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.48, 0, 0.659]
+to = [-1.351, 0, 0.894]
+ends = [0.017, 0.023]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.351, 0, 0.894]
+to = [-1.185, 0, 1.105]
+ends = [0.023, 0.030]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.185, 0, 1.105]
+to = [-0.986, 0, 1.285]
+ends = [0.030, 0.037]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.986, 0, 1.285]
+to = [-0.761, 0, 1.43]
+ends = [0.037, 0.043]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.761, 0, 1.43]
+to = [-0.514, 0, 1.536]
+ends = [0.043, 0.047]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.514, 0, 1.536]
+to = [-0.253, 0, 1.6]
+ends = [0.047, 0.050]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.253, 0, 1.6]
+to = [0.014, 0, 1.62]
+ends = [0.050, 0.049]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.014, 0, 1.62]
+to = [0.281, 0, 1.595]
+ends = [0.049, 0.046]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.281, 0, 1.595]
+to = [0.541, 0, 1.527]
+ends = [0.046, 0.039]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.541, 0, 1.527]
+to = [0.785, 0, 1.417]
+ends = [0.039, 0.028]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.785, 0, 1.417]
+to = [1.008, 0, 1.268]
+ends = [0.028, 0.015]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [1.008, 0, 1.268]
+to = [1.204, 0, 1.084]
+ends = [0.015, 0.006]
+color = "#ffb52e"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.436, 0, 0.1]
+to = [-1.414, 0, 0.275]
+ends = [0.006, 0.006]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.414, 0, 0.275]
+to = [-1.37, 0, 0.445]
+ends = [0.006, 0.006]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.37, 0, 0.445]
+to = [-1.305, 0, 0.609]
+ends = [0.006, 0.007]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.305, 0, 0.609]
+to = [-1.221, 0, 0.763]
+ends = [0.007, 0.012]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.221, 0, 0.763]
+to = [-1.119, 0, 0.906]
+ends = [0.012, 0.016]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.119, 0, 0.906]
+to = [-1.0, 0, 1.036]
+ends = [0.016, 0.021]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.0, 0, 1.036]
+to = [-0.867, 0, 1.15]
+ends = [0.021, 0.026]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.867, 0, 1.15]
+to = [-0.72, 0, 1.247]
+ends = [0.026, 0.030]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.72, 0, 1.247]
+to = [-0.563, 0, 1.326]
+ends = [0.030, 0.033]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.563, 0, 1.326]
+to = [-0.397, 0, 1.384]
+ends = [0.033, 0.035]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.397, 0, 1.384]
+to = [-0.225, 0, 1.422]
+ends = [0.035, 0.035]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.225, 0, 1.422]
+to = [-0.05, 0, 1.439]
+ends = [0.035, 0.032]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.05, 0, 1.439]
+to = [0.126, 0, 1.435]
+ends = [0.032, 0.027]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.126, 0, 1.435]
+to = [0.299, 0, 1.409]
+ends = [0.027, 0.020]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.299, 0, 1.409]
+to = [0.469, 0, 1.362]
+ends = [0.020, 0.011]
+color = "#7fd4ff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.469, 0, 1.362]
+to = [0.631, 0, 1.294]
+ends = [0.011, 0.006]
+color = "#7fd4ff"
+glow = 4.0
+apart = true

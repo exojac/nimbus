@@ -1819,13 +1819,15 @@ name = "Snowy bushes"
 [entity.Scatter]
 mesh = "snowbush"
 ground = "frost"
-density = 0.55
+density = 1.32
 seed = 71
 lowest = 18.0
 steep = 30.0
 vary = 0.6
 sway = 0.05
 lean = 0.5
+clump = 0.96
+breadth = 15.0
 
 [[entity]]
 id = "dress-sapling"
@@ -1834,13 +1836,15 @@ name = "Young firs"
 [entity.Scatter]
 mesh = "sapling"
 ground = "frost"
-density = 0.50
-seed = 72
+density = 1.20
+seed = 71
 lowest = 18.0
 steep = 28.0
 vary = 0.8
 sway = 0.06
 lean = 0.5
+clump = 0.96
+breadth = 15.0
 
 [[entity]]
 id = "dress-shrub"
@@ -1849,13 +1853,15 @@ name = "Bare shrubs"
 [entity.Scatter]
 mesh = "shrub"
 ground = "frost"
-density = 0.90
+density = 1.98
 seed = 73
 lowest = 18.0
 steep = 30.0
 vary = 0.6
 sway = 0.1
 lean = 0.5
+clump = 0.94
+breadth = 13.0
 
 [[entity]]
 id = "dress-pebble"
@@ -1864,13 +1870,15 @@ name = "Snowy stones"
 [entity.Scatter]
 mesh = "snowrock"
 ground = "frost"
-density = 0.55
-seed = 66
+density = 1.32
+seed = 71
 lowest = 18.0
 steep = 44.0
 vary = 0.9
 sway = 0
 lean = 0.6
+clump = 0.95
+breadth = 15.0
 trunk = 1.0
 sink = 0.25
 
