@@ -240,8 +240,8 @@ blend = 2.0
 bumps = 0.5
 grain = 9.0
 vary = 0.16
-crag = 1.1
-blocks = [3.2, 2.0]
+crag = 0.5
+blocks = [2.2, 1.4]
 
 [[shape]]
 form = "drum"
@@ -259,8 +259,8 @@ blend = 2.0
 bumps = 0.5
 grain = 9.0
 vary = 0.16
-crag = 1.1
-blocks = [3.2, 2.0]
+crag = 0.5
+blocks = [2.2, 1.4]
 
 [[shape]]
 form = "drum"
@@ -278,8 +278,8 @@ blend = 2.0
 bumps = 0.5
 grain = 9.0
 vary = 0.16
-crag = 1.1
-blocks = [3.2, 2.0]
+crag = 0.5
+blocks = [2.2, 1.4]
 
 [[shape]]
 form = "drum"
@@ -297,8 +297,8 @@ blend = 2.0
 bumps = 0.5
 grain = 9.0
 vary = 0.16
-crag = 1.1
-blocks = [3.2, 2.0]
+crag = 0.5
+blocks = [2.2, 1.4]
 
 [[shape]]
 form = "drum"
@@ -316,8 +316,8 @@ blend = 2.0
 bumps = 0.5
 grain = 9.0
 vary = 0.16
-crag = 1.1
-blocks = [3.2, 2.0]
+crag = 0.5
+blocks = [2.2, 1.4]
 
 [[shape]]
 form = "drum"
@@ -335,8 +335,8 @@ blend = 2.0
 bumps = 0.5
 grain = 9.0
 vary = 0.16
-crag = 1.1
-blocks = [3.2, 2.0]
+crag = 0.5
+blocks = [2.2, 1.4]
 
 [[shape]]
 form = "drum"
@@ -354,8 +354,8 @@ blend = 2.0
 bumps = 0.5
 grain = 9.0
 vary = 0.16
-crag = 1.1
-blocks = [3.2, 2.0]
+crag = 0.5
+blocks = [2.2, 1.4]
 
 [[shape]]
 form = "drum"
@@ -373,8 +373,8 @@ blend = 2.0
 bumps = 0.5
 grain = 9.0
 vary = 0.16
-crag = 1.1
-blocks = [3.2, 2.0]
+crag = 0.5
+blocks = [2.2, 1.4]
 
 [[shape]]
 name = "sun ring"
@@ -419,27 +419,27 @@ blend = 9.0
 form = "limb"
 at = [40.0, 11.0, 40.0]
 to = [72.0, 13.0, 92.0]
-ends = [5.5, 8.0]
+ends = [6.2, 8.7]
 color = "#8d7c72"
 texture = "rock"
 name = "cave tunnel"
 cut = true
 blend = 1.5
-crag = 1.8
-blocks = [4.5, 4.0]
+crag = 0.8
+blocks = [2.4, 2.0]
 
 [[shape]]
 form = "limb"
 at = [72.0, 13.0, 92.0]
 to = [112.0, 11.0, 122.0]
-ends = [8.0, 5.5]
+ends = [8.7, 6.2]
 color = "#8d7c72"
 texture = "rock"
 name = "cave tunnel east"
 cut = true
 blend = 1.5
-crag = 1.8
-blocks = [4.5, 4.0]
+crag = 0.8
+blocks = [2.4, 2.0]
 
 [[shape]]
 form = "drum"
@@ -458,11 +458,11 @@ blend = 2.0
 form = "limb"
 at = [-54.0, 9.0, -106.0]
 to = [-54.0, 8.0, -56.0]
-ends = [4.2, 4.2]
+ends = [4.9, 4.9]
 color = "#8d7c72"
 texture = "rock"
 name = "cave south"
 cut = true
 blend = 1.2
-crag = 1.8
-blocks = [4.5, 4.0]
+crag = 0.8
+blocks = [2.4, 2.0]

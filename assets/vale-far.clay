@@ -17,6 +17,7 @@ vary = 0.1
 grain = 7.0
 texture = "strata"
 top_texture = "grass"
+roughness = 1.0
 
 [[shape]]
 name = "ground"
@@ -33,6 +34,7 @@ grain = 34.0
 vary = 0.1
 texture = "strata"
 top_texture = "grass"
+roughness = 1.0
 
 [[shape]]
 name = "start sky"
@@ -58,6 +60,7 @@ vary = 0.08
 grain = 6.0
 texture = "strata"
 top_texture = "grass"
+roughness = 1.0
 
 [[shape]]
 name = "beach"
@@ -97,6 +100,7 @@ texture = "strata"
 top_texture = "grass"
 crag = 1.5
 blocks = [4.5, 3.4]
+roughness = 1.0
 
 [[shape]]
 name = "plaza stone"
@@ -159,6 +163,7 @@ texture = "strata"
 top_texture = "grass"
 crag = 3.6
 blocks = [9.0, 6.5]
+roughness = 1.0
 
 [[shape]]
 name = "mount shoulder"
@@ -178,6 +183,7 @@ texture = "strata"
 top_texture = "grass"
 crag = 3.6
 blocks = [9.0, 6.5]
+roughness = 1.0
 
 [[shape]]
 name = "mount peak"
@@ -197,6 +203,7 @@ texture = "strata"
 top_texture = "grass"
 crag = 3.6
 blocks = [9.0, 6.5]
+roughness = 1.0
 
 [[shape]]
 name = "west arch"
@@ -214,6 +221,7 @@ texture = "strata"
 top_texture = "grass"
 crag = 1.4
 blocks = [4.0, 3.0]
+roughness = 1.0
 
 [[shape]]
 name = "east head"
@@ -232,6 +240,7 @@ texture = "strata"
 top_texture = "grass"
 crag = 1.5
 blocks = [4.5, 3.4]
+roughness = 1.0
 
 [[shape]]
 name = "north head"
@@ -250,6 +259,7 @@ texture = "strata"
 top_texture = "grass"
 crag = 1.5
 blocks = [4.5, 3.4]
+roughness = 1.0
 
 [[shape]]
 name = "west head"
@@ -268,3 +278,4 @@ texture = "strata"
 top_texture = "grass"
 crag = 1.5
 blocks = [4.5, 3.4]
+roughness = 1.0
