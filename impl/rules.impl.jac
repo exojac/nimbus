@@ -12,6 +12,7 @@ impl Nimbus.begin(stage: Stage) {
     (self.boss, self.finds, self.screen) = (Boss(), Finds(), Screen());
     self.tale.load(stage);
     (self.mood, self.land, self.calm, self.glow) = (None, "", 0.0, Glow());
+    self.tracks = Tracks();
     if self.level is not None {
         auto = self.tale.picture == "auto";
         self.level.eases = auto;
@@ -96,7 +97,6 @@ impl Nimbus.tick(stage: Stage, pad: Pad) {
     fights = self.boss.awake();
     (x, y, z) = self.boss.at;
     hero.bulk = (x, y + 2.8, z, 4.0 if fights else 0.0);
-    hero.camera.away = 8.2 if fights else 6.4;
     self.orbs.step(stage, hero);
     self.finds.step(stage, hero, self.foes, self.tale, pad);
     if hero.resting and not rested {
@@ -219,6 +219,7 @@ impl Nimbus.region(stage: Stage, hero: Hero) {
     still = 1.0 if hero.resting or self.finds.talk.count("|") > 0 else 0.0;
     self.calm += (still - self.calm) * 0.05;
     self.glow.step(stage, hero, mood);
+    self.tracks.step(stage, hero, best.key);
     stage.music("boss" if self.boss.awake() else best.music, 0.4);
     if self.land != best.key and not self.waiting and hero.run.grounded {
         self.land = best.key;
@@ -253,7 +254,7 @@ impl Nimbus.look -> Look {
     }
     look = mood.look.mixed(mood.look, 0.0);
     flash = self.glow.flash * mood.storm;
-    look.exposure *= (1.0 + 0.5 * flash) * (1.0 + 0.55 * self.glow.shelter);
+    look.exposure *= (1.0 + 0.5 * flash) * (1.0 + 0.25 * self.glow.shelter);
     if self.calm > 0.01 {
         (x, y, z) = hero.run.at;
         seen = self.eye();

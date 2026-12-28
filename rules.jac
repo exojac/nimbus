@@ -68,6 +68,7 @@ obj Nimbus(Rules) {
         finds: Finds = Finds(),
         screen: Screen = Screen(),
         glow: Glow = Glow(),
+        tracks: Tracks = Tracks(),
         land: str = "vale",
         mood: Mood | None = None,
         calm: float = 0.0,

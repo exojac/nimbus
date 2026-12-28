@@ -182,7 +182,7 @@ impl Finds.take(stage: Stage, hero: Hero, tale: Tale, id: str) {
         tale.tell("Moon found!", stage.actors[id].name, 3.4);
         stage.sound("moon");
         if hero.run.grounded {
-            hero.cheer = 0.9;
+            hero.cheer = 1.5;
         }
     }
     tale.keep(stage);

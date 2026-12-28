@@ -339,42 +339,59 @@ joint = "arm_r"
 
 [[shape]]
 name = "bolt root"
-form = "limb"
+form = "box"
 apart = true
-at = [0.33, 0.45, 0.14]
-to = [0.33, 0.66, 0.46]
-ends = [0.03, 0.062]
-color = "#ffb01f"
-glow = 0.75
-joint = "arm_r"
+at = [0.33, 0.545, 0.32]
+turn = [0.0, -25.4, 0.0]
+size = [0.055, 0.13, 0.443]
+round = 0.014
+color = "#ffb52a"
+glow = 0.2
+metal = 0.6
+roughness = 0.22
 coat = 1.0
-roughness = 0.18
+joint = "arm_r"
 
 [[shape]]
 name = "bolt mid"
-form = "limb"
+form = "box"
 apart = true
-at = [0.33, 0.66, 0.46]
-to = [0.33, 0.5, 0.52]
-ends = [0.062, 0.05]
-color = "#ffb01f"
-glow = 0.75
-joint = "arm_r"
+at = [0.33, 0.57, 0.485]
+turn = [0.0, 98.5, 0.0]
+size = [0.055, 0.12, 0.202]
+round = 0.014
+color = "#ffc247"
+glow = 0.35
+metal = 0.6
+roughness = 0.22
 coat = 1.0
-roughness = 0.18
+joint = "arm_r"
 
 [[shape]]
 name = "bolt tip"
+form = "box"
+apart = true
+at = [0.33, 0.61, 0.74]
+turn = [0.0, -21.4, 0.0]
+size = [0.055, 0.1, 0.602]
+round = 0.014
+color = "#ffce55"
+glow = 0.5
+metal = 0.6
+roughness = 0.22
+coat = 1.0
+joint = "arm_r"
+
+[[shape]]
+name = "bolt point"
 form = "limb"
 apart = true
-at = [0.33, 0.5, 0.52]
-to = [0.33, 0.76, 1.04]
-ends = [0.06, 0.006]
-color = "#ffb01f"
-glow = 0.75
+at = [0.33, 0.71, 0.99]
+to = [0.33, 0.83, 1.24]
+ends = [0.042, 0.004]
+color = "#ffe9a8"
+glow = 1.6
 joint = "arm_r"
-coat = 1.0
-roughness = 0.18
 
 [[shape]]
 name = "eye"

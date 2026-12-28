@@ -387,9 +387,29 @@ impl Hero.move_like_life(stage: Stage) {
 
 impl Hero.follow(stage: Stage) {
     run = self.run;
+    self.regard();
     self.camera.follow(stage.world(), run.at, run.facing, run.pace(), STEP);
     clear = self.clearing();
     self.room += (clear - self.room) * (0.4 if clear < self.room else 0.07);
+}
+
+impl Hero.regard {
+    (camera, run) = (self.camera, self.run);
+    (x, y, z, wide) = self.bulk;
+    proud = self.cheer > 0.0 and self.down <= 0.0;
+    goal = 4.3 if proud else 8.2 if wide > 0.0 else 6.4;
+    camera.away += (goal - camera.away) * (1.0 - math.exp(-STEP * 4.5));
+    camera.swing = 0.0 if wide > 0.0 else 1.1;
+    if proud {
+        off = camera.yaw + math.pi - math.radians(run.facing);
+        off = math.atan2(math.sin(off), math.cos(off));
+        run.facing += math.degrees(off) * (1.0 - math.exp(-STEP * 9.0));
+        camera.pitch += (-0.14 - camera.pitch) * (1.0 - math.exp(-STEP * 3.0));
+    } elif wide > 0.0 and camera.rested > 0.7 {
+        off = math.atan2(x - run.at[0], z - run.at[2]) - camera.yaw;
+        off = math.atan2(math.sin(off), math.cos(off));
+        camera.yaw += off * (1.0 - math.exp(-STEP * 1.8));
+    }
 }
 
 impl Hero.clearing -> float {
