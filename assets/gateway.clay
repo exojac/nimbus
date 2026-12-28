@@ -1,0 +1,366 @@
+format = 1
+detail = 0.07
+
+[[shape]]
+form = "box"
+at = [-3.7, 0.25, 0.0]
+turn = [-8.0, -2.124, 3.739]
+size = [1.9, 0.8, 1.9]
+round = 0.22400000000000003
+color = "#b7ab98"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.08000000000000002
+blocks = [1.14, 0.95]
+apart = true
+
+[[shape]]
+form = "box"
+at = [-3.693, 1.04, 0.0]
+turn = [-6.009, -4.812, -3.587]
+size = [1.32, 0.84, 1.32]
+round = 0.23520000000000002
+color = "#b7ab98"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.084
+blocks = [0.792, 0.66]
+apart = true
+
+[[shape]]
+form = "box"
+at = [-3.687, 1.86, 0.0]
+turn = [-5.47, -2.96, -4.169]
+size = [1.26, 0.84, 1.26]
+round = 0.23520000000000002
+color = "#9e9382"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.084
+blocks = [0.756, 0.63]
+apart = true
+
+[[shape]]
+form = "box"
+at = [-3.727, 2.68, 0.0]
+turn = [6.319, -1.157, -0.398]
+size = [1.2, 0.84, 1.2]
+round = 0.23520000000000002
+color = "#9e9382"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.084
+blocks = [0.72, 0.6]
+apart = true
+
+[[shape]]
+form = "box"
+at = [-3.697, 3.5, 0.0]
+turn = [4.451, -0.977, 3.773]
+size = [1.14, 0.84, 1.14]
+round = 0.23520000000000002
+color = "#9e9382"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.084
+blocks = [0.684, 0.57]
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-3.7, 3.7, 0.0]
+to = [-3.7, 5.4, 0.0]
+ends = [0.27, 0.24]
+color = "#7a5233"
+texture = "bark"
+wrap = 1.0
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-3.6, 4.25, 0.0]
+to = [-2.45, 5.25, 0.0]
+ends = [0.13, 0.12]
+color = "#7a5233"
+texture = "bark"
+wrap = 1.0
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "ball"
+at = [-4.65, 1.55, 0.2]
+size = [0.42, 0.52, 0.42]
+color = "#ffe2a0"
+glow = 2.6
+roughness = 0.5
+apart = true
+
+[[shape]]
+form = "box"
+at = [3.7, 0.25, 0.0]
+turn = [8.0, 3.454, -2.165]
+size = [1.9, 0.8, 1.9]
+round = 0.22400000000000003
+color = "#b7ab98"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.08000000000000002
+blocks = [1.14, 0.95]
+apart = true
+
+[[shape]]
+form = "box"
+at = [3.729, 1.04, 0.0]
+turn = [-2.471, 4.139, 2.759]
+size = [1.32, 0.84, 1.32]
+round = 0.23520000000000002
+color = "#c4b8a4"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.084
+blocks = [0.792, 0.66]
+apart = true
+
+[[shape]]
+form = "box"
+at = [3.72, 1.86, 0.0]
+turn = [6.997, -0.219, 2.492]
+size = [1.26, 0.84, 1.26]
+round = 0.23520000000000002
+color = "#9e9382"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.084
+blocks = [0.756, 0.63]
+apart = true
+
+[[shape]]
+form = "box"
+at = [3.7, 2.68, 0.0]
+turn = [-1.394, 3.685, -1.215]
+size = [1.2, 0.84, 1.2]
+round = 0.23520000000000002
+color = "#c4b8a4"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.084
+blocks = [0.72, 0.6]
+apart = true
+
+[[shape]]
+form = "box"
+at = [3.734, 3.5, 0.0]
+turn = [-3.16, -3.969, -3.624]
+size = [1.14, 0.84, 1.14]
+round = 0.23520000000000002
+color = "#b7ab98"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.084
+blocks = [0.684, 0.57]
+apart = true
+
+[[shape]]
+form = "limb"
+at = [3.7, 3.7, 0.0]
+to = [3.7, 5.4, 0.0]
+ends = [0.27, 0.24]
+color = "#7a5233"
+texture = "bark"
+wrap = 1.0
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "limb"
+at = [3.6, 4.25, 0.0]
+to = [2.45, 5.25, 0.0]
+ends = [0.13, 0.12]
+color = "#7a5233"
+texture = "bark"
+wrap = 1.0
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "ball"
+at = [4.65, 1.55, 0.2]
+size = [0.42, 0.52, 0.42]
+color = "#ffe2a0"
+glow = 2.6
+roughness = 0.5
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-5.2, 5.32, 0.0]
+to = [5.2, 5.32, 0.0]
+ends = [0.3, 0.3]
+color = "#8a5a37"
+texture = "bark"
+wrap = 1.2
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-4.6, 5.94, 0.0]
+to = [4.6, 5.94, 0.0]
+ends = [0.2, 0.2]
+color = "#9c6b43"
+texture = "bark"
+wrap = 1.2
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-2.2, 5.32, 0.0]
+to = [-2.2, 5.92, 0.0]
+ends = [0.13, 0.13]
+color = "#7a5233"
+texture = "bark"
+wrap = 1.0
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.0, 5.32, 0.0]
+to = [0.0, 5.92, 0.0]
+ends = [0.13, 0.13]
+color = "#7a5233"
+texture = "bark"
+wrap = 1.0
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "limb"
+at = [2.2, 5.32, 0.0]
+to = [2.2, 5.92, 0.0]
+ends = [0.13, 0.13]
+color = "#7a5233"
+texture = "bark"
+wrap = 1.0
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "ring"
+at = [0.0, 6.67, 0.0]
+turn = [0.0, 90.0, 0.0]
+size = [1.7, 0.24, 1.7]
+color = "#ffcf4a"
+metal = 0.9
+roughness = 0.35
+apart = true
+
+[[shape]]
+form = "star"
+at = [0.0, 6.67, 0.0]
+size = [0.9, 0.9, 0.16]
+points = 5
+round = 0.03
+color = "#ffcf4a"
+metal = 0.9
+roughness = 0.35
+apart = true
+
+[[shape]]
+form = "box"
+at = [-1.75, 4.525, 0.02]
+size = [1.05, 0.95, 0.07]
+round = 0.03
+color = "#2f6fd6"
+texture = "cloth"
+wrap = 0.6
+roughness = 0.95
+apart = true
+
+[[shape]]
+form = "box"
+at = [-1.75, 4.05, 0.02]
+size = [1.08, 0.12, 0.09]
+round = 0.03
+color = "#fff0d2"
+texture = "cloth"
+wrap = 0.6
+roughness = 0.95
+apart = true
+
+[[shape]]
+form = "box"
+at = [0.0, 4.375, 0.02]
+size = [1.05, 1.25, 0.07]
+round = 0.03
+color = "#d9483b"
+texture = "cloth"
+wrap = 0.6
+roughness = 0.95
+apart = true
+
+[[shape]]
+form = "box"
+at = [0.0, 3.75, 0.02]
+size = [1.08, 0.12, 0.09]
+round = 0.03
+color = "#fff0d2"
+texture = "cloth"
+wrap = 0.6
+roughness = 0.95
+apart = true
+
+[[shape]]
+form = "box"
+at = [1.75, 4.525, 0.02]
+size = [1.05, 0.95, 0.07]
+round = 0.03
+color = "#2f6fd6"
+texture = "cloth"
+wrap = 0.6
+roughness = 0.95
+apart = true
+
+[[shape]]
+form = "box"
+at = [1.75, 4.05, 0.02]
+size = [1.08, 0.12, 0.09]
+round = 0.03
+color = "#fff0d2"
+texture = "cloth"
+wrap = 0.6
+roughness = 0.95
+apart = true

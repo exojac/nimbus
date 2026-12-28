@@ -1,11 +1,11 @@
 format = 1
 rate = 0.0
-burst = 34
-life = 0.6
-speed = 7.0
+burst = 70
+life = 0.8
+speed = 9.0
 spread = 1.55
 drag = 3.5
-size = 0.4
+size = 0.75
 sizes = [0.6, 1.0, 0.3]
 color = [1.0, 0.86, 0.55]
 alpha = 0.8

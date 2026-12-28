@@ -2,6 +2,7 @@
 import math;
 import random;
 import from jacgame.game { Stage }
+import from jacgame.poses { Gaze }
 import from jacgame.level { Actor }
 import from jacgame.objects { Coat }
 
@@ -22,6 +23,7 @@ obj Boss {
         flash: float = 0.0,
         beaten: bool = False,
         last: str = "",
+        keen: float = 0.0,
         dice: random.Random = random.Random(4);
     def arrive(stage: Stage, actors: list[Actor], beaten: bool);
     def leave(ids: list[str]);
@@ -29,6 +31,7 @@ obj Boss {
     def phase -> int;
     def reset(stage: Stage);
     def step(stage: Stage, hero: Hero, orbs: Orbs);
+    def watch(stage: Stage, hero: Hero);
     def choose(stage: Stage, hero: Hero);
     def enter(stage: Stage, mood: str, seconds: float);
     def act(stage: Stage, hero: Hero, orbs: Orbs);

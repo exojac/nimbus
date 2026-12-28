@@ -1,0 +1,156 @@
+format = 1
+detail = 0.14
+
+[[shape]]
+form = "drum"
+at = [0.0, 3.4, 0.0]
+size = [6.0, 7.8, 6.0]
+tip = 0.66
+round = 0.2
+color = "#efe3cd"
+crag = 0.12
+blocks = [0.9, 0.6]
+texture = "stone"
+wrap = 1.8
+roughness = 0.95
+vary = 0.12
+grain = 1.5
+
+[[shape]]
+form = "drum"
+at = [0.0, 0.3, 0.0]
+size = [6.9, 1.6, 6.9]
+tip = 0.9
+round = 0.2
+color = "#a59a8c"
+crag = 0.2
+blocks = [1.0, 0.7]
+texture = "stone"
+wrap = 1.8
+roughness = 0.95
+vary = 0.12
+grain = 1.5
+
+[[shape]]
+form = "drum"
+at = [0.0, 7.4, 0.0]
+size = [5.0, 0.36, 5.0]
+round = 0.1
+color = "#8a5a37"
+texture = "wood"
+wrap = 1.6
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "drum"
+at = [0.0, 9.0, 0.0]
+size = [4.9, 3.1, 4.9]
+tip = 0.08
+round = 0.12
+color = "#c4452f"
+texture = "planks"
+wrap = 1.4
+roughness = 0.85
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.0, 10.7, 0.0]
+size = [0.44, 0.44, 0.44]
+color = "#ffcf3f"
+metal = 1.0
+roughness = 0.3
+apart = true
+
+[[shape]]
+form = "box"
+at = [0.0, 1.5, 2.86]
+turn = [0.0, -8.0, 0.0]
+size = [1.7, 2.9, 0.36]
+round = 0.16
+color = "#7a4c2d"
+texture = "planks"
+wrap = 1.4
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "ring"
+at = [0.0, 2.9, 2.74]
+turn = [0.0, 82.0, 0.0]
+size = [1.9, 0.24, 1.9]
+color = "#a59a8c"
+apart = true
+texture = "stone"
+wrap = 1.8
+roughness = 0.95
+vary = 0.12
+grain = 1.5
+
+[[shape]]
+form = "ball"
+at = [2.414, 4.9, 0.171]
+size = [0.9, 1.1, 0.9]
+color = "#ffd98a"
+glow = 1.6
+roughness = 0.5
+apart = true
+
+[[shape]]
+form = "ring"
+at = [2.544, 4.9, 0.18]
+turn = [85.944, 90.0, 0.0]
+size = [1.35, 0.2, 1.35]
+color = "#8a5a37"
+texture = "wood"
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "ball"
+at = [-2.414, 4.9, 0.171]
+size = [0.9, 1.1, 0.9]
+color = "#ffd98a"
+glow = 1.6
+roughness = 0.5
+apart = true
+
+[[shape]]
+form = "ring"
+at = [-2.544, 4.9, 0.18]
+turn = [-85.944, 90.0, 0.0]
+size = [1.35, 0.2, 1.35]
+color = "#8a5a37"
+texture = "wood"
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.004, 4.9, -2.42]
+size = [0.9, 1.1, 0.9]
+color = "#ffd98a"
+glow = 1.6
+roughness = 0.5
+apart = true
+
+[[shape]]
+form = "ring"
+at = [0.004, 4.9, -2.55]
+turn = [179.909, 90.0, 0.0]
+size = [1.35, 0.2, 1.35]
+color = "#8a5a37"
+texture = "wood"
+roughness = 0.9
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.0, 7.9, 1.6]
+to = [0.0, 7.9, 3.1]
+ends = [0.24, 0.2]
+color = "#6f4a2f"
+texture = "bark"
+roughness = 0.9
+apart = true

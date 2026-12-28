@@ -13,6 +13,7 @@ impl Nimbus.begin(stage: Stage) {
     self.tale.load(stage);
     (self.mood, self.land, self.calm, self.glow) = (None, "", 0.0, Glow());
     self.tracks = Tracks();
+    self.tracks.begin(stage);
     if self.level is not None {
         auto = self.tale.picture == "auto";
         self.level.eases = auto;
@@ -91,6 +92,7 @@ impl Nimbus.tick(stage: Stage, pad: Pad) {
     self.sail(stage);
     hero.step(stage, pad, self.tale);
     self.carry(stage, hero, was);
+    hero.camera.idle = hero.camera.idle and not self.aboard;
     self.strikes(stage, hero);
     self.foes.step(stage, hero, self.orbs);
     self.boss.step(stage, hero, self.orbs);

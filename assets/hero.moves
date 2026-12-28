@@ -1,6 +1,54 @@
 format = 1
 start = "go"
 
+[[loose]]
+joint = "hair"
+ahead = [0.0, 1.0, -0.1]
+long = 0.3
+stiff = 260.0
+damp = 13
+limit = 13.0
+weight = 0
+
+[[loose]]
+joint = "leaf"
+ahead = [0.0, 1.0, -0.2]
+long = 0.22
+stiff = 190.0
+damp = 8
+limit = 26.0
+weight = 0
+
+[[loose]]
+joint = "scarf"
+ahead = [0.15, -0.86, -0.5]
+long = 0.22
+stiff = 85.0
+damp = 7.5
+limit = 46.0
+weight = 1.0
+side = [0.0, 0.0, -1.0]
+
+[[loose]]
+joint = "scarf_b"
+ahead = [0.1, -0.88, -0.42]
+long = 0.21
+stiff = 80.0
+damp = 7.0
+limit = 26.0
+weight = 1.0
+side = [0.0, 0.0, -1.0]
+
+[[loose]]
+joint = "scarf_c"
+ahead = [0.06, -0.92, -0.35]
+long = 0.18
+stiff = 75.0
+damp = 6.5
+limit = 26.0
+weight = 1.0
+side = [0.0, 0.0, -1.0]
+
 [[act]]
 name = "go"
 by = "speed"
@@ -59,11 +107,121 @@ clip = "sit"
 [[act]]
 name = "cheer"
 clip = "cheer"
+loop = false
 
 [[act]]
 name = "ouch"
 clip = "ouch"
 loop = false
+
+[[act]]
+name = "land"
+clip = "land"
+loop = false
+
+[[act]]
+name = "skid"
+clip = "skid"
+loop = false
+
+[[act]]
+name = "stretch"
+clip = "stretch"
+loop = false
+
+[[turn]]
+to = "land"
+when = "land"
+fade = 0.03
+
+[[turn]]
+to = "skid"
+when = "skid"
+fade = 0.05
+
+[[turn]]
+from = "go"
+to = "stretch"
+when = "stretch"
+fade = 0.2
+
+[[turn]]
+from = "land"
+to = "rise"
+when = "air > 0.5 and rise > 0.5"
+fade = 0.04
+
+[[turn]]
+from = "land"
+to = "fall"
+when = "air > 0.5"
+fade = 0.12
+
+[[turn]]
+from = "skid"
+to = "rise"
+when = "air > 0.5 and rise > 0.5"
+fade = 0.04
+
+[[turn]]
+from = "skid"
+to = "fall"
+when = "air > 0.5"
+fade = 0.12
+
+[[turn]]
+from = "stretch"
+to = "rise"
+when = "air > 0.5 and rise > 0.5"
+fade = 0.04
+
+[[turn]]
+from = "stretch"
+to = "fall"
+when = "air > 0.5"
+fade = 0.12
+
+[[turn]]
+from = "land"
+to = "go"
+when = "done"
+fade = 0.1
+
+[[turn]]
+from = "land"
+to = "go"
+when = "speed > 4"
+fade = 0.12
+
+[[turn]]
+from = "skid"
+to = "go"
+when = "done"
+fade = 0.1
+
+[[turn]]
+from = "stretch"
+to = "go"
+when = "done"
+fade = 0.2
+
+[[turn]]
+from = "stretch"
+to = "go"
+when = "speed > 0.5"
+fade = 0.1
+
+[[turn]]
+from = "stretch"
+to = "cheer"
+when = "cheering > 0.5"
+fade = 0.1
+
+[[turn]]
+from = "land"
+to = "cheer"
+when = "cheering > 0.5"
+fade = 0.1
 
 [[turn]]
 to = "strike"
