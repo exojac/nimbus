@@ -13,10 +13,11 @@ seed = 41
 color = "#3c3262"
 top_texture = "grass"
 texture = "rock"
-top = "#2f7f86"
+top = "#2a6f78"
 steep = 42.0
 vary = 0.1
 grain = 7.0
+roughness = 1.0
 
 [[shape]]
 form = "drum"
@@ -27,12 +28,13 @@ top_texture = "grass"
 texture = "rock"
 name = "ground"
 round = 6.0
-top = "#2f7f86"
+top = "#2a6f78"
 steep = 42.0
 blend = 12.0
 bumps = 3.0
 grain = 26.0
 vary = 0.16
+roughness = 1.0
 
 [[shape]]
 form = "drum"
@@ -44,7 +46,7 @@ texture = "rock"
 name = "east head"
 tip = 0.8
 round = 2.0
-top = "#2f7f86"
+top = "#2a6f78"
 steep = 42.0
 blend = 6.0
 bumps = 1.6
@@ -52,6 +54,7 @@ grain = 9.0
 vary = 0.16
 crag = 2.8
 blocks = [6.5, 7.5]
+roughness = 1.0
 
 [[shape]]
 form = "drum"
@@ -63,7 +66,7 @@ texture = "rock"
 name = "hollow hill"
 tip = 0.74
 round = 2.0
-top = "#2f7f86"
+top = "#2a6f78"
 steep = 42.0
 blend = 10.0
 bumps = 1.6
@@ -71,6 +74,7 @@ grain = 9.0
 vary = 0.16
 crag = 2.8
 blocks = [6.5, 7.5]
+roughness = 1.0
 
 [[shape]]
 form = "drum"
@@ -82,7 +86,7 @@ texture = "rock"
 name = "hollow crown"
 tip = 0.8
 round = 2.0
-top = "#2f7f86"
+top = "#2a6f78"
 steep = 42.0
 blend = 6.0
 bumps = 1.6
@@ -90,6 +94,7 @@ grain = 9.0
 vary = 0.16
 crag = 2.8
 blocks = [6.5, 7.5]
+roughness = 1.0
 
 [[shape]]
 form = "drum"
@@ -101,7 +106,7 @@ texture = "rock"
 name = "south ridge"
 tip = 0.84
 round = 2.0
-top = "#2f7f86"
+top = "#2a6f78"
 steep = 42.0
 blend = 6.0
 bumps = 1.6
@@ -109,6 +114,7 @@ grain = 9.0
 vary = 0.16
 crag = 2.8
 blocks = [6.5, 7.5]
+roughness = 1.0
 
 [[shape]]
 form = "drum"
@@ -120,7 +126,7 @@ texture = "rock"
 name = "west ridge"
 tip = 0.84
 round = 2.0
-top = "#2f7f86"
+top = "#2a6f78"
 steep = 42.0
 blend = 6.0
 bumps = 1.6
@@ -128,6 +134,7 @@ grain = 9.0
 vary = 0.16
 crag = 2.8
 blocks = [6.5, 7.5]
+roughness = 1.0
 
 [[shape]]
 form = "drum"
@@ -139,7 +146,7 @@ texture = "rock"
 name = "north stump"
 tip = 0.9
 round = 2.0
-top = "#2f7f86"
+top = "#2a6f78"
 steep = 42.0
 blend = 6.0
 bumps = 1.6
@@ -147,6 +154,7 @@ grain = 9.0
 vary = 0.16
 crag = 2.8
 blocks = [6.5, 7.5]
+roughness = 1.0
 
 [[shape]]
 form = "ball"
@@ -172,14 +180,14 @@ blend = 8.0
 form = "limb"
 at = [24.0, 11.0, 14.0]
 to = [-30.0, 12.0, 40.0]
-ends = [6.0, 9.0]
+ends = [6.7, 9.7]
 color = "#544a70"
 texture = "rock"
 name = "cave way"
 cut = true
 blend = 1.5
-crag = 2.0
-blocks = [4.5, 4.0]
+crag = 0.8
+blocks = [2.4, 2.0]
 
 [[shape]]
 form = "ball"
@@ -215,27 +223,27 @@ grain = 9.0
 form = "limb"
 at = [-40.0, 14.0, 46.0]
 to = [-92.0, 12.0, 78.0]
-ends = [7.0, 5.5]
+ends = [7.7, 6.2]
 color = "#544a70"
 texture = "rock"
 name = "cave west way"
 cut = true
 blend = 1.5
-crag = 2.0
-blocks = [4.5, 4.0]
+crag = 0.8
+blocks = [2.4, 2.0]
 
 [[shape]]
 form = "limb"
 at = [-34.0, 30.0, 46.0]
 to = [-34.0, 60.0, 46.0]
-ends = [5.0, 6.0]
+ends = [5.7, 6.7]
 color = "#544a70"
 texture = "rock"
 name = "cave chimney"
 cut = true
 blend = 1.2
-crag = 2.0
-blocks = [4.5, 4.0]
+crag = 0.8
+blocks = [2.4, 2.0]
 
 [[shape]]
 name = "root arch"
@@ -246,11 +254,12 @@ size = [44.0, 7.0, 44.0]
 color = "#4a3a5e"
 top_texture = "grass"
 texture = "bark"
-top = "#2f7f86"
+top = "#2a6f78"
 steep = 42.0
 blend = 4.0
 bumps = 1.0
 grain = 6.0
+roughness = 1.0
 
 [[shape]]
 name = "root arch two"
@@ -261,8 +270,9 @@ size = [38.0, 6.0, 38.0]
 color = "#4a3a5e"
 top_texture = "grass"
 texture = "bark"
-top = "#2f7f86"
+top = "#2a6f78"
 steep = 42.0
 blend = 4.0
 bumps = 1.0
 grain = 6.0
+roughness = 1.0
