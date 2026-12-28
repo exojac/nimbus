@@ -92,6 +92,7 @@ impl Nimbus.tick(stage: Stage, pad: Pad) {
     self.sail(stage);
     hero.step(stage, pad, self.tale);
     self.carry(stage, hero, was);
+    hero.camera.idle = hero.camera.idle and not self.aboard;
     self.strikes(stage, hero);
     self.foes.step(stage, hero, self.orbs);
     self.boss.step(stage, hero, self.orbs);
