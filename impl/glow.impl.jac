@@ -52,6 +52,7 @@ impl Glow.step(stage: Stage, hero: Hero, mood: Mood) {
     }
     self.shelter += ((1.0 if self.roofed else 0.0) - self.shelter) * 0.03;
     self.bolt(stage, hero, mood);
+    self.rim(stage, hero, mood);
     self.storm(stage, hero, mood);
 }
 
@@ -64,6 +65,32 @@ impl Glow.bolt(stage: Stage, hero: Hero, mood: Mood) {
         lit += 2.0 * hero.healing;
     }
     stage.light("hero", BOLT.lamp(hero.run.at, hero.run.facing, lit));
+}
+
+impl Glow.rim(stage: Stage, hero: Hero, mood: Mood) {
+    (x, y, z) = hero.run.at;
+    turn = hero.camera.yaw + 0.5;
+    much = 0.55 + 0.45 * max(mood.lamp, self.shelter);
+    stage.light(
+        "rim",
+        Lamp(
+            x + 1.15 * math.sin(turn),
+            y + 1.95,
+            z + 1.15 * math.cos(turn),
+            2.7,
+            9.0 * much,
+            10.5 * much,
+            14.0 * much,
+            radius=0.3,
+        ),
+    );
+    hero.hit = max(0.0, hero.hit - STEP);
+    if hero.hit <= 0.0 {
+        stage.light("hit", None);
+        return;
+    }
+    power = 260.0 * hero.hit / 0.09;
+    stage.light("hit", Lamp(*hero.hit_at, 9.0, power, power * 0.86, power * 0.55, radius=0.3));
 }
 
 impl Glow.storm(stage: Stage, hero: Hero, mood: Mood) {

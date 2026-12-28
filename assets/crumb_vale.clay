@@ -1,0 +1,70 @@
+format = 1
+detail = 0.06
+
+[[shape]]
+form = "box"
+at = [0, 0.12, 0]
+turn = [20, 12, 8]
+size = [0.9, 0.62, 0.72]
+round = 0.0992
+color = "#b98660"
+texture = "strata"
+wrap = 1.7
+roughness = 0.95
+vary = 0.22
+grain = 0.7
+crag = 0.0992
+blocks = [0.45, 0.36000000000000004]
+seed = 61
+blend = 0.03
+
+[[shape]]
+form = "box"
+at = [0.72, 0.02, 0.3]
+turn = [60, -14, 20]
+size = [0.46, 0.34, 0.4]
+round = 0.054400000000000004
+color = "#b98660"
+texture = "strata"
+wrap = 1.7
+roughness = 0.95
+vary = 0.22
+grain = 0.7
+crag = 0.054400000000000004
+blocks = [0.23, 0.18400000000000002]
+seed = 73
+blend = 0.03
+
+[[shape]]
+form = "box"
+at = [-0.6, 0.0, -0.34]
+turn = [-30, 8, -12]
+size = [0.4, 0.26, 0.5]
+round = 0.041600000000000005
+color = "#b98660"
+texture = "strata"
+wrap = 1.7
+roughness = 0.95
+vary = 0.22
+grain = 0.7
+crag = 0.041600000000000005
+blocks = [0.25, 0.2]
+seed = 78
+blend = 0.03
+
+[[shape]]
+form = "box"
+at = [0.2, -0.02, -0.72]
+turn = [10, 20, 0]
+size = [0.3, 0.22, 0.26]
+round = 0.0352
+color = "#b98660"
+texture = "strata"
+wrap = 1.7
+roughness = 0.95
+vary = 0.22
+grain = 0.7
+crag = 0.0352
+blocks = [0.15, 0.12]
+seed = 93
+blend = 0.03

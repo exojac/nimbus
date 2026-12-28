@@ -48,6 +48,8 @@ obj Hero {
         press: float = 0.0,
         bulk: tuple[float, float, float, float] = (0.0, 0.0, 0.0, 0.0),
         room: float = 1.0,
+        hit: float = 0.0,
+        hit_at: tuple[float, float, float] = (0.0, 0.0, 0.0),
         idled: float = 0.0,
         seen: tuple[float, float, float] = (0.0, 0.0, 0.0),
         curious: float = 0.0,

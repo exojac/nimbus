@@ -2279,6 +2279,41 @@ clump = 0.95
 breadth = 11.0
 
 [[entity]]
+id = "rubble-chips"
+name = "Chips under the cliffs"
+
+[entity.Scatter]
+mesh = "crumb_gloom"
+ground = "gloom"
+density = 9.00
+seed = 81
+lowest = 1.2
+steep = 38.0
+vary = 1.0
+sway = 0
+lean = 0.8
+foot = 1.6
+sink = 0.08
+
+[[entity]]
+id = "rubble-slabs"
+name = "Fallen slabs"
+
+[entity.Scatter]
+mesh = "slab_gloom"
+ground = "gloom"
+density = 1.00
+seed = 82
+lowest = 1.2
+steep = 34.0
+vary = 0.9
+sway = 0
+lean = 0.6
+foot = 2.6
+trunk = 1.6
+sink = 0.3
+
+[[entity]]
 id = "mark-lantern-0"
 name = "Lantern 0"
 at = [124.0, 90.0, 4.5]

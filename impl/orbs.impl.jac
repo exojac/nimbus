@@ -60,8 +60,15 @@ impl Orbs.step(stage: Stage, hero: Hero) {
     for wave in list(self.waves) {
         wave.size += STEP * 13.0;
         k = wave.size / 5.0;
-        stage.place(wave.id, wave.at, (0.0, 0.0, 0.0), (k, 1.0, k));
+        stage.place(wave.id, wave.at, (wave.size * 9.0, 0.0, 0.0), (k, 1.0, k));
         (x, y, z) = wave.at;
+        for n in range(5) {
+            turn = wave.size * 2.399 + n * 1.2566;
+            spot = (
+                x + wave.size * math.cos(turn), y + 0.1, z + wave.size * math.sin(turn)
+            );
+            stage.puff(stage.effect("arc"), spot);
+        }
         stage.light(
             wave.id,
             Lamp(

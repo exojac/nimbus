@@ -1,0 +1,13 @@
+format = 1
+rate = 0.0
+burst = 2
+life = 0.38
+speed = 3.6
+spread = 0.7
+pull = [0.0, -7.0, 0.0]
+drag = 1.0
+size = 0.13
+sizes = [1.0, 0.7, 0.0]
+color = [1.0, 0.7, 0.28]
+glow = 6.0
+stretch = 0.05
