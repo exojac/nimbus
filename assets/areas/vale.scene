@@ -2352,7 +2352,7 @@ radius = 44.0
 density = 95.0
 seed = 4
 lowest = 1.8
-steep = 42.0
+steep = 54.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
@@ -2372,7 +2372,7 @@ radius = 34.0
 density = 95.0
 seed = 5
 lowest = 1.8
-steep = 42.0
+steep = 54.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
@@ -2392,7 +2392,7 @@ radius = 36.0
 density = 95.0
 seed = 6
 lowest = 1.8
-steep = 42.0
+steep = 54.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
@@ -2412,7 +2412,7 @@ radius = 42.0
 density = 95.0
 seed = 7
 lowest = 1.8
-steep = 42.0
+steep = 54.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
@@ -2432,7 +2432,7 @@ radius = 38.0
 density = 95.0
 seed = 8
 lowest = 1.8
-steep = 42.0
+steep = 54.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
@@ -2452,7 +2452,7 @@ radius = 34.0
 density = 95.0
 seed = 9
 lowest = 1.8
-steep = 42.0
+steep = 54.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
@@ -2472,7 +2472,7 @@ radius = 34.0
 density = 95.0
 seed = 10
 lowest = 1.8
-steep = 42.0
+steep = 54.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
@@ -3444,17 +3444,278 @@ volume = 0.5
 radius = 40.0
 
 [[entity]]
+id = "mark-mill"
+name = "The windmill"
+at = [40.0, 90.0, -58.0]
+turn = [-150.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "mill"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-sails"
+name = "Its sails"
+parent = "mark-mill"
+
+[entity.Model]
+mesh = "sails"
+
+[entity.Animator]
+clip = "turn"
+
+[[entity]]
+id = "mark-ruin-1"
+name = "Old columns"
+at = [-34.0, 90.0, -40.0]
+turn = [60.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "ruin"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "mark-ruin-2"
+name = "Old columns by the lake"
+at = [30.0, 90.0, 48.0]
+turn = [-30.0, 0.0, 0.0]
+size = [0.9, 0.9, 0.9]
+
+[entity.Model]
+mesh = "ruin"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "mark-rail-0"
+name = "A fence"
+at = [21.67, 90.0, -82.67]
+turn = [-38.7, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-1"
+name = "A fence"
+at = [25.0, 90.0, -80.0]
+turn = [-38.7, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-2"
+name = "A fence"
+at = [28.33, 90.0, -77.33]
+turn = [-38.7, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-3"
+name = "A fence"
+at = [30.5, 90.0, -74.33]
+turn = [-73.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-4"
+name = "A fence"
+at = [31.5, 90.0, -71.0]
+turn = [-73.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-5"
+name = "A fence"
+at = [32.5, 90.0, -67.67]
+turn = [-73.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-0"
+name = "A fence"
+at = [49.0, 90.0, -51.5]
+turn = [36.9, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-1"
+name = "A fence"
+at = [53.0, 90.0, -54.5]
+turn = [36.9, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-2"
+name = "A fence"
+at = [55.17, 90.0, -57.67]
+turn = [84.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-3"
+name = "A fence"
+at = [55.5, 90.0, -61.0]
+turn = [84.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-4"
+name = "A fence"
+at = [55.83, 90.0, -64.33]
+turn = [84.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-0"
+name = "A fence"
+at = [-14.0, 90.0, -96.5]
+turn = [-143.1, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-1"
+name = "A fence"
+at = [-18.0, 90.0, -93.5]
+turn = [-143.1, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-2"
+name = "A fence"
+at = [-20.67, 90.0, -90.33]
+turn = [-111.8, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-3"
+name = "A fence"
+at = [-22.0, 90.0, -87.0]
+turn = [-111.8, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-4"
+name = "A fence"
+at = [-23.33, 90.0, -83.67]
+turn = [-111.8, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
 id = "dress-wide-1"
 name = "Wide meadow 1"
 
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 18.00
+density = 34.00
 seed = 21
 lowest = 1.8
 texture = "grass"
-steep = 42.0
+steep = 54.0
 vary = 0.35
 sway = 0.8
 lean = 0.7
@@ -3468,11 +3729,11 @@ name = "Wide meadow 2"
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 18.00
+density = 34.00
 seed = 22
 lowest = 1.8
 texture = "grass"
-steep = 42.0
+steep = 54.0
 vary = 0.35
 sway = 0.8
 lean = 0.7
@@ -3486,11 +3747,11 @@ name = "Wide meadow 3"
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 18.00
+density = 34.00
 seed = 23
 lowest = 1.8
 texture = "grass"
-steep = 42.0
+steep = 54.0
 vary = 0.35
 sway = 0.8
 lean = 0.7
@@ -3504,11 +3765,11 @@ name = "Wide meadow 4"
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 18.00
+density = 34.00
 seed = 24
 lowest = 1.8
 texture = "grass"
-steep = 42.0
+steep = 54.0
 vary = 0.35
 sway = 0.8
 lean = 0.7
@@ -3522,11 +3783,11 @@ name = "Wide meadow 5"
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 18.00
+density = 34.00
 seed = 25
 lowest = 1.8
 texture = "grass"
-steep = 42.0
+steep = 54.0
 vary = 0.35
 sway = 0.8
 lean = 0.7
@@ -3944,264 +4205,3 @@ lean = 0.6
 foot = 2.6
 trunk = 1.6
 sink = 0.3
-
-[[entity]]
-id = "mark-mill"
-name = "The windmill"
-at = [40.0, 90.0, -58.0]
-turn = [-150.0, 0.0, 0.0]
-
-[entity.Model]
-mesh = "mill"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-sails"
-name = "Its sails"
-parent = "mark-mill"
-
-[entity.Model]
-mesh = "sails"
-
-[entity.Animator]
-clip = "turn"
-
-[[entity]]
-id = "mark-ruin-1"
-name = "Old columns"
-at = [-34.0, 90.0, -40.0]
-turn = [60.0, 0.0, 0.0]
-
-[entity.Model]
-mesh = "ruin"
-
-[entity.Body]
-
-[entity.Stand]
-lift = -0.15
-
-[[entity]]
-id = "mark-ruin-2"
-name = "Old columns by the lake"
-at = [30.0, 90.0, 48.0]
-turn = [-30.0, 0.0, 0.0]
-size = [0.9, 0.9, 0.9]
-
-[entity.Model]
-mesh = "ruin"
-
-[entity.Body]
-
-[entity.Stand]
-lift = -0.15
-
-[[entity]]
-id = "mark-rail-0"
-name = "A fence"
-at = [21.67, 90.0, -82.67]
-turn = [-38.7, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-1"
-name = "A fence"
-at = [25.0, 90.0, -80.0]
-turn = [-38.7, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-2"
-name = "A fence"
-at = [28.33, 90.0, -77.33]
-turn = [-38.7, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-3"
-name = "A fence"
-at = [30.5, 90.0, -74.33]
-turn = [-73.3, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-4"
-name = "A fence"
-at = [31.5, 90.0, -71.0]
-turn = [-73.3, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-5"
-name = "A fence"
-at = [32.5, 90.0, -67.67]
-turn = [-73.3, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-b-0"
-name = "A fence"
-at = [49.0, 90.0, -51.5]
-turn = [36.9, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-b-1"
-name = "A fence"
-at = [53.0, 90.0, -54.5]
-turn = [36.9, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-b-2"
-name = "A fence"
-at = [55.17, 90.0, -57.67]
-turn = [84.3, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-b-3"
-name = "A fence"
-at = [55.5, 90.0, -61.0]
-turn = [84.3, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-b-4"
-name = "A fence"
-at = [55.83, 90.0, -64.33]
-turn = [84.3, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-c-0"
-name = "A fence"
-at = [-14.0, 90.0, -96.5]
-turn = [-143.1, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-c-1"
-name = "A fence"
-at = [-18.0, 90.0, -93.5]
-turn = [-143.1, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-c-2"
-name = "A fence"
-at = [-20.67, 90.0, -90.33]
-turn = [-111.8, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-c-3"
-name = "A fence"
-at = [-22.0, 90.0, -87.0]
-turn = [-111.8, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "mark-rail-c-4"
-name = "A fence"
-at = [-23.33, 90.0, -83.67]
-turn = [-111.8, 0.0, 0.0]
-
-[entity.Model]
-mesh = "fence"
-
-[entity.Body]
-
-[entity.Stand]

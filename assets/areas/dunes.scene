@@ -1854,6 +1854,36 @@ volume = 0.5
 radius = 30.0
 
 [[entity]]
+id = "mark-ribs"
+name = "Bones in the sand"
+at = [-78.0, 90.0, -44.0]
+turn = [40.0, 0.0, 0.0]
+size = [1.25, 1.25, 1.25]
+
+[entity.Model]
+mesh = "ribs"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -2.2
+
+[[entity]]
+id = "mark-ruin"
+name = "Buried columns"
+at = [26.0, 90.0, 4.0]
+turn = [20.0, 0.0, 0.0]
+size = [1.15, 1.15, 1.15]
+
+[entity.Model]
+mesh = "ruin"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.8
+
+[[entity]]
 id = "dress-wide-1"
 name = "Dry grass 1"
 
@@ -1941,33 +1971,3 @@ lean = 0.6
 foot = 2.6
 trunk = 1.6
 sink = 0.3
-
-[[entity]]
-id = "mark-ribs"
-name = "Bones in the sand"
-at = [-78.0, 90.0, -44.0]
-turn = [40.0, 0.0, 0.0]
-size = [1.25, 1.25, 1.25]
-
-[entity.Model]
-mesh = "ribs"
-
-[entity.Body]
-
-[entity.Stand]
-lift = -2.2
-
-[[entity]]
-id = "mark-ruin"
-name = "Buried columns"
-at = [26.0, 90.0, 4.0]
-turn = [20.0, 0.0, 0.0]
-size = [1.15, 1.15, 1.15]
-
-[entity.Model]
-mesh = "ruin"
-
-[entity.Body]
-
-[entity.Stand]
-lift = -0.8

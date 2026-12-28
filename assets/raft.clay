@@ -6,6 +6,9 @@ form = "ball"
 at = [0.0, -0.55, 0.0]
 size = [5.2, 1.3, 5.2]
 color = "#ffffff"
+texture = "wool"
+wrap = 1.3
+cloth = 0.9
 roughness = 0.95
 top = "#ffffff"
 
