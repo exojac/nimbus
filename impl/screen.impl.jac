@@ -152,7 +152,7 @@ impl Screen.news(panel: Panel, tale: Tale) {
     (x, tall) = (panel.width / 2.0, panel.height);
     if tale.shown > 0.0 and self.boss <= 0.0 {
         seen = min(1.0, tale.shown * 1.4);
-        top = tall * (0.66 if tale.low else 0.2);
+        top = tall * (0.71 if tale.low else 0.2);
         if tale.title {
             size = 66.0;
             long = panel.measure(tale.title, size)[0];
