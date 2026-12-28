@@ -54,7 +54,7 @@ impl moods -> dict[str, Mood] {
                 blue=0.8,
                 haze=0.0011,
                 sky=1.9,
-                fill=1.25,
+                fill=1.5,
             ),
             Air(
                 clouds=0.3,
@@ -109,7 +109,7 @@ impl moods -> dict[str, Mood] {
                 haze=0.0018,
                 aerosol_depth=0.02,
                 sky=2.0,
-                fill=0.95,
+                fill=1.35,
             ),
             Air(
                 clouds=0.34,

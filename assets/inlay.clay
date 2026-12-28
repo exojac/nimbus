@@ -1,0 +1,550 @@
+format = 1
+detail = 0.09
+
+[[shape]]
+form = "drum"
+at = [0.0, -0.2, 0.0]
+size = [26.4, 0.5, 26.4]
+round = 0.05
+color = "#a59cae"
+texture = "stone"
+wrap = 5.2
+roughness = 0.5
+coat = 0.7
+vary = 0.2
+grain = 3.0
+apart = true
+
+[[shape]]
+form = "drum"
+at = [0.0, -0.17, 0.0]
+size = [9.4, 0.5, 9.4]
+round = 0.05
+color = "#3d3858"
+texture = "rock"
+wrap = 3.5
+roughness = 0.4
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "ring"
+at = [0.0, 0.03, 0.0]
+size = [44.0, 0.26, 44.0]
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "ring"
+at = [0.0, 0.03, 0.0]
+size = [26.6, 0.24, 26.6]
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "ring"
+at = [0.0, 0.03, 0.0]
+size = [18.2, 0.14, 18.2]
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "ring"
+at = [0.0, 0.03, 0.0]
+size = [9.5, 0.2, 9.5]
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "star"
+at = [0.0, 0.09, 0.0]
+turn = [0.0, 90.0, 0.0]
+size = [8.6, 8.6, 0.1]
+points = 8
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "star"
+at = [0.0, 0.14, 0.0]
+turn = [0.0, 90.0, 0.0]
+size = [4.2, 4.2, 0.1]
+points = 8
+round = 0.02
+color = "#8fe0ff"
+glow = 0.9
+roughness = 0.15
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [0.0, 0.06, 9.0]
+turn = [0.0, 0.0, 0.0]
+size = [0.3, 0.09, 7.8]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [4.286, 0.06, 10.347]
+turn = [22.5, 0.0, 0.0]
+size = [0.16, 0.09, 3.6]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [6.364, 0.06, 6.364]
+turn = [45.0, 0.0, 0.0]
+size = [0.3, 0.09, 7.8]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [10.347, 0.06, 4.286]
+turn = [67.5, 0.0, 0.0]
+size = [0.16, 0.09, 3.6]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [9.0, 0.06, 0.0]
+turn = [90.0, 0.0, 0.0]
+size = [0.3, 0.09, 7.8]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [10.347, 0.06, -4.286]
+turn = [112.5, 0.0, 0.0]
+size = [0.16, 0.09, 3.6]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [6.364, 0.06, -6.364]
+turn = [135.0, 0.0, 0.0]
+size = [0.3, 0.09, 7.8]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [4.286, 0.06, -10.347]
+turn = [157.5, 0.0, 0.0]
+size = [0.16, 0.09, 3.6]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [0.0, 0.06, -9.0]
+turn = [180.0, 0.0, 0.0]
+size = [0.3, 0.09, 7.8]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [-4.286, 0.06, -10.347]
+turn = [202.5, 0.0, 0.0]
+size = [0.16, 0.09, 3.6]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [-6.364, 0.06, -6.364]
+turn = [225.0, 0.0, 0.0]
+size = [0.3, 0.09, 7.8]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [-10.347, 0.06, -4.286]
+turn = [247.5, 0.0, 0.0]
+size = [0.16, 0.09, 3.6]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [-9.0, 0.06, -0.0]
+turn = [270.0, 0.0, 0.0]
+size = [0.3, 0.09, 7.8]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [-10.347, 0.06, 4.286]
+turn = [292.5, 0.0, 0.0]
+size = [0.16, 0.09, 3.6]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [-6.364, 0.06, 6.364]
+turn = [315.0, 0.0, 0.0]
+size = [0.3, 0.09, 7.8]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [-4.286, 0.06, 10.347]
+turn = [337.5, 0.0, 0.0]
+size = [0.16, 0.09, 3.6]
+round = 0.02
+apart = true
+metal = 1.0
+texture = "metal"
+roughness = 0.42
+color = "#c08a3e"
+
+[[shape]]
+form = "box"
+at = [1.055, 0.04, 17.568]
+turn = [48.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [5.566, 0.04, 16.697]
+turn = [63.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [9.698, 0.04, 14.687]
+turn = [78.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [13.169, 0.04, 11.676]
+turn = [93.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [15.742, 0.04, 7.87]
+turn = [108.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [17.243, 0.04, 3.528]
+turn = [123.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [17.568, 0.04, -1.055]
+turn = [138.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [16.697, 0.04, -5.566]
+turn = [153.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [14.687, 0.04, -9.698]
+turn = [168.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [11.676, 0.04, -13.169]
+turn = [183.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [7.87, 0.04, -15.742]
+turn = [198.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [3.528, 0.04, -17.243]
+turn = [213.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-1.055, 0.04, -17.568]
+turn = [228.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-5.566, 0.04, -16.697]
+turn = [243.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-9.698, 0.04, -14.687]
+turn = [258.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-13.169, 0.04, -11.676]
+turn = [273.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-15.742, 0.04, -7.87]
+turn = [288.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-17.243, 0.04, -3.528]
+turn = [303.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-17.568, 0.04, 1.055]
+turn = [318.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-16.697, 0.04, 5.566]
+turn = [333.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-14.687, 0.04, 9.698]
+turn = [348.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-11.676, 0.04, 13.169]
+turn = [363.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-7.87, 0.04, 15.742]
+turn = [378.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#7a9fc4"
+roughness = 0.2
+coat = 1.0
+apart = true
+
+[[shape]]
+form = "box"
+at = [-3.528, 0.04, 17.243]
+turn = [393.438, 0.0, 0.0]
+size = [0.8, 0.1, 0.8]
+round = 0.03
+color = "#5a4d86"
+roughness = 0.2
+coat = 1.0
+apart = true

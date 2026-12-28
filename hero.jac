@@ -66,6 +66,7 @@ obj Hero {
     def settle(at: tuple[float, float, float], yaw: float);
     def follow(stage: Stage);
     def clearing -> float;
+    def regard;
     def eye -> Perspective;
     def busy -> bool;
 }

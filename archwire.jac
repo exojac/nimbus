@@ -3,7 +3,7 @@ graph layers {
     layer lore { parts | tale | lands; }
 
     """Everyone and everything that moves by the rules: hero, creatures, boss, finds."""
-    layer cast { hero | orbs | foes | boss | finds | glow; }
+    layer cast { hero | orbs | foes | boss | finds | glow | tracks; }
 
     rules | screen | main | trial | page;
 }
@@ -49,6 +49,8 @@ graph import {
     hero ++> orbs | foes | boss | finds { Hero, Blow }
     hero ++> screen | rules { Hero }
     hero ++> glow { Hero }
+    hero ++> tracks { Hero }
+    tracks ++> rules { Tracks }
     glow ++> rules { Glow }
     orbs ++> foes | boss | rules { Orbs }
     foes ++> finds | rules { Foes }
