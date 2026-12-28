@@ -20,7 +20,8 @@ obj Finds {
         shut: set[str] = set(),
         pieces: dict[str, str] = {},
         springs: dict[str, float] = {},
-        talk: str = "";
+        talk: str = "",
+        held: str = "";
     def arrive(stage: Stage, actors: list[Actor], tale: Tale);
     def leave(ids: list[str]);
     def step(stage: Stage, hero: Hero, foes: Foes, tale: Tale, pad: Pad);
@@ -31,4 +32,5 @@ obj Finds {
     def benches(stage: Stage, hero: Hero, tale: Tale, pad: Pad);
     def struck(stage: Stage, blow: Blow) -> int;
     def wake(stage: Stage);
+    def raise_up(stage: Stage, hero: Hero, tale: Tale);
 }

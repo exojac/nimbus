@@ -68,9 +68,11 @@ obj Nimbus(Rules) {
         finds: Finds = Finds(),
         screen: Screen = Screen(),
         glow: Glow = Glow(),
+        tracks: Tracks = Tracks(),
         land: str = "vale",
         mood: Mood | None = None,
         calm: float = 0.0,
+        still: float = 0.0,
         waiting: bool = True,
         waited: float = 0.0,
         fade: float = 1.0,
@@ -85,6 +87,7 @@ obj Nimbus(Rules) {
     override def sun -> Sun;
     override def air(scene: Air) -> Air;
     override def look -> Look;
+    override def treads -> list[tuple[float, float, float, float]];
     override def goal -> str;
     override def hud(panel: Panel);
     def spot(stage: Stage) -> tuple[float, float, float, float];

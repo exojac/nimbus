@@ -2,11 +2,12 @@
 
 A cloud-haired hero gathers the moons a storm scattered over four kingdoms.
 
-![Clover Vale, where the game begins](media/clover-vale.jpg)
+![The west arch of Clover Vale](media/clover-vale.jpg)
 
 | | |
 |---|---|
-| ![An oasis in the Amber Dunes](media/amber-dunes.jpg) | ![The frozen lake of Frostpeak](media/frostpeak.jpg) |
+| ![The hero among the daisies](media/hero.jpg) | ![The meadow where the game begins](media/meadow.jpg) |
+| ![The mesas of the Amber Dunes](media/amber-dunes.jpg) | ![The ice cave of Frostpeak](media/frostpeak.jpg) |
 | ![Mushrooms light Gloomwood](media/gloomwood.jpg) | ![The Thunderhead in the Storm Crown](media/storm-crown.jpg) |
 
 An open-world 3D platformer written in Jac on JacGame, the game engine that comes with [exojac](https://github.com/exojac/exojac). It runs in a browser with WebGPU, or as a program of its own.
@@ -16,7 +17,8 @@ An open-world 3D platformer written in Jac on JacGame, the game engine that come
 - **Benches to rest at,** light to gather and heal with, creatures to strike, and the Thunderhead at the end.
 - **An air of its own in each kingdom:** clouds with volume that shade the ground, mist, stars and lightning, which turn into one another as you cross a bridge.
 - **Lit by what is in it:** each moon, glim, crystal, mushroom, bench and spell gives light, and so does the bolt in the hero's hand.
-- **Made as text:** models (`.clay`), movement (`.moves`), music (`.tune`) and effects (`.effect`) are files you can read and edit. There is not one image among them.
+- **Real grass, leaves and fur:** tens of thousands of clumps of grass, flowers, ferns and trees, every blade and leaf of them geometry. Grass parts for whoever walks through it.
+- **Made as text:** models (`.clay`), movement (`.moves`), music (`.tune`) and effects (`.effect`) are files you can read and edit. There is not one image among them: rock, sand, bark and cloth come from the engine's own textures, which are text too.
 
 ## Play it
 
@@ -38,7 +40,7 @@ exojac test           # plays every kingdom, 32 tests
 | Slam | Right click or C | Left shoulder |
 | Use, rest | E | Left trigger |
 | Travel to another bench, while resting | T | Right trigger |
-| Picture: low, medium, high or ultra | V | Back |
+| Picture: auto, low, medium, high or ultra. Auto starts at high and goes down if the graphics card cannot keep up | V | Back |
 | Pause, full screen | P, F | Start |
 
 ## Where things are

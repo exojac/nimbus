@@ -7,10 +7,25 @@ form = "ball"
 at = [0.0, 0.5, 0.0]
 size = [0.95, 0.84, 0.9]
 color = "#8d5fd3"
+texture = "wool"
 roughness = 0.9
 cloth = 0.9
 top = "#b48cf0"
 steep = 50.0
+
+[[shape]]
+name = "fur"
+form = "leaves"
+at = [0.0, 0.5, 0.0]
+size = [0.941, 0.832, 0.891]
+ends = [0.12, 0.045]
+blades = 1765
+stand = 0.45
+color = "#7d56be"
+top = "#bd9af2"
+roughness = 0.9
+leaf = 0.5
+seed = 0
 
 [[shape]]
 name = "horn"
@@ -32,8 +47,24 @@ mirror = true
 at = [-0.22, 0.1, 0.06]
 size = [0.32, 0.22, 0.4]
 color = "#4f3480"
+texture = "wool"
 roughness = 0.9
 cloth = 0.9
+
+[[shape]]
+name = "fur"
+form = "leaves"
+at = [-0.22, 0.1, 0.06]
+size = [0.317, 0.218, 0.396]
+ends = [0.12, 0.045]
+blades = 209
+stand = 0.45
+color = "#483177"
+top = "#644c8f"
+roughness = 0.9
+leaf = 0.5
+seed = 1
+mirror = true
 
 [[shape]]
 name = "eye"
@@ -66,5 +97,6 @@ at = [-0.29, 0.79, 0.35]
 to = [-0.07, 0.71, 0.45]
 ends = [0.035, 0.035]
 color = "#4f3480"
+texture = "wool"
 roughness = 0.9
 cloth = 0.9

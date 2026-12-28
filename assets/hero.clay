@@ -44,6 +44,7 @@ at = [0.0, 0.42, 0.0]
 to = [0.0, 0.7, 0.0]
 ends = [0.21, 0.13]
 color = "#2f6fd6"
+texture = "cloth"
 roughness = 0.9
 cloth = 0.8
 joint = "chest"
@@ -55,6 +56,7 @@ at = [-0.1, 0.34, 0.0]
 to = [-0.11, 0.12, 0.0]
 ends = [0.08, 0.07]
 color = "#28407e"
+texture = "cloth"
 roughness = 0.9
 cloth = 0.8
 blend = 0.04
@@ -69,6 +71,8 @@ mirror = true
 at = [-0.11, 0.08, 0.04]
 size = [0.19, 0.17, 0.28]
 color = "#ffb52e"
+wrap = 0.3
+texture = "skin"
 roughness = 0.5
 coat = 0.9
 joint = "leg_l"
@@ -80,6 +84,7 @@ at = [-0.14, 0.68, 0.0]
 to = [-0.29, 0.5, 0.03]
 ends = [0.06, 0.055]
 color = "#2f6fd6"
+texture = "cloth"
 roughness = 0.9
 cloth = 0.8
 blend = 0.05
@@ -94,6 +99,7 @@ mirror = true
 at = [-0.32, 0.45, 0.04]
 size = [0.15, 0.15, 0.15]
 color = "#fff4e2"
+texture = "cloth"
 roughness = 0.9
 cloth = 0.5
 joint = "arm_l"
@@ -105,6 +111,8 @@ apart = true
 at = [0.0, 1.04, 0.0]
 size = [0.58, 0.52, 0.52]
 color = "#ffdcb0"
+wrap = 0.5
+texture = "skin"
 roughness = 0.55
 skin = 0.8
 joint = "head"
@@ -116,6 +124,7 @@ apart = true
 at = [0.0, 0.79, 0.0]
 size = [0.36, 0.11, 0.36]
 color = "#ff5d4d"
+texture = "cloth"
 roughness = 0.9
 cloth = 1.0
 joint = "chest"
@@ -128,6 +137,7 @@ at = [0.0, 0.78, -0.17]
 to = [0.06, 0.52, -0.36]
 ends = [0.05, 0.075]
 color = "#ff5d4d"
+texture = "cloth"
 roughness = 0.9
 cloth = 1.0
 joint = "scarf"
@@ -138,8 +148,24 @@ form = "ball"
 at = [0.0, 1.2, -0.1]
 size = [0.68, 0.42, 0.56]
 color = "#ffffff"
+texture = "wool"
 cloth = 0.7
 roughness = 0.95
+joint = "head"
+
+[[shape]]
+name = "fur"
+form = "leaves"
+at = [0.0, 1.2, -0.1]
+size = [0.673, 0.416, 0.554]
+ends = [0.105, 0.02]
+blades = 4909
+stand = 0.4
+color = "#f4f4f5"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 0
 joint = "head"
 
 [[shape]]
@@ -148,6 +174,7 @@ form = "ball"
 at = [-0.27, 1.13, -0.08]
 size = [0.27, 0.32, 0.36]
 color = "#ffffff"
+texture = "wool"
 cloth = 0.7
 roughness = 0.95
 blend = 0.05
@@ -155,14 +182,46 @@ mirror = true
 joint = "head"
 
 [[shape]]
+name = "fur"
+form = "leaves"
+at = [-0.27, 1.13, -0.08]
+size = [0.267, 0.317, 0.356]
+ends = [0.105, 0.02]
+blades = 1627
+stand = 0.4
+color = "#f4f4f5"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 1
+joint = "head"
+mirror = true
+
+[[shape]]
 name = "cloud nape"
 form = "ball"
 at = [0.0, 1.04, -0.25]
 size = [0.46, 0.32, 0.22]
 color = "#eaf2ff"
+texture = "wool"
 cloth = 0.7
 roughness = 0.95
 blend = 0.05
+joint = "head"
+
+[[shape]]
+name = "fur"
+form = "leaves"
+at = [0.0, 1.04, -0.25]
+size = [0.455, 0.317, 0.218]
+ends = [0.105, 0.02]
+blades = 1736
+stand = 0.4
+color = "#e0e8f5"
+top = "#edf4ff"
+roughness = 0.9
+leaf = 0.5
+seed = 2
 joint = "head"
 
 [[shape]]
@@ -171,6 +230,7 @@ form = "ball"
 at = [-0.12, 1.27, 0.15]
 size = [0.27, 0.19, 0.2]
 color = "#ffffff"
+texture = "wool"
 cloth = 0.7
 roughness = 0.95
 blend = 0.04
@@ -178,14 +238,46 @@ mirror = true
 joint = "head"
 
 [[shape]]
+name = "fur"
+form = "leaves"
+at = [-0.12, 1.27, 0.15]
+size = [0.267, 0.188, 0.198]
+ends = [0.105, 0.02]
+blades = 780
+stand = 0.4
+color = "#f4f4f5"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 3
+joint = "head"
+mirror = true
+
+[[shape]]
 name = "cloud top"
 form = "ball"
 at = [0.13, 1.35, -0.1]
 size = [0.4, 0.27, 0.36]
 color = "#ffffff"
+texture = "wool"
 cloth = 0.7
 roughness = 0.95
 blend = 0.06
+joint = "leaf"
+
+[[shape]]
+name = "fur"
+form = "leaves"
+at = [0.13, 1.35, -0.1]
+size = [0.396, 0.267, 0.356]
+ends = [0.105, 0.02]
+blades = 1901
+stand = 0.4
+color = "#f4f4f5"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 4
 joint = "leaf"
 
 [[shape]]
@@ -194,9 +286,25 @@ form = "ball"
 at = [-0.15, 1.34, -0.12]
 size = [0.34, 0.24, 0.32]
 color = "#ffffff"
+texture = "wool"
 cloth = 0.7
 roughness = 0.95
 blend = 0.05
+joint = "leaf"
+
+[[shape]]
+name = "fur"
+form = "leaves"
+at = [-0.15, 1.34, -0.12]
+size = [0.337, 0.238, 0.317]
+ends = [0.105, 0.02]
+blades = 1455
+stand = 0.4
+color = "#f4f4f5"
+top = "#ffffff"
+roughness = 0.9
+leaf = 0.5
+seed = 5
 joint = "leaf"
 
 [[shape]]
@@ -209,6 +317,7 @@ size = [0.13, 0.13, 0.05]
 points = 5
 round = 0.01
 color = "#ffd84a"
+texture = "metal"
 roughness = 0.24
 metal = 1.0
 glow = 0.4
@@ -222,41 +331,66 @@ at = [0.33, 0.45, -0.06]
 to = [0.33, 0.45, 0.16]
 ends = [0.035, 0.045]
 color = "#28407e"
+wrap = 0.3
+texture = "skin"
 roughness = 0.3
 coat = 1.0
 joint = "arm_r"
 
 [[shape]]
 name = "bolt root"
-form = "limb"
+form = "box"
 apart = true
-at = [0.33, 0.45, 0.16]
-to = [0.33, 0.6, 0.5]
-ends = [0.055, 0.06]
-color = "#ffe15a"
-glow = 2.6
+at = [0.33, 0.545, 0.32]
+turn = [0.0, -25.4, 0.0]
+size = [0.055, 0.13, 0.443]
+round = 0.014
+color = "#ffb52a"
+glow = 0.2
+metal = 0.6
+roughness = 0.22
+coat = 1.0
 joint = "arm_r"
 
 [[shape]]
 name = "bolt mid"
-form = "limb"
+form = "box"
 apart = true
-at = [0.33, 0.6, 0.5]
-to = [0.33, 0.47, 0.56]
-ends = [0.06, 0.06]
-color = "#ffe15a"
-glow = 2.6
+at = [0.33, 0.57, 0.485]
+turn = [0.0, 98.5, 0.0]
+size = [0.055, 0.12, 0.202]
+round = 0.014
+color = "#ffc247"
+glow = 0.35
+metal = 0.6
+roughness = 0.22
+coat = 1.0
 joint = "arm_r"
 
 [[shape]]
 name = "bolt tip"
+form = "box"
+apart = true
+at = [0.33, 0.61, 0.74]
+turn = [0.0, -21.4, 0.0]
+size = [0.055, 0.1, 0.602]
+round = 0.014
+color = "#ffce55"
+glow = 0.5
+metal = 0.6
+roughness = 0.22
+coat = 1.0
+joint = "arm_r"
+
+[[shape]]
+name = "bolt point"
 form = "limb"
 apart = true
-at = [0.33, 0.47, 0.56]
-to = [0.33, 0.62, 1.0]
-ends = [0.06, 0.012]
-color = "#fff0a0"
-glow = 3.4
+at = [0.33, 0.71, 0.99]
+to = [0.33, 0.83, 1.24]
+ends = [0.042, 0.004]
+color = "#ffe9a8"
+glow = 1.6
 joint = "arm_r"
 
 [[shape]]
@@ -290,6 +424,8 @@ mirror = true
 at = [-0.17, 0.96, 0.2]
 size = [0.09, 0.055, 0.04]
 color = "#ff9d86"
+wrap = 0.5
+texture = "skin"
 roughness = 0.55
 skin = 0.8
 joint = "head"

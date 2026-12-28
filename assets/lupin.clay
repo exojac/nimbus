@@ -1,0 +1,198 @@
+format = 1
+detail = 0.03
+
+[[shape]]
+form = "limb"
+at = [0.0, -0.05, 0.0]
+to = [0.0, 0.644, 0.0]
+ends = [0.016, 0.012]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "leaves"
+at = [0.0, 0.644, 0.0]
+size = [0.1, 0.5, 0.1]
+ends = [0.07, 0.045]
+blades = 90
+stand = 0.6
+color = "#5a3fb0"
+top = "#c9a7f0"
+leaf = 0.6
+roughness = 0.6
+seed = 0
+
+[[shape]]
+form = "limb"
+at = [-0.079, -0.05, 0.073]
+to = [-0.079, 0.591, 0.073]
+ends = [0.016, 0.012]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "leaves"
+at = [-0.079, 0.591, 0.073]
+size = [0.1, 0.5, 0.1]
+ends = [0.07, 0.045]
+blades = 90
+stand = 0.6
+color = "#7a4fc4"
+top = "#c9a7f0"
+leaf = 0.6
+roughness = 0.6
+seed = 1
+
+[[shape]]
+form = "limb"
+at = [0.013, -0.05, -0.151]
+to = [0.013, 0.708, -0.151]
+ends = [0.016, 0.012]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "leaves"
+at = [0.013, 0.708, -0.151]
+size = [0.1, 0.5, 0.1]
+ends = [0.07, 0.045]
+blades = 90
+stand = 0.6
+color = "#5a3fb0"
+top = "#c9a7f0"
+leaf = 0.6
+roughness = 0.6
+seed = 2
+
+[[shape]]
+form = "limb"
+at = [0.113, -0.05, 0.148]
+to = [0.113, 0.612, 0.148]
+ends = [0.016, 0.012]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "leaves"
+at = [0.113, 0.612, 0.148]
+size = [0.1, 0.5, 0.1]
+ends = [0.07, 0.045]
+blades = 90
+stand = 0.6
+color = "#7a4fc4"
+top = "#c9a7f0"
+leaf = 0.6
+roughness = 0.6
+seed = 3
+
+[[shape]]
+form = "limb"
+at = [-0.211, -0.05, -0.037]
+to = [-0.211, 0.577, -0.037]
+ends = [0.016, 0.012]
+color = "#4d7a2e"
+leaf = 0.5
+
+[[shape]]
+form = "leaves"
+at = [-0.211, 0.577, -0.037]
+size = [0.1, 0.5, 0.1]
+ends = [0.07, 0.045]
+blades = 90
+stand = 0.6
+color = "#5a3fb0"
+top = "#c9a7f0"
+leaf = 0.6
+roughness = 0.6
+seed = 4
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [0.36, 0.2, 0.0]
+ends = [0.2, 0.05]
+bend = 0.12
+blades = 14
+color = "#335f24"
+top = "#86ad46"
+leaf = 0.5
+roughness = 0.5
+seed = 0
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [-0.265, 0.2, 0.243]
+ends = [0.2, 0.05]
+bend = 0.12
+blades = 14
+color = "#335f24"
+top = "#86ad46"
+leaf = 0.5
+roughness = 0.5
+seed = 1
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [0.031, 0.2, -0.359]
+ends = [0.2, 0.05]
+bend = 0.12
+blades = 14
+color = "#335f24"
+top = "#86ad46"
+leaf = 0.5
+roughness = 0.5
+seed = 2
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [0.219, 0.2, 0.286]
+ends = [0.2, 0.05]
+bend = 0.12
+blades = 14
+color = "#335f24"
+top = "#86ad46"
+leaf = 0.5
+roughness = 0.5
+seed = 3
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [-0.354, 0.2, -0.063]
+ends = [0.2, 0.05]
+bend = 0.12
+blades = 14
+color = "#335f24"
+top = "#86ad46"
+leaf = 0.5
+roughness = 0.5
+seed = 4
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [0.304, 0.2, -0.193]
+ends = [0.2, 0.05]
+bend = 0.12
+blades = 14
+color = "#335f24"
+top = "#86ad46"
+leaf = 0.5
+roughness = 0.5
+seed = 5
+
+[[shape]]
+form = "frond"
+at = [0.0, 0.02, 0.0]
+to = [-0.094, 0.2, 0.348]
+ends = [0.2, 0.05]
+bend = 0.12
+blades = 14
+color = "#335f24"
+top = "#86ad46"
+leaf = 0.5
+roughness = 0.5
+seed = 6

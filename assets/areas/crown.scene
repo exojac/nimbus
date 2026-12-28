@@ -428,3 +428,161 @@ at = [-5.47, 5.6, 23.98]
 color = [1.0, 0.3, 0.5]
 power = 70.0
 reach = 22.0
+
+[[entity]]
+id = "inlay"
+name = "Inlaid floor"
+at = [0.0, 4.1, 0.0]
+
+[entity.Model]
+mesh = "inlay"
+
+[[entity]]
+id = "hang-0"
+name = "Hanging rock 0"
+at = [22.6, 15.4, 73.1]
+turn = [172, -5, 5]
+size = [1.72, 1.72, 1.72]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-1"
+name = "Hanging rock 1"
+at = [56.9, 4.7, -120.3]
+turn = [85, -8, -2]
+size = [1.51, 1.51, 1.51]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-2"
+name = "Hanging rock 2"
+at = [-105.1, -21.8, 42.9]
+turn = [84, -4, -7]
+size = [1.97, 1.97, 1.97]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-3"
+name = "Hanging rock 3"
+at = [140.5, 18.3, 51.9]
+turn = [222, -7, -3]
+size = [2.10, 2.10, 2.10]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-4"
+name = "Hanging rock 4"
+at = [-48.4, -19.1, -94.1]
+turn = [133, -6, 5]
+size = [2.22, 2.22, 2.22]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-5"
+name = "Hanging rock 5"
+at = [-19.2, 29.7, 70.4]
+turn = [199, -3, -0]
+size = [1.43, 1.43, 1.43]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-6"
+name = "Hanging rock 6"
+at = [66.4, -23.8, -41.8]
+turn = [85, 4, -5]
+size = [2.09, 2.09, 2.09]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-7"
+name = "Hanging rock 7"
+at = [-144.9, 27.6, -26.2]
+turn = [275, 1, 4]
+size = [1.91, 1.91, 1.91]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-8"
+name = "Hanging rock 8"
+at = [44.1, 2.6, 57.9]
+turn = [72, 7, 6]
+size = [2.02, 2.02, 2.02]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-10"
+name = "Hanging rock 10"
+at = [-71.0, 33.7, 64.5]
+turn = [10, -7, 3]
+size = [1.32, 1.32, 1.32]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-11"
+name = "Hanging rock 11"
+at = [149.4, 3.8, 0.6]
+turn = [198, 4, -4]
+size = [1.49, 1.49, 1.49]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-12"
+name = "Hanging rock 12"
+at = [-84.9, 7.4, -78.4]
+turn = [65, -5, -2]
+size = [1.70, 1.70, 1.70]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-13"
+name = "Hanging rock 13"
+at = [12.0, -5.2, 143.1]
+turn = [110, -6, -7]
+size = [1.66, 1.66, 1.66]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-14"
+name = "Hanging rock 14"
+at = [81.7, 20.6, -105.7]
+turn = [246, 3, 6]
+size = [1.30, 1.30, 1.30]
+
+[entity.Model]
+mesh = "shardrock"
+
+[[entity]]
+id = "hang-15"
+name = "Hanging rock 15"
+at = [-144.2, -1.6, 24.9]
+turn = [346, 1, 6]
+size = [2.28, 2.28, 2.28]
+
+[entity.Model]
+mesh = "shardrock"

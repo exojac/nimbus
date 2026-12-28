@@ -21,7 +21,9 @@ obj Glow {
     has flash: float = 0.0,
         next: float = 3.0,
         clock: float = 0.0,
-        where: tuple[float, float] = (0.0, 0.0);
+        where: tuple[float, float] = (0.0, 0.0),
+        roofed: bool = False,
+        shelter: float = 0.0;
     def arrive(stage: Stage, actors: list[Actor]);
     def step(stage: Stage, hero: Hero, mood: Mood);
     def bolt(stage: Stage, hero: Hero, mood: Mood);

@@ -122,7 +122,7 @@ impl Boss.step(stage: Stage, hero: Hero, orbs: Orbs) {
     }
     stage.place(self.id, self.at, (self.yaw, 0.0, 0.0));
     if self.flash > 0.0 {
-        stage.paint(self.id, Coat(1.0, 1.0, 1.0, emission=0.8, amount=0.75));
+        stage.paint(self.id, Coat(1.0, 1.0, 1.0, emission=0.25, amount=0.45));
     } elif was > 0.0 {
         stage.paint(self.id, None);
     }

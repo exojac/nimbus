@@ -12,8 +12,11 @@ impl Nimbus.begin(stage: Stage) {
     (self.boss, self.finds, self.screen) = (Boss(), Finds(), Screen());
     self.tale.load(stage);
     (self.mood, self.land, self.calm, self.glow) = (None, "", 0.0, Glow());
+    self.tracks = Tracks();
     if self.level is not None {
-        self.level.quality = self.tale.picture;
+        auto = self.tale.picture == "auto";
+        self.level.eases = auto;
+        self.level.quality = "high" if auto else self.tale.picture;
     }
     (self.sailed, self.cloud, self.aboard) = (0.0, FERRY[0], False);
     hero = Hero(stage.runner("hero", radius=0.34, height=1.3));
@@ -60,6 +63,11 @@ impl Nimbus.tick(stage: Stage, pad: Pad) {
         self.waiting = ground is None and self.waited < 20.0;
         return;
     }
+    if self.still > 0.0 and not pad.pressed("jump") and not pad.pressed("dash") {
+        self.still -= STEP;
+        hero.follow(stage);
+        return;
+    }
     self.tale.pass_time();
     self.picture(stage, pad);
     if hero.down > 0.0 {
@@ -86,6 +94,9 @@ impl Nimbus.tick(stage: Stage, pad: Pad) {
     self.strikes(stage, hero);
     self.foes.step(stage, hero, self.orbs);
     self.boss.step(stage, hero, self.orbs);
+    fights = self.boss.awake();
+    (x, y, z) = self.boss.at;
+    hero.bulk = (x, y + 2.8, z, 4.0 if fights else 0.0);
     self.orbs.step(stage, hero);
     self.finds.step(stage, hero, self.foes, self.tale, pad);
     if hero.resting and not rested {
@@ -113,6 +124,9 @@ impl Nimbus.strikes(stage: Stage, hero: Hero) {
         + self.orbs.struck(stage, blow)
         + self.finds.struck(stage, blow);
     hero.connect(stage, count);
+    if count > 0 {
+        self.still = 0.035 + 0.03 * blow.power;
+    }
 }
 
 impl Nimbus.travel(stage: Stage, hero: Hero, pad: Pad) {
@@ -189,7 +203,9 @@ impl Nimbus.picture(stage: Stage, pad: Pad) {
     k = PICTURES.index(self.tale.picture);
     self.tale.picture = PICTURES[(k + 1) % len(PICTURES)];
     if self.level is not None {
-        self.level.quality = self.tale.picture;
+        auto = self.tale.picture == "auto";
+        self.level.eases = auto;
+        self.level.quality = "high" if auto else self.tale.picture;
     }
     self.tale.tell("", f"Picture: {self.tale.picture}", 2.0);
     self.tale.keep(stage);
@@ -203,6 +219,7 @@ impl Nimbus.region(stage: Stage, hero: Hero) {
     still = 1.0 if hero.resting or self.finds.talk.count("|") > 0 else 0.0;
     self.calm += (still - self.calm) * 0.05;
     self.glow.step(stage, hero, mood);
+    self.tracks.step(stage, hero, best.key);
     stage.music("boss" if self.boss.awake() else best.music, 0.4);
     if self.land != best.key and not self.waiting and hero.run.grounded {
         self.land = best.key;
@@ -237,7 +254,7 @@ impl Nimbus.look -> Look {
     }
     look = mood.look.mixed(mood.look, 0.0);
     flash = self.glow.flash * mood.storm;
-    look.exposure *= 1.0 + 0.5 * flash;
+    look.exposure *= (1.0 + 0.15 * flash) * (1.0 + 0.25 * self.glow.shelter);
     if self.calm > 0.01 {
         (x, y, z) = hero.run.at;
         seen = self.eye();
@@ -255,6 +272,23 @@ impl Nimbus.look -> Look {
         look.vignette = min(1.0, look.vignette + 0.35 * min(1.0, hurt));
     }
     return look;
+}
+
+impl Nimbus.treads -> list[tuple[float, float, float, float]] {
+    hero = self.hero;
+    if hero is None {
+        return [];
+    }
+    (x, y, z) = hero.run.at;
+    near = sorted([
+        (math.dist(beast.run.at, (x, y, z)), *beast.run.at, beast.run.radius + 0.6)
+        for beast in self.foes.beasts.values()
+        if not beast.gone
+    ]);
+    return [(x, y, z, 0.95 + hero.press)] + [
+        (a, b, c, wide)
+        for (_, a, b, c, wide) in near[:3]
+    ];
 }
 
 impl Nimbus.aim -> tuple[str, float, float] {

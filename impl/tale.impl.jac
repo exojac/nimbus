@@ -10,9 +10,9 @@ impl Tale.load(stage: Stage) {
     self.home = str(kept.get("home", ""));
     self.opened = bool(kept.get("opened", False));
     self.won = bool(kept.get("won", False));
-    self.picture = str(kept.get("picture", "high"));
+    self.picture = str(kept.get("picture", "auto"));
     if self.picture not in PICTURES {
-        self.picture = "high";
+        self.picture = "auto";
     }
 }
 
@@ -29,8 +29,9 @@ impl Tale.keep(stage: Stage) {
     });
 }
 
-impl Tale.tell(title: str, under: str, seconds: float = 3.5) {
+impl Tale.tell(title: str, under: str, seconds: float = 3.5, low: bool = False) {
     (self.title, self.under, self.shown) = (title, under, seconds);
+    self.low = low;
 }
 
 impl Tale.pass_time {

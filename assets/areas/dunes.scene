@@ -1775,7 +1775,7 @@ at = [72.0, 16.0, 92.0]
 
 [entity.Light]
 shadow = true
-color = [1.0, 0.55, 0.3]
+color = [1.0, 0.76, 0.55]
 power = 280.0
 reach = 34.0
 
@@ -1786,7 +1786,7 @@ at = [50.0, 12.0, 60.0]
 
 [entity.Light]
 shadow = true
-color = [1.0, 0.6, 0.3]
+color = [1.0, 0.76, 0.55]
 power = 160.0
 reach = 18.0
 
@@ -1797,7 +1797,7 @@ at = [100.0, 13.0, 112.0]
 
 [entity.Light]
 shadow = true
-color = [1.0, 0.6, 0.3]
+color = [1.0, 0.76, 0.55]
 power = 160.0
 reach = 18.0
 
@@ -1844,3 +1844,51 @@ at = [-150.0, 1.0, 0.0]
 sound = "shore"
 volume = 0.5
 radius = 30.0
+
+[[entity]]
+id = "dress-wide-1"
+name = "Dry grass 1"
+
+[entity.Scatter]
+mesh = "reed"
+ground = "dunes"
+density = 2.20
+seed = 21
+lowest = 1.0
+highest = 20.0
+steep = 24.0
+vary = 0.5
+sway = 0.8
+lean = 0.6
+
+[[entity]]
+id = "dress-pebble"
+name = "Desert stones"
+
+[entity.Scatter]
+mesh = "stone"
+ground = "dunes"
+density = 0.35
+seed = 66
+lowest = 0.8
+steep = 40.0
+vary = 0.9
+sway = 0
+lean = 0.8
+trunk = 1.2
+sink = 0.25
+
+[[entity]]
+id = "dress-scrub"
+name = "Scrub"
+
+[entity.Scatter]
+mesh = "scrub"
+ground = "dunes"
+density = 0.50
+seed = 67
+lowest = 1.2
+steep = 28.0
+vary = 0.6
+sway = 0.2
+lean = 0.3

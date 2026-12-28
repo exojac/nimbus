@@ -76,6 +76,9 @@ impl Finds.leave(ids: list[str]) {
         self.springs.pop(id, None);
         self.taken.discard(id);
         self.shut.discard(id);
+        if self.held == id {
+            self.held = "";
+        }
     }
 }
 
@@ -91,6 +94,7 @@ impl Finds.wake(stage: Stage) {
 impl Finds.step(stage: Stage, hero: Hero, foes: Foes, tale: Tale, pad: Pad) {
     self.locked(stage, foes, tale);
     self.gather(stage, hero, tale);
+    self.raise_up(stage, hero, tale);
     self.benches(stage, hero, tale, pad);
     run = hero.run;
     self.talk = "";
@@ -142,6 +146,23 @@ impl Finds.gather(stage: Stage, hero: Hero, tale: Tale) {
     }
 }
 
+impl Finds.raise_up(stage: Stage, hero: Hero, tale: Tale) {
+    if self.held == "" {
+        return;
+    }
+    if hero.cheer <= 0.0 {
+        stage.hide(self.held);
+        self.held = "";
+        return;
+    }
+    (x, y, z) = hero.run.at;
+    size = 0.62 * min(1.0, hero.cheer * 5.0);
+    lift = 2.15 + 0.06 * math.sin(tale.clock * 5.0);
+    stage.place(
+        self.held, (x, y + lift, z), (tale.clock * 140.0, 0.0, 0.0), (size, size, size)
+    );
+}
+
 impl Finds.take(stage: Stage, hero: Hero, tale: Tale, id: str) {
     kind = self.names[id];
     at = self.at[id];
@@ -170,20 +191,24 @@ impl Finds.take(stage: Stage, hero: Hero, tale: Tale, id: str) {
         skill = stage.actors[id].parts["Gift"].skill;
         tale.skills.add(skill);
         (title, under) = SKILLS[skill];
-        tale.tell(title, under, 7.0);
+        tale.tell(title, under, 7.0, True);
         stage.sound("gift");
         hero.cheer = 1.4;
     } elif kind == "Heart" {
         hero.hearts = tale.most();
-        tale.tell("Heart Vessel", "One more heart, for good", 4.0);
+        tale.tell("Heart Vessel", "One more heart, for good", 4.0, True);
         stage.sound("gift");
         hero.cheer = 1.0;
     } else {
-        tale.tell("Moon found!", stage.actors[id].name, 3.4);
+        tale.tell("Moon found!", stage.actors[id].name, 3.4, True);
         stage.sound("moon");
         if hero.run.grounded {
-            hero.cheer = 0.9;
+            hero.cheer = 1.5;
         }
+    }
+    if hero.cheer > 0.0 {
+        self.held = id;
+        stage.show(id);
     }
     tale.keep(stage);
 }

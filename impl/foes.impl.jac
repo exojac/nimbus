@@ -104,6 +104,14 @@ impl Foes.step(stage: Stage, hero: Hero, orbs: Orbs) {
         } elif beast.mood == "charge" {
             tip = 20.0;
         }
+        if beast.flash > 0.0 {
+            give = min(1.0, beast.flash * 5.0) * 0.3;
+            size = (
+                size[0] * (1.0 + give),
+                size[1] * (1.0 - give),
+                size[2] * (1.0 + give),
+            );
+        }
         stage.place(beast.id, (x, y, z), (yaw, tip, 0.0), size);
         self.paint(stage, beast);
         self.touch(stage, beast, hero);
@@ -325,7 +333,7 @@ impl Foes.paint(stage: Stage, beast: Beast) {
     }
     beast.coated = coat;
     if coat == "hit" {
-        stage.paint(beast.id, Coat(1.0, 1.0, 1.0, emission=0.9, amount=0.9));
+        stage.paint(beast.id, Coat(1.0, 1.0, 1.0, emission=0.45, amount=0.65));
     } elif coat == "aim" {
         stage.paint(beast.id, Coat(1.0, 0.3, 0.15, emission=0.7, amount=0.45));
     } else {

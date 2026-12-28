@@ -1851,6 +1851,7 @@ at = [90.0, 0.0, 0.0]
 [entity.Scatter]
 mesh = "shroomlet"
 ground = "gloom"
+texture = "grass"
 radius = 50.0
 density = 2.2
 seed = 4
@@ -1867,6 +1868,7 @@ at = [-60.0, 0.0, -20.0]
 [entity.Scatter]
 mesh = "shroomlet"
 ground = "gloom"
+texture = "grass"
 radius = 54.0
 density = 2.2
 seed = 5
@@ -1883,6 +1885,7 @@ at = [20.0, 0.0, 100.0]
 [entity.Scatter]
 mesh = "shroomlet"
 ground = "gloom"
+texture = "grass"
 radius = 50.0
 density = 2.2
 seed = 6
@@ -1899,6 +1902,7 @@ at = [-40.0, 0.0, -100.0]
 [entity.Scatter]
 mesh = "shroomlet"
 ground = "gloom"
+texture = "grass"
 radius = 44.0
 density = 2.2
 seed = 7
@@ -1915,6 +1919,7 @@ at = [-32.0, 0.0, 42.0]
 [entity.Scatter]
 mesh = "shroomlet"
 ground = "gloom"
+texture = "grass"
 radius = 30.0
 density = 2.2
 seed = 8
@@ -1931,14 +1936,17 @@ at = [100.0, 0.0, 0.0]
 [entity.Scatter]
 mesh = "moss"
 ground = "gloom"
+texture = "grass"
 radius = 40.0
 density = 70.0
 seed = 4
 lowest = 1.4
-steep = 30.0
+steep = 44.0
 vary = 0.5
 lean = 0.5
 sway = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "moss-2"
@@ -1948,14 +1956,17 @@ at = [20.0, 0.0, -30.0]
 [entity.Scatter]
 mesh = "moss"
 ground = "gloom"
+texture = "grass"
 radius = 40.0
 density = 70.0
 seed = 5
 lowest = 1.4
-steep = 30.0
+steep = 44.0
 vary = 0.5
 lean = 0.5
 sway = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "moss-3"
@@ -1965,14 +1976,17 @@ at = [-80.0, 0.0, -20.0]
 [entity.Scatter]
 mesh = "moss"
 ground = "gloom"
+texture = "grass"
 radius = 44.0
 density = 70.0
 seed = 6
 lowest = 1.4
-steep = 30.0
+steep = 44.0
 vary = 0.5
 lean = 0.5
 sway = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "moss-4"
@@ -1982,14 +1996,17 @@ at = [10.0, 0.0, 100.0]
 [entity.Scatter]
 mesh = "moss"
 ground = "gloom"
+texture = "grass"
 radius = 44.0
 density = 70.0
 seed = 7
 lowest = 1.4
-steep = 30.0
+steep = 44.0
 vary = 0.5
 lean = 0.5
 sway = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "moss-5"
@@ -1999,14 +2016,17 @@ at = [-100.0, 0.0, 70.0]
 [entity.Scatter]
 mesh = "moss"
 ground = "gloom"
+texture = "grass"
 radius = 36.0
 density = 70.0
 seed = 8
 lowest = 1.4
-steep = 30.0
+steep = 44.0
 vary = 0.5
 lean = 0.5
 sway = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "stones-1"
@@ -2139,3 +2159,107 @@ at = [0.0, 20.0, 0.0]
 sound = "wind"
 volume = 0.35
 radius = 140.0
+
+[[entity]]
+id = "dress-wide-1"
+name = "Wide moss 1"
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+density = 16.00
+seed = 21
+lowest = 1.4
+texture = "grass"
+steep = 44.0
+vary = 0.35
+sway = 0.5
+lean = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
+
+[[entity]]
+id = "dress-wide-2"
+name = "Wide moss 2"
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+density = 16.00
+seed = 22
+lowest = 1.4
+texture = "grass"
+steep = 44.0
+vary = 0.35
+sway = 0.5
+lean = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
+
+[[entity]]
+id = "dress-wide-3"
+name = "Wide moss 3"
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+density = 16.00
+seed = 23
+lowest = 1.4
+texture = "grass"
+steep = 44.0
+vary = 0.35
+sway = 0.5
+lean = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
+
+[[entity]]
+id = "dress-wide-4"
+name = "Wide moss 4"
+
+[entity.Scatter]
+mesh = "moss"
+ground = "gloom"
+density = 16.00
+seed = 24
+lowest = 1.4
+texture = "grass"
+steep = 44.0
+vary = 0.35
+sway = 0.5
+lean = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
+
+[[entity]]
+id = "dress-fern"
+name = "Night ferns"
+
+[entity.Scatter]
+mesh = "nightfern"
+ground = "gloom"
+density = 5.00
+seed = 65
+lowest = 1.4
+texture = "grass"
+steep = 40.0
+vary = 0.5
+sway = 0.3
+lean = 0.6
+
+[[entity]]
+id = "dress-glow"
+name = "Glow bells"
+
+[entity.Scatter]
+mesh = "glowbell"
+ground = "gloom"
+density = 3.60
+seed = 66
+lowest = 1.4
+texture = "grass"
+steep = 34.0
+vary = 0.5
+sway = 0.4
+lean = 0.4
