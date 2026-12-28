@@ -234,7 +234,7 @@ vary = 0.05
 form = "limb"
 at = [-8.0, 28.0, 8.0]
 to = [26.0, 28.0, 48.0]
-ends = [6.2, 7.7]
+ends = [6.9, 8.4]
 color = "#7fa4c4"
 texture = "ice"
 roughness = 0.45
@@ -243,7 +243,8 @@ name = "cave ice"
 cut = true
 blend = 1.5
 crag = 0.8
-blocks = [2.4, 2.0]
+blocks = [3.4, 2.4]
+ledges = [2.6, 1.0]
 
 [[shape]]
 form = "ball"
@@ -277,7 +278,7 @@ round = 1.0
 form = "limb"
 at = [36.0, 29.0, 62.0]
 to = [92.0, 29.0, 66.0]
-ends = [6.7, 5.7]
+ends = [7.4, 6.4]
 color = "#7fa4c4"
 texture = "ice"
 roughness = 0.45
@@ -286,13 +287,14 @@ name = "cave east way"
 cut = true
 blend = 1.5
 crag = 0.8
-blocks = [2.4, 2.0]
+blocks = [3.4, 2.4]
+ledges = [2.6, 1.0]
 
 [[shape]]
 form = "limb"
 at = [38.0, 69.5, 62.0]
 to = [38.0, 69.5, 26.0]
-ends = [7.3, 7.3]
+ends = [8.0, 8.0]
 color = "#7fa4c4"
 texture = "ice"
 roughness = 0.45
@@ -301,7 +303,8 @@ name = "cave shrine"
 cut = true
 blend = 1.2
 crag = 0.8
-blocks = [2.4, 2.0]
+blocks = [3.4, 2.4]
+ledges = [2.6, 1.0]
 
 [[shape]]
 name = "ice arch"
