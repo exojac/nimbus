@@ -1,0 +1,129 @@
+format = 1
+detail = 0.035
+
+[[shape]]
+form = "limb"
+at = [0.0, -0.3, 0.0]
+to = [0.1, 2.0, 0.0]
+ends = [0.13, 0.1]
+color = "#4a3a5a"
+texture = "bark"
+wrap = 0.8
+roughness = 0.95
+blend = 0.05
+
+[[shape]]
+form = "limb"
+at = [0.1, 2.0, 0.0]
+to = [0.62, 2.75, 0.0]
+ends = [0.1, 0.07]
+color = "#4a3a5a"
+texture = "bark"
+wrap = 0.8
+roughness = 0.95
+blend = 0.08
+
+[[shape]]
+form = "limb"
+at = [0.62, 2.75, 0.0]
+to = [1.12, 2.62, 0.0]
+ends = [0.07, 0.04]
+color = "#4a3a5a"
+texture = "bark"
+wrap = 0.8
+roughness = 0.95
+blend = 0.06
+
+[[shape]]
+form = "limb"
+at = [1.06, 2.62, 0.0]
+to = [1.06, 2.36, 0.0]
+ends = [0.015, 0.015]
+color = "#c9a04a"
+metal = 1.0
+roughness = 0.4
+apart = true
+
+[[shape]]
+form = "drum"
+at = [1.06, 2.32, 0.0]
+size = [0.42, 0.14, 0.42]
+tip = 0.4
+round = 0.02
+color = "#c9a04a"
+metal = 1.0
+roughness = 0.4
+apart = true
+
+[[shape]]
+form = "ball"
+at = [1.06, 2.06, 0.0]
+size = [0.34, 0.42, 0.34]
+color = "#ffc46a"
+glow = 6.0
+roughness = 0.5
+apart = true
+
+[[shape]]
+form = "limb"
+at = [1.181, 2.28, 0.12]
+to = [1.181, 1.84, 0.12]
+ends = [0.018, 0.018]
+color = "#c9a04a"
+metal = 1.0
+roughness = 0.4
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.94, 2.28, 0.121]
+to = [0.94, 1.84, 0.121]
+ends = [0.018, 0.018]
+color = "#c9a04a"
+metal = 1.0
+roughness = 0.4
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.939, 2.28, -0.12]
+to = [0.939, 1.84, -0.12]
+ends = [0.018, 0.018]
+color = "#c9a04a"
+metal = 1.0
+roughness = 0.4
+apart = true
+
+[[shape]]
+form = "limb"
+at = [1.18, 2.28, -0.121]
+to = [1.18, 1.84, -0.121]
+ends = [0.018, 0.018]
+color = "#c9a04a"
+metal = 1.0
+roughness = 0.4
+apart = true
+
+[[shape]]
+form = "drum"
+at = [1.06, 1.82, 0.0]
+size = [0.38, 0.07, 0.38]
+round = 0.02
+color = "#c9a04a"
+metal = 1.0
+roughness = 0.4
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.02, 0.0]
+size = [0.7, 0.4, 0.7]
+color = "#5a5468"
+crag = 0.06
+blocks = [0.3, 0.3]
+apart = true
+texture = "stone"
+wrap = 1.8
+roughness = 0.95
+vary = 0.12
+grain = 1.5

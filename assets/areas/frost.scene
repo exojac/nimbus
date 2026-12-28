@@ -2017,3 +2017,30 @@ vary = 0.5
 sway = 0.04
 lean = 0.5
 trunk = 0.8
+
+[[entity]]
+id = "mark-cabin"
+name = "The cabin"
+at = [30.0, 90.0, -72.0]
+turn = [150.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "cabin"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-cabin-2"
+name = "The cabin by the firs"
+at = [-52.0, 90.0, -24.0]
+turn = [60.0, 0.0, 0.0]
+size = [0.9, 0.9, 0.9]
+
+[entity.Model]
+mesh = "cabin"
+
+[entity.Body]
+
+[entity.Stand]
