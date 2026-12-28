@@ -10,9 +10,9 @@ impl Tale.load(stage: Stage) {
     self.home = str(kept.get("home", ""));
     self.opened = bool(kept.get("opened", False));
     self.won = bool(kept.get("won", False));
-    self.picture = str(kept.get("picture", "high"));
+    self.picture = str(kept.get("picture", "auto"));
     if self.picture not in PICTURES {
-        self.picture = "high";
+        self.picture = "auto";
     }
 }
 

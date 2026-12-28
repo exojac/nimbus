@@ -13,7 +13,9 @@ impl Nimbus.begin(stage: Stage) {
     self.tale.load(stage);
     (self.mood, self.land, self.calm, self.glow) = (None, "", 0.0, Glow());
     if self.level is not None {
-        self.level.quality = self.tale.picture;
+        auto = self.tale.picture == "auto";
+        self.level.eases = auto;
+        self.level.quality = "high" if auto else self.tale.picture;
     }
     (self.sailed, self.cloud, self.aboard) = (0.0, FERRY[0], False);
     hero = Hero(stage.runner("hero", radius=0.34, height=1.3));
@@ -201,7 +203,9 @@ impl Nimbus.picture(stage: Stage, pad: Pad) {
     k = PICTURES.index(self.tale.picture);
     self.tale.picture = PICTURES[(k + 1) % len(PICTURES)];
     if self.level is not None {
-        self.level.quality = self.tale.picture;
+        auto = self.tale.picture == "auto";
+        self.level.eases = auto;
+        self.level.quality = "high" if auto else self.tale.picture;
     }
     self.tale.tell("", f"Picture: {self.tale.picture}", 2.0);
     self.tale.keep(stage);
