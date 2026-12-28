@@ -243,8 +243,8 @@ name = "cave ice"
 cut = true
 blend = 1.5
 crag = 0.8
-blocks = [3.4, 2.4]
-ledges = [2.6, 1.0]
+blocks = [6.0, 5.0]
+ledges = [5.2, 1.5]
 
 [[shape]]
 form = "ball"
@@ -287,8 +287,8 @@ name = "cave east way"
 cut = true
 blend = 1.5
 crag = 0.8
-blocks = [3.4, 2.4]
-ledges = [2.6, 1.0]
+blocks = [6.0, 5.0]
+ledges = [5.2, 1.5]
 
 [[shape]]
 form = "limb"
@@ -303,8 +303,8 @@ name = "cave shrine"
 cut = true
 blend = 1.2
 crag = 0.8
-blocks = [3.4, 2.4]
-ledges = [2.6, 1.0]
+blocks = [6.0, 5.0]
+ledges = [5.2, 1.5]
 
 [[shape]]
 name = "ice arch"

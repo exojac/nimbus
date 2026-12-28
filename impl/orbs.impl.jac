@@ -69,9 +69,9 @@ impl Orbs.step(stage: Stage, hero: Hero) {
                 y + 3.0,
                 z,
                 wave.size + 9.0,
-                40.0 + 4.0 * wave.size,
-                26.0 + 2.6 * wave.size,
-                6.0,
+                14.0 + 1.6 * wave.size,
+                10.0 + 1.1 * wave.size,
+                4.0,
                 radius=1.0,
             ),
         );
