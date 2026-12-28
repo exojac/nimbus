@@ -96,7 +96,9 @@ impl moods -> dict[str, Mood] {
                 settles=18.0,
                 tint=(1.04, 1.0, 0.92),
             ),
-            Look(saturation=1.04, warmth=0.05, contrast=1.14, bloom=0.09, vignette=0.14),
+            Look(
+                saturation=1.04, warmth=0.05, contrast=1.14, bloom=0.09, vignette=0.14
+            ),
         ),
         "frost": Mood(
             Sun(

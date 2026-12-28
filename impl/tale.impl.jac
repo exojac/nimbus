@@ -29,8 +29,9 @@ impl Tale.keep(stage: Stage) {
     });
 }
 
-impl Tale.tell(title: str, under: str, seconds: float = 3.5) {
+impl Tale.tell(title: str, under: str, seconds: float = 3.5, low: bool = False) {
     (self.title, self.under, self.shown) = (title, under, seconds);
+    self.low = low;
 }
 
 impl Tale.pass_time {

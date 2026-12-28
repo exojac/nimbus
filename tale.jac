@@ -18,11 +18,12 @@ obj Tale {
         title: str = "",
         under: str = "",
         shown: float = 0.0,
+        low: bool = False,
         speech: str = "",
         clock: float = 0.0;
     def load(stage: Stage);
     def keep(stage: Stage);
-    def tell(title: str, under: str, seconds: float = 3.5);
+    def tell(title: str, under: str, seconds: float = 3.5, low: bool = False);
     def pass_time;
     def moons -> int;
     def most -> int;
