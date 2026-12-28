@@ -2,6 +2,7 @@
 import math;
 import from jacgame.camera { Perspective }
 import from jacgame.game { Pad, Stage }
+import from jacgame.poses { Gaze, Performer, lone }
 import from jacgame.objects { Coat }
 import from jacgame.runner { Follower, Runner }
 
@@ -47,6 +48,10 @@ obj Hero {
         press: float = 0.0,
         bulk: tuple[float, float, float, float] = (0.0, 0.0, 0.0, 0.0),
         room: float = 1.0,
+        idled: float = 0.0,
+        seen: tuple[float, float, float] = (0.0, 0.0, 0.0),
+        curious: float = 0.0,
+        faces: float = 0.0,
         fell: float = 0.0,
         blow: Blow | None = None,
         solid: list[tuple[float, float, float]] = [];
@@ -63,10 +68,13 @@ obj Hero {
     def slip(stage: Stage);
     def show(stage: Stage);
     def move_like_life(stage: Stage);
+    def look_about(stage: Stage);
+    def emote(stage: Stage);
     def settle(at: tuple[float, float, float], yaw: float);
     def follow(stage: Stage);
     def clearing -> float;
     def regard;
     def eye -> Perspective;
     def busy -> bool;
+    def clings -> bool;
 }
