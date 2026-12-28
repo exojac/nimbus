@@ -34,12 +34,17 @@ impl pressed(color: tuple[float, float, float]) -> Surface {
     );
 }
 
-impl Tracks.step(stage: Stage, hero: Hero, land: str) {
-    (x, y, z) = hero.run.at;
-    if self.snow is None {
-        self.snow = pressed((0.42, 0.53, 0.74));
-        self.sand = pressed((0.42, 0.28, 0.14));
+impl Tracks.begin(stage: Stage) {
+    self.snow = pressed((0.42, 0.53, 0.74));
+    self.sand = pressed((0.42, 0.28, 0.14));
+    matrix = [0.1, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0, -900.0, 0.0, 0.0, 0.1, 0.0];
+    for k in range(KEPT) {
+        worn = self.snow if k % 2 == 0 else self.sand;
+        stage.stamp(f"track-{k}", Stamp(worn, matrix, 0.0));
     }
+}
+
+impl Tracks.step(stage: Stage, hero: Hero, land: str) {
     worn = self.snow if land == "frost" else self.sand if land == "dunes" else None;
     if worn is None or not hero.run.grounded or hero.swimming {
         self.was = hero.run.at;

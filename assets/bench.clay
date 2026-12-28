@@ -39,21 +39,42 @@ mirror = true
 [[shape]]
 name = "lamp post"
 form = "limb"
-at = [1.15, 0.0, -0.2]
-to = [1.15, 1.9, -0.2]
-ends = [0.07, 0.05]
-color = "#5f4a5e"
-texture = "metal"
-roughness = 0.45
-coat = 0.5
+apart = true
+at = [1.25, -0.2, -0.2]
+to = [1.25, 2.35, -0.2]
+ends = [0.075, 0.06]
+color = "#6d4a30"
+texture = "bark"
+wrap = 0.8
+roughness = 0.9
+
+[[shape]]
+form = "limb"
+apart = true
+at = [1.25, 2.28, -0.2]
+to = [0.86, 2.42, -0.2]
+ends = [0.035, 0.028]
+color = "#c99a45"
+metal = 1.0
+roughness = 0.4
+
+[[shape]]
+form = "drum"
+apart = true
+at = [0.88, 2.24, -0.2]
+size = [0.3, 0.1, 0.3]
+tip = 0.3
+round = 0.02
+color = "#c99a45"
+metal = 1.0
+roughness = 0.4
 
 [[shape]]
 name = "lamp"
 form = "ball"
 apart = true
-at = [1.15, 2.05, -0.2]
-size = [0.36, 0.42, 0.36]
-color = "#ffe9a8"
-roughness = 0.2
-coat = 1.0
-glow = 1.6
+at = [0.88, 2.06, -0.2]
+size = [0.25, 0.32, 0.25]
+color = "#ffe2a0"
+roughness = 0.5
+glow = 3.0

@@ -1,13 +1,13 @@
 glob ACTS: dict[str, str] = {
     "rest": "idle",
     "draw": "draw",
-    "leap": "slam",
-    "aim": "draw",
+    "leap": "leap",
+    "aim": "aim",
     "charge": "charge",
     "roar": "roar",
-    "volley": "roar",
+    "volley": "volley",
     "stun": "stun",
-    "end": "stun",
+    "end": "end",
 };
 
 impl Boss.arrive(stage: Stage, actors: list[Actor], beaten: bool) {
@@ -121,6 +121,7 @@ impl Boss.step(stage: Stage, hero: Hero, orbs: Orbs) {
         return;
     }
     stage.place(self.id, self.at, (self.yaw, 0.0, 0.0));
+    self.watch(stage, hero);
     if self.flash > 0.0 {
         stage.paint(self.id, Coat(1.0, 1.0, 1.0, emission=0.25, amount=0.45));
     } elif was > 0.0 {
@@ -134,6 +135,14 @@ impl Boss.step(stage: Stage, hero: Hero, orbs: Orbs) {
     {
         hero.hurt(stage, self.at, 2 if self.mood in ["charge", "leap"] else 1);
     }
+}
+
+impl Boss.watch(stage: Stage, hero: Hero) {
+    act = stage.perform(self.id);
+    (x, y, z) = hero.run.at;
+    goal = 0.0 if self.mood in ["stun", "end", "roar", "leap"] else 1.0;
+    self.keen += (goal - self.keen) * 0.12;
+    act.gaze = Gaze("head", (x, y + 2.2, z), 0.5, self.keen);
 }
 
 impl Boss.act(stage: Stage, hero: Hero, orbs: Orbs) {
@@ -173,6 +182,7 @@ impl Boss.act(stage: Stage, hero: Hero, orbs: Orbs) {
                 self.enter(stage, "draw", 0.55 * swift);
             } else {
                 self.enter(stage, "rest", 1.5 * swift);
+                stage.perform(self.id).cue("land");
             }
         }
     } elif self.mood == "aim" and done {
@@ -212,6 +222,7 @@ impl Boss.act(stage: Stage, hero: Hero, orbs: Orbs) {
         }
         if self.count > 0 {
             self.enter(stage, "volley", 0.55 * swift);
+            stage.perform(self.id).cues = {"throw_a" if self.count % 2 else "throw_b"};
         } else {
             self.enter(stage, "rest", 1.2 * swift);
         }
@@ -259,6 +270,9 @@ impl Boss.struck(stage: Stage, blow: Blow) -> int {
     old = self.phase();
     self.health = max(0, self.health - blow.power * (2 if self.mood == "stun" else 1));
     self.flash = 0.1;
+    if self.mood == "rest" {
+        stage.perform(self.id).cue("hit");
+    }
     stage.tone(210.0, 90.0, 0.12, "square", 0.07);
     if self.health <= 0 {
         self.enter(stage, "end", 2.2);

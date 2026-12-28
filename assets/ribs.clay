@@ -1,0 +1,1424 @@
+format = 1
+detail = 0.1
+
+[[shape]]
+form = "limb"
+at = [-1.799, 0.329, -7.0]
+to = [-1.985, 0.751, -6.989]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.985, 0.751, -6.989]
+to = [-2.044, 1.206, -6.956]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.044, 1.206, -6.956]
+to = [-1.975, 1.668, -6.902]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.975, 1.668, -6.902]
+to = [-1.786, 2.107, -6.825]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.786, 2.107, -6.825]
+to = [-1.493, 2.495, -6.727]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.493, 2.495, -6.727]
+to = [-1.117, 2.809, -6.606]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.117, 2.809, -6.606]
+to = [-0.684, 3.029, -6.464]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-0.684, 3.029, -6.464]
+to = [-0.224, 3.142, -6.3]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.799, 0.329, -7.0]
+to = [1.985, 0.751, -6.989]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.985, 0.751, -6.989]
+to = [2.044, 1.206, -6.956]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.044, 1.206, -6.956]
+to = [1.975, 1.668, -6.902]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.975, 1.668, -6.902]
+to = [1.786, 2.107, -6.825]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.786, 2.107, -6.825]
+to = [1.493, 2.495, -6.727]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.493, 2.495, -6.727]
+to = [1.117, 2.809, -6.606]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.117, 2.809, -6.606]
+to = [0.684, 3.029, -6.464]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [0.684, 3.029, -6.464]
+to = [0.224, 3.142, -6.3]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.84, 0.52, -4.4]
+to = [-3.134, 1.185, -4.389]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.134, 1.185, -4.389]
+to = [-3.227, 1.905, -4.356]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.227, 1.905, -4.356]
+to = [-3.118, 2.634, -4.302]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.118, 2.634, -4.302]
+to = [-2.819, 3.326, -4.225]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.819, 3.326, -4.225]
+to = [-2.357, 3.939, -4.127]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.357, 3.939, -4.127]
+to = [-1.763, 4.435, -4.006]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.763, 4.435, -4.006]
+to = [-1.08, 4.783, -3.864]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.08, 4.783, -3.864]
+to = [-0.353, 4.96, -3.7]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.84, 0.52, -4.4]
+to = [3.134, 1.185, -4.389]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.134, 1.185, -4.389]
+to = [3.227, 1.905, -4.356]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.227, 1.905, -4.356]
+to = [3.118, 2.634, -4.302]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.118, 2.634, -4.302]
+to = [2.819, 3.326, -4.225]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.819, 3.326, -4.225]
+to = [2.357, 3.939, -4.127]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.357, 3.939, -4.127]
+to = [1.763, 4.435, -4.006]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.763, 4.435, -4.006]
+to = [1.08, 4.783, -3.864]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.08, 4.783, -3.864]
+to = [0.353, 4.96, -3.7]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.414, 0.625, -1.8]
+to = [-3.768, 1.425, -1.789]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.768, 1.425, -1.789]
+to = [-3.88, 2.29, -1.756]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.88, 2.29, -1.756]
+to = [-3.748, 3.166, -1.702]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.748, 3.166, -1.702]
+to = [-3.39, 3.999, -1.625]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.39, 3.999, -1.625]
+to = [-2.833, 4.736, -1.527]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.833, 4.736, -1.527]
+to = [-2.12, 5.332, -1.406]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.12, 5.332, -1.406]
+to = [-1.299, 5.75, -1.264]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.299, 5.75, -1.264]
+to = [-0.425, 5.964, -1.1]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.414, 0.625, -1.8]
+to = [3.768, 1.425, -1.789]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.768, 1.425, -1.789]
+to = [3.88, 2.29, -1.756]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.88, 2.29, -1.756]
+to = [3.748, 3.166, -1.702]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.748, 3.166, -1.702]
+to = [3.39, 3.999, -1.625]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.39, 3.999, -1.625]
+to = [2.833, 4.736, -1.527]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.833, 4.736, -1.527]
+to = [2.12, 5.332, -1.406]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.12, 5.332, -1.406]
+to = [1.299, 5.75, -1.264]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.299, 5.75, -1.264]
+to = [0.425, 5.964, -1.1]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.414, 0.625, 0.8]
+to = [-3.768, 1.425, 0.811]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.768, 1.425, 0.811]
+to = [-3.88, 2.29, 0.844]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.88, 2.29, 0.844]
+to = [-3.748, 3.166, 0.898]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.748, 3.166, 0.898]
+to = [-3.39, 3.999, 0.975]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.39, 3.999, 0.975]
+to = [-2.833, 4.736, 1.073]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.833, 4.736, 1.073]
+to = [-2.12, 5.332, 1.194]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.12, 5.332, 1.194]
+to = [-1.299, 5.75, 1.336]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.299, 5.75, 1.336]
+to = [-0.425, 5.964, 1.5]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.414, 0.625, 0.8]
+to = [3.768, 1.425, 0.811]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.768, 1.425, 0.811]
+to = [3.88, 2.29, 0.844]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.88, 2.29, 0.844]
+to = [3.748, 3.166, 0.898]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.748, 3.166, 0.898]
+to = [3.39, 3.999, 0.975]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.39, 3.999, 0.975]
+to = [2.833, 4.736, 1.073]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.833, 4.736, 1.073]
+to = [2.12, 5.332, 1.194]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.12, 5.332, 1.194]
+to = [1.299, 5.75, 1.336]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.299, 5.75, 1.336]
+to = [0.425, 5.964, 1.5]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.84, 0.52, 3.4]
+to = [-3.134, 1.185, 3.411]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.134, 1.185, 3.411]
+to = [-3.227, 1.905, 3.444]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.227, 1.905, 3.444]
+to = [-3.118, 2.634, 3.498]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-3.118, 2.634, 3.498]
+to = [-2.819, 3.326, 3.575]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.819, 3.326, 3.575]
+to = [-2.357, 3.939, 3.673]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.357, 3.939, 3.673]
+to = [-1.763, 4.435, 3.794]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.763, 4.435, 3.794]
+to = [-1.08, 4.783, 3.936]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.08, 4.783, 3.936]
+to = [-0.353, 4.96, 4.1]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.84, 0.52, 3.4]
+to = [3.134, 1.185, 3.411]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.134, 1.185, 3.411]
+to = [3.227, 1.905, 3.444]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.227, 1.905, 3.444]
+to = [3.118, 2.634, 3.498]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [3.118, 2.634, 3.498]
+to = [2.819, 3.326, 3.575]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.819, 3.326, 3.575]
+to = [2.357, 3.939, 3.673]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.357, 3.939, 3.673]
+to = [1.763, 4.435, 3.794]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.763, 4.435, 3.794]
+to = [1.08, 4.783, 3.936]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.08, 4.783, 3.936]
+to = [0.353, 4.96, 4.1]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.799, 0.329, 6.0]
+to = [-1.985, 0.751, 6.011]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.985, 0.751, 6.011]
+to = [-2.044, 1.206, 6.044]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-2.044, 1.206, 6.044]
+to = [-1.975, 1.668, 6.098]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.975, 1.668, 6.098]
+to = [-1.786, 2.107, 6.175]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.786, 2.107, 6.175]
+to = [-1.493, 2.495, 6.273]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.493, 2.495, 6.273]
+to = [-1.117, 2.809, 6.394]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-1.117, 2.809, 6.394]
+to = [-0.684, 3.029, 6.536]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [-0.684, 3.029, 6.536]
+to = [-0.224, 3.142, 6.7]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.799, 0.329, 6.0]
+to = [1.985, 0.751, 6.011]
+ends = [0.31, 0.285]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.985, 0.751, 6.011]
+to = [2.044, 1.206, 6.044]
+ends = [0.285, 0.26]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [2.044, 1.206, 6.044]
+to = [1.975, 1.668, 6.098]
+ends = [0.26, 0.235]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.975, 1.668, 6.098]
+to = [1.786, 2.107, 6.175]
+ends = [0.235, 0.21]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.786, 2.107, 6.175]
+to = [1.493, 2.495, 6.273]
+ends = [0.21, 0.185]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.493, 2.495, 6.273]
+to = [1.117, 2.809, 6.394]
+ends = [0.185, 0.16]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [1.117, 2.809, 6.394]
+to = [0.684, 3.029, 6.536]
+ends = [0.16, 0.135]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "limb"
+at = [0.684, 3.029, 6.536]
+to = [0.224, 3.142, 6.7]
+ends = [0.135, 0.11]
+blend = 0.1
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [0.096, 0.1, -8.4]
+size = [1.15, 0.85, 1.0]
+blend = 0.05
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [0.012, 0.201, -6.4]
+size = [1.15, 0.85, 1.0]
+blend = 0.05
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [0.025, 0.209, -4.4]
+size = [1.15, 0.85, 1.0]
+blend = 0.05
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [0.084, 0.117, -2.4]
+size = [1.15, 0.85, 1.0]
+blend = 0.05
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [0.092, 0.009, -0.4]
+size = [1.15, 0.85, 1.0]
+blend = 0.05
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [0.052, -0.015, 1.6]
+size = [1.15, 0.85, 1.0]
+blend = 0.05
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [-0.016, 0.066, 3.6]
+size = [1.15, 0.85, 1.0]
+blend = 0.05
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [0.018, 0.179, 5.6]
+size = [1.15, 0.85, 1.0]
+blend = 0.05
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [0.08, 0.219, 7.6]
+size = [1.15, 0.85, 1.0]
+blend = 0.05
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.9, -12.4]
+size = [3.2, 2.4, 4.2]
+blend = 0.2
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.6, -15.0]
+size = [1.9, 1.3, 3.4]
+blend = 0.5
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [-1.15, 1.4, -13.2]
+size = [1.2, 1.1, 1.5]
+color = "#5a4a3a"
+cut = true
+blend = 0.08
+
+[[shape]]
+form = "limb"
+at = [-1.1, 1.9, -11.4]
+to = [-2.9, 3.6, -10.0]
+ends = [0.36, 0.05]
+apart = true
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2
+
+[[shape]]
+form = "ball"
+at = [1.15, 1.4, -13.2]
+size = [1.2, 1.1, 1.5]
+color = "#5a4a3a"
+cut = true
+blend = 0.08
+
+[[shape]]
+form = "limb"
+at = [1.1, 1.9, -11.4]
+to = [2.9, 3.6, -10.0]
+ends = [0.36, 0.05]
+apart = true
+color = "#e9dcbf"
+texture = "bark"
+wrap = 2.6
+roughness = 0.75
+vary = 0.14
+grain = 1.2

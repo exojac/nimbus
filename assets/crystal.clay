@@ -1,50 +1,387 @@
 format = 1
-detail = 0.12
+detail = 0.05
 
 [[shape]]
-form = "drum"
-at = [0.0, 1.4, 0.0]
-size = [0.9, 3.0, 0.9]
-color = "#58c8ff"
+form = "box"
+at = [0.03, 1.148, 0.072]
+turn = [22.9, 3.4, 0.0]
+size = [0.720, 2.080, 0.374]
+round = 0.01
+color = "#4fb8ff"
+texture = "ice"
+wrap = 1.4
 coat = 1.0
-tip = 0.05
-turn = [0.0, 0.0, 4.0]
-glow = 0.45
-roughness = 0.12
-blend = 0.02
+glow = 0.3
+roughness = 0.08
+blend = 0.005
 
 [[shape]]
-form = "drum"
-at = [0.6, 0.8, 0.2]
-size = [0.6, 1.9, 0.6]
-color = "#58c8ff"
+form = "box"
+at = [0.03, 1.148, 0.072]
+turn = [22.9, 3.4, 0.0]
+size = [0.634, 2.340, 0.504]
+round = 0.01
+color = "#7fd4ff"
+texture = "ice"
+wrap = 1.4
 coat = 1.0
-tip = 0.05
-turn = [0.0, 10.0, -24.0]
-glow = 0.45
-roughness = 0.12
-blend = 0.02
+glow = 0.3
+roughness = 0.08
+blend = 0.005
 
 [[shape]]
-form = "drum"
-at = [-0.55, 0.7, -0.1]
-size = [0.6, 1.7, 0.6]
-color = "#58c8ff"
+form = "box"
+at = [0.03, 1.148, 0.072]
+turn = [22.9, 3.4, 0.0]
+size = [0.547, 2.600, 0.634]
+round = 0.01
+color = "#38a0f0"
+texture = "ice"
+wrap = 1.4
 coat = 1.0
-tip = 0.05
-turn = [0.0, -8.0, 26.0]
-glow = 0.45
-roughness = 0.12
-blend = 0.02
+glow = 0.3
+roughness = 0.08
+blend = 0.005
 
 [[shape]]
-form = "drum"
-at = [0.1, 0.6, 0.6]
-size = [0.5, 1.4, 0.5]
-color = "#58c8ff"
+form = "limb"
+at = [0.059, 2.393, 0.141]
+to = [0.078, 3.172, 0.184]
+ends = [0.288, 0.01]
+color = "#a8e4ff"
+texture = "ice"
+wrap = 1.2
 coat = 1.0
-tip = 0.05
-turn = [0.0, 28.0, 0.0]
-glow = 0.45
-roughness = 0.12
-blend = 0.02
+glow = 0.5
+roughness = 0.08
+blend = 0.01
+
+[[shape]]
+form = "box"
+at = [0.896, 0.626, 0.175]
+turn = [85.9, 24.1, 0.0]
+size = [0.500, 1.360, 0.260]
+round = 0.01
+color = "#4fb8ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [0.896, 0.626, 0.175]
+turn = [85.9, 24.1, 0.0]
+size = [0.440, 1.530, 0.350]
+round = 0.01
+color = "#7fd4ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [0.896, 0.626, 0.175]
+turn = [85.9, 24.1, 0.0]
+size = [0.380, 1.700, 0.440]
+round = 0.01
+color = "#38a0f0"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "limb"
+at = [1.228, 1.371, 0.198]
+to = [1.435, 1.837, 0.213]
+ends = [0.200, 0.01]
+color = "#a8e4ff"
+texture = "ice"
+wrap = 1.2
+coat = 1.0
+glow = 0.5
+roughness = 0.08
+blend = 0.01
+
+[[shape]]
+form = "box"
+at = [-0.827, 0.544, 0.094]
+turn = [252.1, 26.4, 0.0]
+size = [0.460, 1.240, 0.239]
+round = 0.01
+color = "#4fb8ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [-0.827, 0.544, 0.094]
+turn = [252.1, 26.4, 0.0]
+size = [0.405, 1.395, 0.322]
+round = 0.01
+color = "#7fd4ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [-0.827, 0.544, 0.094]
+turn = [252.1, 26.4, 0.0]
+size = [0.350, 1.550, 0.405]
+round = 0.01
+color = "#38a0f0"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "limb"
+at = [-1.142, 1.211, -0.007]
+to = [-1.338, 1.628, -0.071]
+ends = [0.184, 0.01]
+color = "#a8e4ff"
+texture = "ice"
+wrap = 1.2
+coat = 1.0
+glow = 0.5
+roughness = 0.08
+blend = 0.01
+
+[[shape]]
+form = "box"
+at = [0.166, 0.414, -0.87]
+turn = [171.9, 29.8, 0.0]
+size = [0.420, 1.040, 0.218]
+round = 0.01
+color = "#4fb8ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [0.166, 0.414, -0.87]
+turn = [171.9, 29.8, 0.0]
+size = [0.370, 1.170, 0.294]
+round = 0.01
+color = "#7fd4ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [0.166, 0.414, -0.87]
+turn = [171.9, 29.8, 0.0]
+size = [0.319, 1.300, 0.370]
+round = 0.01
+color = "#38a0f0"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "limb"
+at = [0.209, 0.956, -1.177]
+to = [0.237, 1.294, -1.369]
+ends = [0.168, 0.01]
+color = "#a8e4ff"
+texture = "ice"
+wrap = 1.2
+coat = 1.0
+glow = 0.5
+roughness = 0.08
+blend = 0.01
+
+[[shape]]
+form = "box"
+at = [0.286, 0.225, 0.878]
+turn = [17.2, 37.8, 0.0]
+size = [0.340, 0.760, 0.177]
+round = 0.01
+color = "#4fb8ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [0.286, 0.225, 0.878]
+turn = [17.2, 37.8, 0.0]
+size = [0.299, 0.855, 0.238]
+round = 0.01
+color = "#7fd4ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [0.286, 0.225, 0.878]
+turn = [17.2, 37.8, 0.0]
+size = [0.258, 0.950, 0.299]
+round = 0.01
+color = "#38a0f0"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "limb"
+at = [0.369, 0.585, 1.145]
+to = [0.42, 0.811, 1.312]
+ends = [0.136, 0.01]
+color = "#a8e4ff"
+texture = "ice"
+wrap = 1.2
+coat = 1.0
+glow = 0.5
+roughness = 0.08
+blend = 0.01
+
+[[shape]]
+form = "box"
+at = [-0.543, 0.134, -0.704]
+turn = [223.5, 44.7, 0.0]
+size = [0.300, 0.640, 0.156]
+round = 0.01
+color = "#4fb8ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [-0.543, 0.134, -0.704]
+turn = [223.5, 44.7, 0.0]
+size = [0.264, 0.720, 0.210]
+round = 0.01
+color = "#7fd4ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [-0.543, 0.134, -0.704]
+turn = [223.5, 44.7, 0.0]
+size = [0.228, 0.800, 0.264]
+round = 0.01
+color = "#38a0f0"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "limb"
+at = [-0.729, 0.407, -0.9]
+to = [-0.845, 0.578, -1.023]
+ends = [0.120, 0.01]
+color = "#a8e4ff"
+texture = "ice"
+wrap = 1.2
+coat = 1.0
+glow = 0.5
+roughness = 0.08
+blend = 0.01
+
+[[shape]]
+form = "box"
+at = [1.027, 0.081, -0.483]
+turn = [120.3, 48.7, 0.0]
+size = [0.260, 0.560, 0.135]
+round = 0.01
+color = "#4fb8ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [1.027, 0.081, -0.483]
+turn = [120.3, 48.7, 0.0]
+size = [0.229, 0.630, 0.182]
+round = 0.01
+color = "#7fd4ff"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "box"
+at = [1.027, 0.081, -0.483]
+turn = [120.3, 48.7, 0.0]
+size = [0.198, 0.700, 0.229]
+round = 0.01
+color = "#38a0f0"
+texture = "ice"
+wrap = 1.4
+coat = 1.0
+glow = 0.3
+roughness = 0.08
+blend = 0.005
+
+[[shape]]
+form = "limb"
+at = [1.245, 0.303, -0.61]
+to = [1.381, 0.441, -0.69]
+ends = [0.104, 0.01]
+color = "#a8e4ff"
+texture = "ice"
+wrap = 1.2
+coat = 1.0
+glow = 0.5
+roughness = 0.08
+blend = 0.01

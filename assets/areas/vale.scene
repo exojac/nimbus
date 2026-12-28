@@ -932,8 +932,8 @@ at = [-84.0, 17.0, 76.0]
 
 [entity.Light]
 shadow = true
-color = [0.55, 1.0, 0.85]
-power = 336.0
+color = [1.0, 0.82, 0.58]
+power = 190.0
 reach = 32.0
 
 [[entity]]
@@ -2350,14 +2350,15 @@ ground = "vale"
 texture = "grass"
 radius = 44.0
 density = 95.0
+size = 0.5
 seed = 4
 lowest = 1.8
-steep = 42.0
-vary = 0.5
+steep = 54.0
+vary = 0.45
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-2"
@@ -2370,14 +2371,15 @@ ground = "vale"
 texture = "grass"
 radius = 34.0
 density = 95.0
+size = 0.5
 seed = 5
 lowest = 1.8
-steep = 42.0
-vary = 0.5
+steep = 54.0
+vary = 0.45
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-3"
@@ -2390,14 +2392,15 @@ ground = "vale"
 texture = "grass"
 radius = 36.0
 density = 95.0
+size = 0.5
 seed = 6
 lowest = 1.8
-steep = 42.0
-vary = 0.5
+steep = 54.0
+vary = 0.45
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-4"
@@ -2410,14 +2413,15 @@ ground = "vale"
 texture = "grass"
 radius = 42.0
 density = 95.0
+size = 0.5
 seed = 7
 lowest = 1.8
-steep = 42.0
-vary = 0.5
+steep = 54.0
+vary = 0.45
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-5"
@@ -2430,14 +2434,15 @@ ground = "vale"
 texture = "grass"
 radius = 38.0
 density = 95.0
+size = 0.5
 seed = 8
 lowest = 1.8
-steep = 42.0
-vary = 0.5
+steep = 54.0
+vary = 0.45
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-6"
@@ -2450,14 +2455,15 @@ ground = "vale"
 texture = "grass"
 radius = 34.0
 density = 95.0
+size = 0.5
 seed = 9
 lowest = 1.8
-steep = 42.0
-vary = 0.5
+steep = 54.0
+vary = 0.45
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-7"
@@ -2470,14 +2476,15 @@ ground = "vale"
 texture = "grass"
 radius = 34.0
 density = 95.0
+size = 0.5
 seed = 10
 lowest = 1.8
-steep = 42.0
-vary = 0.5
+steep = 54.0
+vary = 0.45
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "bloom-1"
@@ -2730,18 +2737,6 @@ mesh = "rock"
 [entity.Body]
 
 [[entity]]
-id = "rock-10"
-name = "Rock 10"
-at = [2.297, 5.633, -106.961]
-turn = [81.7, 0.0, 0.0]
-size = [0.801, 0.801, 0.801]
-
-[entity.Model]
-mesh = "rock"
-
-[entity.Body]
-
-[[entity]]
 id = "rock-11"
 name = "Rock 11"
 at = [-116.584, 4.505, -83.735]
@@ -2780,7 +2775,7 @@ mesh = "rock"
 [[entity]]
 id = "rock-14"
 name = "Rock 14"
-at = [3.468, 5.5, -76.272]
+at = [14.5, 5.4, -73.5]
 turn = [-94.5, 0.0, 0.0]
 size = [2.982, 2.982, 2.982]
 
@@ -3059,18 +3054,6 @@ name = "Rock 37"
 at = [-52.321, 4.787, 4.519]
 turn = [-13.1, 0.0, 0.0]
 size = [0.525, 0.525, 0.525]
-
-[entity.Model]
-mesh = "rock"
-
-[entity.Body]
-
-[[entity]]
-id = "rock-38"
-name = "Rock 38"
-at = [-19.189, 9.765, 11.737]
-turn = [152.2, 0.0, 0.0]
-size = [0.869, 0.869, 0.869]
 
 [entity.Model]
 mesh = "rock"
@@ -3444,18 +3427,2945 @@ volume = 0.5
 radius = 40.0
 
 [[entity]]
+id = "mark-mill"
+name = "The windmill"
+at = [40.0, 90.0, -58.0]
+turn = [-150.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "mill"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-sails"
+name = "Its sails"
+parent = "mark-mill"
+
+[entity.Model]
+mesh = "sails"
+
+[entity.Animator]
+clip = "turn"
+
+[[entity]]
+id = "mark-ruin-1"
+name = "Old columns"
+at = [-34.0, 90.0, -40.0]
+turn = [60.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "ruin"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "mark-ruin-2"
+name = "Old columns by the lake"
+at = [30.0, 90.0, 48.0]
+turn = [-30.0, 0.0, 0.0]
+size = [0.9, 0.9, 0.9]
+
+[entity.Model]
+mesh = "ruin"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "mark-rail-0"
+name = "A fence"
+at = [21.67, 90.0, -82.67]
+turn = [-38.7, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-1"
+name = "A fence"
+at = [25.0, 90.0, -80.0]
+turn = [-38.7, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-2"
+name = "A fence"
+at = [28.33, 90.0, -77.33]
+turn = [-38.7, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-3"
+name = "A fence"
+at = [30.5, 90.0, -74.33]
+turn = [-73.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-4"
+name = "A fence"
+at = [31.5, 90.0, -71.0]
+turn = [-73.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-5"
+name = "A fence"
+at = [32.5, 90.0, -67.67]
+turn = [-73.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-0"
+name = "A fence"
+at = [49.0, 90.0, -51.5]
+turn = [36.9, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-1"
+name = "A fence"
+at = [53.0, 90.0, -54.5]
+turn = [36.9, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-2"
+name = "A fence"
+at = [55.17, 90.0, -57.67]
+turn = [84.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-3"
+name = "A fence"
+at = [55.5, 90.0, -61.0]
+turn = [84.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-4"
+name = "A fence"
+at = [55.83, 90.0, -64.33]
+turn = [84.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-0"
+name = "A fence"
+at = [-14.0, 90.0, -96.5]
+turn = [-143.1, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-1"
+name = "A fence"
+at = [-18.0, 90.0, -93.5]
+turn = [-143.1, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-2"
+name = "A fence"
+at = [-20.67, 90.0, -90.33]
+turn = [-111.8, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-3"
+name = "A fence"
+at = [-22.0, 90.0, -87.0]
+turn = [-111.8, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-4"
+name = "A fence"
+at = [-23.33, 90.0, -83.67]
+turn = [-111.8, 0.0, 0.0]
+
+[entity.Model]
+mesh = "fence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-kerb-0"
+name = "Kerb stones"
+at = [2.33, 90.0, -108.29]
+turn = [10.1, 0.0, 0.0]
+size = [0.95, 0.95, 0.95]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-1"
+name = "Kerb stones"
+at = [2.58, 90.0, -106.31]
+turn = [5.1, 0.0, 0.0]
+size = [0.94, 0.94, 0.94]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-2"
+name = "Kerb stones"
+at = [2.83, 90.0, -104.32]
+turn = [5.9, 0.0, 0.0]
+size = [1.04, 1.04, 1.04]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-3"
+name = "Kerb stones"
+at = [3.08, 90.0, -102.34]
+turn = [7.8, 0.0, 0.0]
+size = [0.96, 0.96, 0.96]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-4"
+name = "Kerb stones"
+at = [3.32, 90.0, -100.35]
+turn = [6.5, 0.0, 0.0]
+size = [0.9, 0.9, 0.9]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-5"
+name = "Kerb stones"
+at = [2.89, 90.0, -97.61]
+turn = [-8.5, 0.0, 0.0]
+size = [0.87, 0.87, 0.87]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-6"
+name = "Kerb stones"
+at = [2.47, 90.0, -95.66]
+turn = [-13.4, 0.0, 0.0]
+size = [0.92, 0.92, 0.92]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-7"
+name = "Kerb stones"
+at = [2.05, 90.0, -93.7]
+turn = [-13.4, 0.0, 0.0]
+size = [0.88, 0.88, 0.88]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-8"
+name = "Kerb stones"
+at = [1.63, 90.0, -91.75]
+turn = [-11.2, 0.0, 0.0]
+size = [1.07, 1.07, 1.07]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-9"
+name = "Kerb stones"
+at = [1.22, 90.0, -89.79]
+turn = [-12.7, 0.0, 0.0]
+size = [1.05, 1.05, 1.05]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-10"
+name = "Kerb stones"
+at = [0.8, 90.0, -87.83]
+turn = [-11.7, 0.0, 0.0]
+size = [1.06, 1.06, 1.06]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-11"
+name = "Kerb stones"
+at = [0.38, 90.0, -85.88]
+turn = [-11.4, 0.0, 0.0]
+size = [0.96, 0.96, 0.96]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-12"
+name = "Kerb stones"
+at = [0.67, 90.0, -85.0]
+turn = [11.7, 0.0, 0.0]
+size = [0.99, 0.99, 0.99]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-13"
+name = "Kerb stones"
+at = [1.16, 90.0, -83.06]
+turn = [11.0, 0.0, 0.0]
+size = [0.89, 0.89, 0.89]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-14"
+name = "Kerb stones"
+at = [1.64, 90.0, -81.12]
+turn = [11.6, 0.0, 0.0]
+size = [1.04, 1.04, 1.04]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-15"
+name = "Kerb stones"
+at = [2.13, 90.0, -79.18]
+turn = [10.5, 0.0, 0.0]
+size = [1.06, 1.06, 1.06]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-16"
+name = "Kerb stones"
+at = [2.61, 90.0, -77.24]
+turn = [14.0, 0.0, 0.0]
+size = [0.97, 0.97, 0.97]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-17"
+name = "Kerb stones"
+at = [3.58, 90.0, -73.36]
+turn = [14.6, 0.0, 0.0]
+size = [0.89, 0.89, 0.89]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-18"
+name = "Kerb stones"
+at = [4.07, 90.0, -71.42]
+turn = [10.8, 0.0, 0.0]
+size = [0.99, 0.99, 0.99]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-19"
+name = "Kerb stones"
+at = [4.19, 90.0, -68.59]
+turn = [-8.2, 0.0, 0.0]
+size = [1.09, 1.09, 1.09]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-20"
+name = "Kerb stones"
+at = [3.94, 90.0, -66.61]
+turn = [-6.9, 0.0, 0.0]
+size = [0.91, 0.91, 0.91]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-21"
+name = "Kerb stones"
+at = [3.7, 90.0, -64.62]
+turn = [-8.3, 0.0, 0.0]
+size = [0.88, 0.88, 0.88]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-22"
+name = "Kerb stones"
+at = [3.45, 90.0, -62.64]
+turn = [-8.6, 0.0, 0.0]
+size = [1.02, 1.02, 1.02]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-23"
+name = "Kerb stones"
+at = [3.2, 90.0, -60.65]
+turn = [-4.1, 0.0, 0.0]
+size = [1.1, 1.1, 1.1]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-24"
+name = "Kerb stones"
+at = [2.7, 90.0, -56.68]
+turn = [-8.7, 0.0, 0.0]
+size = [0.85, 0.85, 0.85]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-25"
+name = "Kerb stones"
+at = [2.46, 90.0, -54.7]
+turn = [-10.4, 0.0, 0.0]
+size = [0.96, 0.96, 0.96]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-26"
+name = "Kerb stones"
+at = [2.09, 90.0, -52.53]
+turn = [-13.7, 0.0, 0.0]
+size = [0.96, 0.96, 0.96]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-27"
+name = "Kerb stones"
+at = [1.67, 90.0, -50.57]
+turn = [-11.9, 0.0, 0.0]
+size = [0.86, 0.86, 0.86]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-28"
+name = "Kerb stones"
+at = [1.25, 90.0, -48.62]
+turn = [-14.6, 0.0, 0.0]
+size = [0.88, 0.88, 0.88]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-29"
+name = "Kerb stones"
+at = [0.83, 90.0, -46.66]
+turn = [-14.4, 0.0, 0.0]
+size = [0.87, 0.87, 0.87]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-30"
+name = "Kerb stones"
+at = [0.41, 90.0, -44.7]
+turn = [-14.5, 0.0, 0.0]
+size = [0.93, 0.93, 0.93]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-31"
+name = "Kerb stones"
+at = [-0.01, 90.0, -42.75]
+turn = [-12.7, 0.0, 0.0]
+size = [0.95, 0.95, 0.95]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-32"
+name = "Kerb stones"
+at = [-0.43, 90.0, -40.79]
+turn = [-15.3, 0.0, 0.0]
+size = [1.08, 1.08, 1.08]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-33"
+name = "Kerb stones"
+at = [-0.55, 90.0, -39.94]
+turn = [12.8, 0.0, 0.0]
+size = [1.04, 1.04, 1.04]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-34"
+name = "Kerb stones"
+at = [-0.04, 90.0, -38.01]
+turn = [13.9, 0.0, 0.0]
+size = [1.05, 1.05, 1.05]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-35"
+name = "Kerb stones"
+at = [0.48, 90.0, -36.08]
+turn = [11.5, 0.0, 0.0]
+size = [0.93, 0.93, 0.93]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-36"
+name = "Kerb stones"
+at = [0.99, 90.0, -34.15]
+turn = [15.9, 0.0, 0.0]
+size = [1.07, 1.07, 1.07]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-37"
+name = "Kerb stones"
+at = [1.51, 90.0, -32.21]
+turn = [17.9, 0.0, 0.0]
+size = [0.86, 0.86, 0.86]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-38"
+name = "Kerb stones"
+at = [-2.08, 90.0, -105.72]
+turn = [8.2, 0.0, 0.0]
+size = [1.09, 1.09, 1.09]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-39"
+name = "Kerb stones"
+at = [-1.34, 90.0, -99.77]
+turn = [7.0, 0.0, 0.0]
+size = [1.08, 1.08, 1.08]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-40"
+name = "Kerb stones"
+at = [-1.7, 90.0, -98.6]
+turn = [-11.6, 0.0, 0.0]
+size = [0.89, 0.89, 0.89]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-41"
+name = "Kerb stones"
+at = [-2.12, 90.0, -96.64]
+turn = [-13.0, 0.0, 0.0]
+size = [1.03, 1.03, 1.03]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-42"
+name = "Kerb stones"
+at = [-2.54, 90.0, -94.69]
+turn = [-12.2, 0.0, 0.0]
+size = [1.08, 1.08, 1.08]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-43"
+name = "Kerb stones"
+at = [-2.96, 90.0, -92.73]
+turn = [-8.7, 0.0, 0.0]
+size = [0.99, 0.99, 0.99]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-44"
+name = "Kerb stones"
+at = [-3.38, 90.0, -90.78]
+turn = [-12.6, 0.0, 0.0]
+size = [0.97, 0.97, 0.97]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-45"
+name = "Kerb stones"
+at = [-3.8, 90.0, -88.82]
+turn = [-10.7, 0.0, 0.0]
+size = [1.07, 1.07, 1.07]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-46"
+name = "Kerb stones"
+at = [-4.22, 90.0, -86.86]
+turn = [-12.6, 0.0, 0.0]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-47"
+name = "Kerb stones"
+at = [-3.4, 90.0, -81.92]
+turn = [13.8, 0.0, 0.0]
+size = [0.91, 0.91, 0.91]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-48"
+name = "Kerb stones"
+at = [-2.43, 90.0, -78.04]
+turn = [14.2, 0.0, 0.0]
+size = [1.08, 1.08, 1.08]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-49"
+name = "Kerb stones"
+at = [-1.95, 90.0, -76.1]
+turn = [16.3, 0.0, 0.0]
+size = [0.92, 0.92, 0.92]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-50"
+name = "Kerb stones"
+at = [-1.46, 90.0, -74.16]
+turn = [12.0, 0.0, 0.0]
+size = [0.96, 0.96, 0.96]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-51"
+name = "Kerb stones"
+at = [-0.98, 90.0, -72.22]
+turn = [10.7, 0.0, 0.0]
+size = [0.89, 0.89, 0.89]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-52"
+name = "Kerb stones"
+at = [-0.49, 90.0, -70.28]
+turn = [10.2, 0.0, 0.0]
+size = [1.05, 1.05, 1.05]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-53"
+name = "Kerb stones"
+at = [-0.47, 90.0, -69.17]
+turn = [-3.6, 0.0, 0.0]
+size = [0.96, 0.96, 0.96]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-54"
+name = "Kerb stones"
+at = [-0.72, 90.0, -67.19]
+turn = [-8.2, 0.0, 0.0]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-55"
+name = "Kerb stones"
+at = [-0.97, 90.0, -65.2]
+turn = [-7.5, 0.0, 0.0]
+size = [0.95, 0.95, 0.95]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-56"
+name = "Kerb stones"
+at = [-1.22, 90.0, -63.22]
+turn = [-8.4, 0.0, 0.0]
+size = [0.99, 0.99, 0.99]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-57"
+name = "Kerb stones"
+at = [-1.71, 90.0, -59.25]
+turn = [-5.2, 0.0, 0.0]
+size = [1.07, 1.07, 1.07]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-58"
+name = "Kerb stones"
+at = [-1.96, 90.0, -57.27]
+turn = [-8.3, 0.0, 0.0]
+size = [0.97, 0.97, 0.97]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-59"
+name = "Kerb stones"
+at = [-2.21, 90.0, -55.28]
+turn = [-10.7, 0.0, 0.0]
+size = [1.05, 1.05, 1.05]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-60"
+name = "Kerb stones"
+at = [-2.51, 90.0, -53.51]
+turn = [-10.6, 0.0, 0.0]
+size = [1.05, 1.05, 1.05]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-61"
+name = "Kerb stones"
+at = [-2.93, 90.0, -51.56]
+turn = [-8.9, 0.0, 0.0]
+size = [0.89, 0.89, 0.89]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-62"
+name = "Kerb stones"
+at = [-3.77, 90.0, -47.64]
+turn = [-12.8, 0.0, 0.0]
+size = [0.87, 0.87, 0.87]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-63"
+name = "Kerb stones"
+at = [-4.18, 90.0, -45.69]
+turn = [-11.2, 0.0, 0.0]
+size = [0.92, 0.92, 0.92]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-64"
+name = "Kerb stones"
+at = [-4.6, 90.0, -43.73]
+turn = [-8.4, 0.0, 0.0]
+size = [1.06, 1.06, 1.06]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-65"
+name = "Kerb stones"
+at = [-5.09, 90.0, -38.73]
+turn = [12.1, 0.0, 0.0]
+size = [1.09, 1.09, 1.09]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-66"
+name = "Kerb stones"
+at = [-4.58, 90.0, -36.8]
+turn = [13.5, 0.0, 0.0]
+size = [0.86, 0.86, 0.86]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-67"
+name = "Kerb stones"
+at = [-4.06, 90.0, -34.87]
+turn = [11.5, 0.0, 0.0]
+size = [1.07, 1.07, 1.07]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-68"
+name = "Kerb stones"
+at = [-3.55, 90.0, -32.94]
+turn = [17.3, 0.0, 0.0]
+size = [0.92, 0.92, 0.92]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-69"
+name = "Kerb stones"
+at = [-3.03, 90.0, -31.0]
+turn = [14.9, 0.0, 0.0]
+size = [0.88, 0.88, 0.88]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-70"
+name = "Kerb stones"
+at = [-11.23, 90.0, 9.55]
+turn = [-37.7, 0.0, 0.0]
+size = [0.85, 0.85, 0.85]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-71"
+name = "Kerb stones"
+at = [-12.55, 90.0, 11.05]
+turn = [-37.7, 0.0, 0.0]
+size = [1.03, 1.03, 1.03]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-72"
+name = "Kerb stones"
+at = [-13.87, 90.0, 12.56]
+turn = [-40.8, 0.0, 0.0]
+size = [0.98, 0.98, 0.98]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-73"
+name = "Kerb stones"
+at = [-15.18, 90.0, 14.06]
+turn = [-42.1, 0.0, 0.0]
+size = [0.92, 0.92, 0.92]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-74"
+name = "Kerb stones"
+at = [-16.5, 90.0, 15.57]
+turn = [-39.1, 0.0, 0.0]
+size = [0.92, 0.92, 0.92]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-75"
+name = "Kerb stones"
+at = [-17.82, 90.0, 17.07]
+turn = [-44.2, 0.0, 0.0]
+size = [0.89, 0.89, 0.89]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-76"
+name = "Kerb stones"
+at = [-18.41, 90.0, 18.21]
+turn = [-24.8, 0.0, 0.0]
+size = [1.02, 1.02, 1.02]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-77"
+name = "Kerb stones"
+at = [-19.22, 90.0, 20.03]
+turn = [-24.7, 0.0, 0.0]
+size = [1.03, 1.03, 1.03]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-78"
+name = "Kerb stones"
+at = [-20.03, 90.0, 21.86]
+turn = [-23.1, 0.0, 0.0]
+size = [0.87, 0.87, 0.87]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-79"
+name = "Kerb stones"
+at = [-20.85, 90.0, 23.69]
+turn = [-27.7, 0.0, 0.0]
+size = [0.93, 0.93, 0.93]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-80"
+name = "Kerb stones"
+at = [-23.56, 90.0, 27.76]
+turn = [-50.4, 0.0, 0.0]
+size = [1.03, 1.03, 1.03]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-81"
+name = "Kerb stones"
+at = [-25.05, 90.0, 29.1]
+turn = [-45.0, 0.0, 0.0]
+size = [1.01, 1.01, 1.01]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-82"
+name = "Kerb stones"
+at = [-26.53, 90.0, 30.44]
+turn = [-49.5, 0.0, 0.0]
+size = [0.96, 0.96, 0.96]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-83"
+name = "Kerb stones"
+at = [-28.02, 90.0, 31.78]
+turn = [-51.8, 0.0, 0.0]
+size = [0.91, 0.91, 0.91]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-84"
+name = "Kerb stones"
+at = [-29.5, 90.0, 33.12]
+turn = [-45.0, 0.0, 0.0]
+size = [1.01, 1.01, 1.01]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-85"
+name = "Kerb stones"
+at = [-32.52, 90.0, 35.83]
+turn = [-53.2, 0.0, 0.0]
+size = [0.89, 0.89, 0.89]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-86"
+name = "Kerb stones"
+at = [-34.04, 90.0, 37.13]
+turn = [-51.4, 0.0, 0.0]
+size = [1.02, 1.02, 1.02]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-87"
+name = "Kerb stones"
+at = [-35.56, 90.0, 38.43]
+turn = [-47.7, 0.0, 0.0]
+size = [0.9, 0.9, 0.9]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-88"
+name = "Kerb stones"
+at = [-37.08, 90.0, 39.73]
+turn = [-48.2, 0.0, 0.0]
+size = [0.88, 0.88, 0.88]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-89"
+name = "Kerb stones"
+at = [-38.6, 90.0, 41.03]
+turn = [-45.8, 0.0, 0.0]
+size = [0.99, 0.99, 0.99]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-90"
+name = "Kerb stones"
+at = [-14.77, 90.0, 6.45]
+turn = [-42.8, 0.0, 0.0]
+size = [1.1, 1.1, 1.1]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-91"
+name = "Kerb stones"
+at = [-17.4, 90.0, 9.46]
+turn = [-42.0, 0.0, 0.0]
+size = [1.09, 1.09, 1.09]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-92"
+name = "Kerb stones"
+at = [-18.72, 90.0, 10.97]
+turn = [-38.4, 0.0, 0.0]
+size = [0.95, 0.95, 0.95]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-93"
+name = "Kerb stones"
+at = [-20.04, 90.0, 12.47]
+turn = [-37.6, 0.0, 0.0]
+size = [1.09, 1.09, 1.09]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-94"
+name = "Kerb stones"
+at = [-22.7, 90.0, 16.3]
+turn = [-24.1, 0.0, 0.0]
+size = [0.86, 0.86, 0.86]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-95"
+name = "Kerb stones"
+at = [-23.52, 90.0, 18.12]
+turn = [-21.8, 0.0, 0.0]
+size = [1.06, 1.06, 1.06]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-96"
+name = "Kerb stones"
+at = [-24.33, 90.0, 19.95]
+turn = [-20.9, 0.0, 0.0]
+size = [0.89, 0.89, 0.89]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-97"
+name = "Kerb stones"
+at = [-25.14, 90.0, 21.78]
+turn = [-26.6, 0.0, 0.0]
+size = [0.93, 0.93, 0.93]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-98"
+name = "Kerb stones"
+at = [-25.95, 90.0, 23.61]
+turn = [-24.3, 0.0, 0.0]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-99"
+name = "Kerb stones"
+at = [-26.7, 90.0, 24.27]
+turn = [-51.3, 0.0, 0.0]
+size = [0.99, 0.99, 0.99]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-100"
+name = "Kerb stones"
+at = [-28.19, 90.0, 25.61]
+turn = [-46.9, 0.0, 0.0]
+size = [1.01, 1.01, 1.01]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-101"
+name = "Kerb stones"
+at = [-31.16, 90.0, 28.28]
+turn = [-46.8, 0.0, 0.0]
+size = [0.86, 0.86, 0.86]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-102"
+name = "Kerb stones"
+at = [-34.14, 90.0, 30.96]
+turn = [-48.3, 0.0, 0.0]
+size = [1.09, 1.09, 1.09]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-103"
+name = "Kerb stones"
+at = [-35.58, 90.0, 32.26]
+turn = [-46.8, 0.0, 0.0]
+size = [1.06, 1.06, 1.06]
+
+[entity.Model]
+mesh = "kerb_1"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-104"
+name = "Kerb stones"
+at = [-37.1, 90.0, 33.56]
+turn = [-48.3, 0.0, 0.0]
+size = [0.87, 0.87, 0.87]
+
+[entity.Model]
+mesh = "kerb_2"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-kerb-105"
+name = "Kerb stones"
+at = [-40.14, 90.0, 36.16]
+turn = [-47.3, 0.0, 0.0]
+size = [0.98, 0.98, 0.98]
+
+[entity.Model]
+mesh = "kerb_0"
+
+[entity.Stand]
+lift = -0.12
+
+[[entity]]
+id = "open-lamp-106"
+name = "A lamp"
+at = [-3.67, 90.0, -94.93]
+turn = [167.9, 0.0, 0.0]
+
+[entity.Model]
+mesh = "lamppost"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-lamp-107"
+name = "A lamp"
+at = [2.76, 90.0, -81.4]
+turn = [374.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "lamppost"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-lamp-108"
+name = "A lamp"
+at = [-1.86, 90.0, -67.33]
+turn = [172.9, 0.0, 0.0]
+
+[entity.Model]
+mesh = "lamppost"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-lamp-109"
+name = "A lamp"
+at = [3.21, 90.0, -52.29]
+turn = [347.9, 0.0, 0.0]
+
+[entity.Model]
+mesh = "lamppost"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-lamp-110"
+name = "A lamp"
+at = [-6.21, 90.0, -38.44]
+turn = [194.9, 0.0, 0.0]
+
+[entity.Model]
+mesh = "lamppost"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-lamp-111"
+name = "A lamp"
+at = [-23.17, 90.0, 15.0]
+turn = [156.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "lamppost"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-lamp-112"
+name = "A lamp"
+at = [-22.92, 90.0, 28.47]
+turn = [312.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "lamppost"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-lamp-113"
+name = "A lamp"
+at = [-35.51, 90.0, 30.92]
+turn = [132.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "lamppost"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-gate-114"
+name = "The meadow gate"
+at = [1.2, 90.0, -65.5]
+turn = [6.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "gateway"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-stair"
+name = "The plaza steps"
+at = [-0.3, 5.0, -38.0]
+turn = [0.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "stair"
+
+[entity.Body]
+
+[[entity]]
+id = "open-planter-115"
+name = "Flowers in stone"
+at = [-7.5, 90.0, -12.5]
+turn = [85.18418867237163, 0.0, 0.0]
+
+[entity.Model]
+mesh = "planter"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-planter-116"
+name = "Flowers in stone"
+at = [7.0, 90.0, -12.8]
+turn = [269.5935183575283, 0.0, 0.0]
+
+[entity.Model]
+mesh = "planter"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-planter-117"
+name = "Flowers in stone"
+at = [-13.4, 90.0, -5.5]
+turn = [320.9181646515959, 0.0, 0.0]
+
+[entity.Model]
+mesh = "planter"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-planter-118"
+name = "Flowers in stone"
+at = [13.2, 90.0, -6.5]
+turn = [97.39022052192517, 0.0, 0.0]
+
+[entity.Model]
+mesh = "planter"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-planter-119"
+name = "Flowers in stone"
+at = [-12.6, 90.0, 6.0]
+turn = [101.85430526687834, 0.0, 0.0]
+
+[entity.Model]
+mesh = "planter"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-fire-120"
+name = "A fire by the cave"
+at = [-39.6, 90.0, 44.6]
+turn = [-45.0, 0.0, 0.0]
+size = [1.15, 1.15, 1.15]
+
+[entity.Model]
+mesh = "brazier"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-flame-121"
+name = "Its flame"
+parent = "open-fire-120"
+at = [0.0, 1.55, 0.0]
+
+[entity.Particles]
+effect = "flame"
+
+[[entity]]
+id = "open-fire-121"
+name = "A fire by the cave"
+at = [-44.6, 90.0, 38.2]
+turn = [-45.0, 0.0, 0.0]
+size = [1.15, 1.15, 1.15]
+
+[entity.Model]
+mesh = "brazier"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "open-flame-122"
+name = "Its flame"
+parent = "open-fire-121"
+at = [0.0, 1.55, 0.0]
+
+[entity.Particles]
+effect = "flame"
+
+[[entity]]
+id = "open-pillar-122"
+name = "A pillar by the cave"
+at = [-35.4, 90.0, 43.0]
+turn = [20.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pillar_0"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.2
+
+[[entity]]
+id = "open-pillar-123"
+name = "A pillar by the cave"
+at = [-43.5, 90.0, 33.8]
+turn = [20.0, 0.0, 0.0]
+
+[entity.Model]
+mesh = "pillar_1"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.2
+
+[[entity]]
+id = "open-tree-124"
+name = "A tree by the road"
+at = [-12.5, 90.0, -72.0]
+turn = [209.0054894312302, 0.0, 0.0]
+size = [1.15, 1.15, 1.15]
+
+[entity.Model]
+mesh = "tree"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "open-tree-125"
+name = "A tree by the road"
+at = [13.5, 90.0, -60.0]
+turn = [11.534322288320492, 0.0, 0.0]
+
+[entity.Model]
+mesh = "tree"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "open-tree-126"
+name = "A tree by the road"
+at = [-14.0, 90.0, -50.0]
+turn = [182.63685435711218, 0.0, 0.0]
+size = [1.05, 1.05, 1.05]
+
+[entity.Model]
+mesh = "tree"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "open-tree-127"
+name = "A tree by the road"
+at = [12.5, 90.0, -41.0]
+turn = [144.2037932522144, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "tree"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "open-tree-128"
+name = "A tree by the road"
+at = [-19.0, 90.0, -88.0]
+turn = [136.9177360130409, 0.0, 0.0]
+
+[entity.Model]
+mesh = "tree"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "open-tree-129"
+name = "A tree by the road"
+at = [19.0, 90.0, -97.0]
+turn = [21.564410655353345, 0.0, 0.0]
+size = [0.9, 0.9, 0.9]
+
+[entity.Model]
+mesh = "tree"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "open-tree-130"
+name = "A tree by the road"
+at = [-12.0, 90.0, -37.0]
+turn = [104.48281210095004, 0.0, 0.0]
+size = [0.9, 0.9, 0.9]
+
+[entity.Model]
+mesh = "tree"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "open-tree-131"
+name = "A tree by the road"
+at = [-31.0, 90.0, 20.5]
+turn = [43.34072188897863, 0.0, 0.0]
+
+[entity.Model]
+mesh = "tree"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "open-tree-132"
+name = "A tree by the road"
+at = [-20.0, 90.0, 31.0]
+turn = [91.97354625221823, 0.0, 0.0]
+size = [1.15, 1.15, 1.15]
+
+[entity.Model]
+mesh = "tree"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "open-tree-133"
+name = "A tree by the road"
+at = [-31.0, 90.0, 44.5]
+turn = [272.93289883530446, 0.0, 0.0]
+size = [0.8, 0.8, 0.8]
+
+[entity.Model]
+mesh = "tree"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.15
+
+[[entity]]
+id = "open-fa-0"
+name = "Flowers by the road"
+at = [-3.67, 0.0, -107.54]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 300
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-1"
+name = "Flowers by the road"
+at = [-2.93, 0.0, -101.59]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 301
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-2"
+name = "Flowers by the road"
+at = [-3.44, 0.0, -96.92]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 302
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-3"
+name = "Flowers by the road"
+at = [-4.70, 0.0, -91.06]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 303
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-4"
+name = "Flowers by the road"
+at = [-5.20, 0.0, -83.53]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 304
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-5"
+name = "Flowers by the road"
+at = [-3.74, 0.0, -77.71]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 305
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-6"
+name = "Flowers by the road"
+at = [-2.29, 0.0, -71.89]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 306
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-7"
+name = "Flowers by the road"
+at = [-2.06, 0.0, -67.36]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 307
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-8"
+name = "Flowers by the road"
+at = [-2.80, 0.0, -61.40]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 308
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-9"
+name = "Flowers by the road"
+at = [-3.55, 0.0, -55.45]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 309
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-10"
+name = "Flowers by the road"
+at = [-4.67, 0.0, -49.88]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 310
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-11"
+name = "Flowers by the road"
+at = [-5.92, 0.0, -44.02]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 311
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-12"
+name = "Flowers by the road"
+at = [-5.88, 0.0, -36.45]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 312
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fa-13"
+name = "Flowers by the road"
+at = [-4.34, 0.0, -30.65]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.3
+density = 46.0
+seed = 313
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fb-0"
+name = "Flowers by the road"
+at = [3.87, 0.0, -108.48]
+
+[entity.Scatter]
+mesh = "poppy"
+ground = "vale"
+radius = 2.4
+density = 34.0
+seed = 330
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fb-1"
+name = "Flowers by the road"
+at = [4.62, 0.0, -98.27]
+
+[entity.Scatter]
+mesh = "poppy"
+ground = "vale"
+radius = 2.4
+density = 34.0
+seed = 331
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fb-2"
+name = "Flowers by the road"
+at = [2.73, 0.0, -89.47]
+
+[entity.Scatter]
+mesh = "poppy"
+ground = "vale"
+radius = 2.4
+density = 34.0
+seed = 332
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fb-3"
+name = "Flowers by the road"
+at = [2.90, 0.0, -82.46]
+
+[entity.Scatter]
+mesh = "poppy"
+ground = "vale"
+radius = 2.4
+density = 34.0
+seed = 333
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fb-4"
+name = "Flowers by the road"
+at = [5.09, 0.0, -73.73]
+
+[entity.Scatter]
+mesh = "poppy"
+ground = "vale"
+radius = 2.4
+density = 34.0
+seed = 334
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fb-5"
+name = "Flowers by the road"
+at = [5.11, 0.0, -63.44]
+
+[entity.Scatter]
+mesh = "poppy"
+ground = "vale"
+radius = 2.4
+density = 34.0
+seed = 335
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fb-6"
+name = "Flowers by the road"
+at = [3.99, 0.0, -54.51]
+
+[entity.Scatter]
+mesh = "poppy"
+ground = "vale"
+radius = 2.4
+density = 34.0
+seed = 336
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fb-7"
+name = "Flowers by the road"
+at = [2.14, 0.0, -45.36]
+
+[entity.Scatter]
+mesh = "poppy"
+ground = "vale"
+radius = 2.4
+density = 34.0
+seed = 337
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fb-8"
+name = "Flowers by the road"
+at = [1.46, 0.0, -38.41]
+
+[entity.Scatter]
+mesh = "poppy"
+ground = "vale"
+radius = 2.4
+density = 34.0
+seed = 338
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fc-0"
+name = "Flowers by the road"
+at = [3.87, 0.0, -108.48]
+
+[entity.Scatter]
+mesh = "bloom"
+ground = "vale"
+radius = 2.0
+density = 20.0
+seed = 360
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fc-1"
+name = "Flowers by the road"
+at = [4.62, 0.0, -98.27]
+
+[entity.Scatter]
+mesh = "bloom"
+ground = "vale"
+radius = 2.0
+density = 20.0
+seed = 361
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fc-2"
+name = "Flowers by the road"
+at = [2.73, 0.0, -89.47]
+
+[entity.Scatter]
+mesh = "bloom"
+ground = "vale"
+radius = 2.0
+density = 20.0
+seed = 362
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fc-3"
+name = "Flowers by the road"
+at = [2.90, 0.0, -82.46]
+
+[entity.Scatter]
+mesh = "bloom"
+ground = "vale"
+radius = 2.0
+density = 20.0
+seed = 363
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fc-4"
+name = "Flowers by the road"
+at = [5.09, 0.0, -73.73]
+
+[entity.Scatter]
+mesh = "bloom"
+ground = "vale"
+radius = 2.0
+density = 20.0
+seed = 364
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fc-5"
+name = "Flowers by the road"
+at = [5.11, 0.0, -63.44]
+
+[entity.Scatter]
+mesh = "bloom"
+ground = "vale"
+radius = 2.0
+density = 20.0
+seed = 365
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fc-6"
+name = "Flowers by the road"
+at = [3.99, 0.0, -54.51]
+
+[entity.Scatter]
+mesh = "bloom"
+ground = "vale"
+radius = 2.0
+density = 20.0
+seed = 366
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fc-7"
+name = "Flowers by the road"
+at = [2.14, 0.0, -45.36]
+
+[entity.Scatter]
+mesh = "bloom"
+ground = "vale"
+radius = 2.0
+density = 20.0
+seed = 367
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fc-8"
+name = "Flowers by the road"
+at = [1.46, 0.0, -38.41]
+
+[entity.Scatter]
+mesh = "bloom"
+ground = "vale"
+radius = 2.0
+density = 20.0
+seed = 368
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fd-0"
+name = "Flowers by the road"
+at = [-10.29, 0.0, 10.37]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.2
+density = 44.0
+seed = 380
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fd-1"
+name = "Flowers by the road"
+at = [-14.24, 0.0, 14.89]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.2
+density = 44.0
+seed = 381
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fd-2"
+name = "Flowers by the road"
+at = [-17.27, 0.0, 18.71]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.2
+density = 44.0
+seed = 382
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fd-3"
+name = "Flowers by the road"
+at = [-19.70, 0.0, 24.20]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.2
+density = 44.0
+seed = 383
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fd-4"
+name = "Flowers by the road"
+at = [-24.21, 0.0, 30.03]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.2
+density = 44.0
+seed = 384
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fd-5"
+name = "Flowers by the road"
+at = [-28.67, 0.0, 34.05]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.2
+density = 44.0
+seed = 385
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fd-6"
+name = "Flowers by the road"
+at = [-33.23, 0.0, 38.08]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.2
+density = 44.0
+seed = 386
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fd-7"
+name = "Flowers by the road"
+at = [-37.78, 0.0, 41.98]
+
+[entity.Scatter]
+mesh = "daisy"
+ground = "vale"
+radius = 2.2
+density = 44.0
+seed = 387
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fe-0"
+name = "Flowers by the road"
+at = [-15.94, 0.0, 5.43]
+
+[entity.Scatter]
+mesh = "lupin"
+ground = "vale"
+radius = 2.2
+density = 26.0
+seed = 400
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fe-1"
+name = "Flowers by the road"
+at = [-21.20, 0.0, 11.45]
+
+[entity.Scatter]
+mesh = "lupin"
+ground = "vale"
+radius = 2.2
+density = 26.0
+seed = 401
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fe-2"
+name = "Flowers by the road"
+at = [-25.74, 0.0, 19.32]
+
+[entity.Scatter]
+mesh = "lupin"
+ground = "vale"
+radius = 2.2
+density = 26.0
+seed = 402
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fe-3"
+name = "Flowers by the road"
+at = [-29.23, 0.0, 24.46]
+
+[entity.Scatter]
+mesh = "lupin"
+ground = "vale"
+radius = 2.2
+density = 26.0
+seed = 403
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fe-4"
+name = "Flowers by the road"
+at = [-35.17, 0.0, 29.81]
+
+[entity.Scatter]
+mesh = "lupin"
+ground = "vale"
+radius = 2.2
+density = 26.0
+seed = 404
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
+id = "open-fe-5"
+name = "Flowers by the road"
+at = [-41.14, 0.0, 34.99]
+
+[entity.Scatter]
+mesh = "lupin"
+ground = "vale"
+radius = 2.2
+density = 26.0
+seed = 405
+size = 1.0
+lowest = 1.8
+steep = 34.0
+vary = 0.5
+sway = 0.5
+lean = 0.4
+texture = "grass"
+
+[[entity]]
 id = "dress-wide-1"
 name = "Wide meadow 1"
 
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 18.00
+density = 34.00
+size = 1.05
+clump = 0.94
+breadth = 8.0
 seed = 21
 lowest = 1.8
 texture = "grass"
-steep = 42.0
-vary = 0.35
+steep = 54.0
+vary = 0.45
 sway = 0.8
 lean = 0.7
 tint = [0.46, 0.42, 0.1]
@@ -3468,12 +6378,15 @@ name = "Wide meadow 2"
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 18.00
+density = 34.00
+size = 1.05
+clump = 0.94
+breadth = 8.0
 seed = 22
 lowest = 1.8
 texture = "grass"
-steep = 42.0
-vary = 0.35
+steep = 54.0
+vary = 0.45
 sway = 0.8
 lean = 0.7
 tint = [0.46, 0.42, 0.1]
@@ -3486,12 +6399,15 @@ name = "Wide meadow 3"
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 18.00
+density = 34.00
+size = 1.05
+clump = 0.94
+breadth = 8.0
 seed = 23
 lowest = 1.8
 texture = "grass"
-steep = 42.0
-vary = 0.35
+steep = 54.0
+vary = 0.45
 sway = 0.8
 lean = 0.7
 tint = [0.46, 0.42, 0.1]
@@ -3504,12 +6420,15 @@ name = "Wide meadow 4"
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 18.00
+density = 34.00
+size = 1.05
+clump = 0.94
+breadth = 8.0
 seed = 24
 lowest = 1.8
 texture = "grass"
-steep = 42.0
-vary = 0.35
+steep = 54.0
+vary = 0.45
 sway = 0.8
 lean = 0.7
 tint = [0.46, 0.42, 0.1]
@@ -3522,12 +6441,15 @@ name = "Wide meadow 5"
 [entity.Scatter]
 mesh = "grass"
 ground = "vale"
-density = 18.00
+density = 34.00
+size = 1.05
+clump = 0.94
+breadth = 8.0
 seed = 25
 lowest = 1.8
 texture = "grass"
-steep = 42.0
-vary = 0.35
+steep = 54.0
+vary = 0.45
 sway = 0.8
 lean = 0.7
 tint = [0.46, 0.42, 0.1]
@@ -3862,7 +6784,7 @@ name = "Bushes"
 [entity.Scatter]
 mesh = "bush"
 ground = "vale"
-density = 0.50
+density = 1.15
 seed = 64
 lowest = 1.8
 texture = "grass"
@@ -3870,6 +6792,8 @@ steep = 32.0
 vary = 0.7
 sway = 0.12
 lean = 0.2
+clump = 0.94
+breadth = 18.0
 
 [[entity]]
 id = "dress-fern"
@@ -3878,14 +6802,16 @@ name = "Ferns"
 [entity.Scatter]
 mesh = "fern"
 ground = "vale"
-density = 3.00
-seed = 65
+density = 6.00
+seed = 64
 lowest = 1.8
 texture = "grass"
 steep = 40.0
 vary = 0.5
 sway = 0.3
 lean = 0.6
+clump = 0.92
+breadth = 18.0
 
 [[entity]]
 id = "dress-pebble"
@@ -3894,12 +6820,50 @@ name = "Boulders"
 [entity.Scatter]
 mesh = "rock"
 ground = "vale"
-density = 0.16
-seed = 66
+density = 0.46
+seed = 97
 lowest = 0.8
+texture = "grass"
 steep = 50.0
 vary = 0.8
 sway = 0
 lean = 0.8
+clump = 0.96
+breadth = 16.0
 trunk = 1.2
+sink = 0.3
+
+[[entity]]
+id = "rubble-chips"
+name = "Chips under the cliffs"
+
+[entity.Scatter]
+mesh = "crumb_vale"
+ground = "vale"
+density = 9.00
+seed = 81
+lowest = 1.2
+steep = 38.0
+vary = 1.0
+sway = 0
+lean = 0.8
+foot = 1.6
+sink = 0.08
+
+[[entity]]
+id = "rubble-slabs"
+name = "Fallen slabs"
+
+[entity.Scatter]
+mesh = "slab_vale"
+ground = "vale"
+density = 0.60
+seed = 82
+lowest = 1.2
+steep = 34.0
+vary = 0.9
+sway = 0
+lean = 0.6
+foot = 2.6
+trunk = 3.0
 sink = 0.3

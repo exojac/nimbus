@@ -1,0 +1,51 @@
+format = 1
+size = 3.4
+depth = 0.05
+color = "#8a6242"
+rough = 0.97
+hollow = 0.6
+
+[[layer]]
+pattern = "noise"
+scale = 2
+octaves = 7
+warp = 0.35
+depth = 1.0
+color = "#6f4d34"
+
+[[layer]]
+pattern = "noise"
+scale = 9
+octaves = 4
+warp = 0.4
+depth = 0.3
+color = "#9c7653"
+share = 0.55
+
+[[layer]]
+pattern = "ridge"
+scale = 4
+octaves = 4
+warp = 0.4
+depth = -0.22
+color = "#5e4230"
+share = 0.45
+
+[[layer]]
+pattern = "chips"
+scale = 26
+warp = 0.3
+low = 0.86
+depth = 0.2
+color = "#a08567"
+other = "#6d543e"
+share = 0.5
+patchy = 0.95
+
+[[layer]]
+pattern = "noise"
+scale = 40
+octaves = 3
+depth = 0.1
+color = "#a98a68"
+share = 0.4

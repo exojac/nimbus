@@ -1,0 +1,50 @@
+format = 1
+detail = 0.045
+
+[[shape]]
+form = "box"
+at = [-0.006, 0.03, -0.631]
+turn = [3.599, 2.889, -4.17]
+size = [0.423, 0.314, 0.687]
+round = 0.08787673682457126
+color = "#b98a5e"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.03138454886591831
+blocks = [0.412, 0.344]
+apart = true
+
+[[shape]]
+form = "box"
+at = [-0.025, 0.03, 0.037]
+turn = [4.081, 2.877, -2.053]
+size = [0.373, 0.41, 0.549]
+round = 0.10438808142527957
+color = "#b98a5e"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.037281457651885556
+blocks = [0.329, 0.274]
+apart = true
+
+[[shape]]
+form = "box"
+at = [-0.034, 0.03, 0.667]
+turn = [-6.387, -4.356, -2.628]
+size = [0.324, 0.31, 0.612]
+round = 0.08680120266709533
+color = "#c99766"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.031000429523962616
+blocks = [0.367, 0.306]
+apart = true

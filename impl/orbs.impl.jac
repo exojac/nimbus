@@ -41,8 +41,12 @@ impl Orbs.step(stage: Stage, hero: Hero) {
         (x, y, z) = orb.at;
         (vx, vy, vz) = orb.speed;
         orb.at = (x + vx * STEP, y + vy * STEP, z + vz * STEP);
-        stage.place(orb.id, orb.at);
-        stage.light(orb.id, Lamp(*orb.at, 11.0, 16.0, 4.0, 10.0, radius=0.4));
+        spin = orb.left * 400.0;
+        stage.place(orb.id, orb.at, (spin, spin * 0.6, 0.0));
+        if int(orb.left * 60.0) % 3 == 0 {
+            stage.puff(stage.effect("trail"), orb.at);
+        }
+        stage.light(orb.id, Lamp(*orb.at, 8.0, 5.0, 1.4, 3.4, radius=0.4));
         if math.dist(orb.at, chest) < 0.85 {
             hero.hurt(stage, orb.at);
             orb.left = 0.0;
@@ -56,8 +60,17 @@ impl Orbs.step(stage: Stage, hero: Hero) {
     for wave in list(self.waves) {
         wave.size += STEP * 13.0;
         k = wave.size / 5.0;
-        stage.place(wave.id, wave.at, (0.0, 0.0, 0.0), (k, 1.0, k));
+        stage.place(wave.id, wave.at, (wave.size * 9.0, 0.0, 0.0), (k, 1.0, k));
         (x, y, z) = wave.at;
+        for n in range(5) {
+            turn = wave.size * 2.399 + n * 1.2566;
+            spot = (
+                x + wave.size * math.cos(turn),
+                y + 0.1,
+                z + wave.size * math.sin(turn),
+            );
+            stage.puff(stage.effect("arc"), spot);
+        }
         stage.light(
             wave.id,
             Lamp(
@@ -65,9 +78,9 @@ impl Orbs.step(stage: Stage, hero: Hero) {
                 y + 3.0,
                 z,
                 wave.size + 9.0,
-                40.0 + 4.0 * wave.size,
-                26.0 + 2.6 * wave.size,
-                6.0,
+                14.0 + 1.6 * wave.size,
+                10.0 + 1.1 * wave.size,
+                4.0,
                 radius=1.0,
             ),
         );

@@ -27,5 +27,6 @@ obj Glow {
     def arrive(stage: Stage, actors: list[Actor]);
     def step(stage: Stage, hero: Hero, mood: Mood);
     def bolt(stage: Stage, hero: Hero, mood: Mood);
+    def rim(stage: Stage, hero: Hero, mood: Mood);
     def storm(stage: Stage, hero: Hero, mood: Mood);
 }
