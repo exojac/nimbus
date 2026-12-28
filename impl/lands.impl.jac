@@ -46,12 +46,12 @@ impl moods -> dict[str, Mood] {
     return {
         "vale": Mood(
             Sun(
-                azimuth=3.75,
-                elevation=0.72,
-                power=5.4,
+                azimuth=3.95,
+                elevation=0.56,
+                power=5.8,
                 red=1.0,
-                green=0.93,
-                blue=0.8,
+                green=0.9,
+                blue=0.7,
                 haze=0.0011,
                 sky=1.9,
                 fill=1.5,
@@ -63,8 +63,8 @@ impl moods -> dict[str, Mood] {
                 height=700.0,
                 breadth=3400.0,
                 wind=(9.0, 4.0),
-                mist=0.0006,
-                settles=14.0,
+                mist=0.0011,
+                settles=16.0,
             ),
             Look(
                 exposure=0.94, saturation=0.96, contrast=1.14, bloom=0.07, vignette=0.1

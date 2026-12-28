@@ -932,8 +932,8 @@ at = [-84.0, 17.0, 76.0]
 
 [entity.Light]
 shadow = true
-color = [0.55, 1.0, 0.85]
-power = 336.0
+color = [1.0, 0.82, 0.58]
+power = 190.0
 reach = 32.0
 
 [[entity]]
@@ -2354,11 +2354,11 @@ size = 0.7
 seed = 4
 lowest = 1.8
 steep = 54.0
-vary = 0.5
+vary = 0.75
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-2"
@@ -2375,11 +2375,11 @@ size = 0.7
 seed = 5
 lowest = 1.8
 steep = 54.0
-vary = 0.5
+vary = 0.75
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-3"
@@ -2396,11 +2396,11 @@ size = 0.7
 seed = 6
 lowest = 1.8
 steep = 54.0
-vary = 0.5
+vary = 0.75
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-4"
@@ -2417,11 +2417,11 @@ size = 0.7
 seed = 7
 lowest = 1.8
 steep = 54.0
-vary = 0.5
+vary = 0.75
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-5"
@@ -2438,11 +2438,11 @@ size = 0.7
 seed = 8
 lowest = 1.8
 steep = 54.0
-vary = 0.5
+vary = 0.75
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-6"
@@ -2459,11 +2459,11 @@ size = 0.7
 seed = 9
 lowest = 1.8
 steep = 54.0
-vary = 0.5
+vary = 0.75
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "meadow-7"
@@ -2480,11 +2480,11 @@ size = 0.7
 seed = 10
 lowest = 1.8
 steep = 54.0
-vary = 0.5
+vary = 0.75
 lean = 0.6
 sway = 0.8
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "bloom-1"
@@ -6362,11 +6362,11 @@ seed = 21
 lowest = 1.8
 texture = "grass"
 steep = 54.0
-vary = 0.35
+vary = 0.75
 sway = 0.8
 lean = 0.7
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "dress-wide-2"
@@ -6380,11 +6380,11 @@ seed = 22
 lowest = 1.8
 texture = "grass"
 steep = 54.0
-vary = 0.35
+vary = 0.75
 sway = 0.8
 lean = 0.7
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "dress-wide-3"
@@ -6398,11 +6398,11 @@ seed = 23
 lowest = 1.8
 texture = "grass"
 steep = 54.0
-vary = 0.35
+vary = 0.75
 sway = 0.8
 lean = 0.7
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "dress-wide-4"
@@ -6416,11 +6416,11 @@ seed = 24
 lowest = 1.8
 texture = "grass"
 steep = 54.0
-vary = 0.35
+vary = 0.75
 sway = 0.8
 lean = 0.7
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "dress-wide-5"
@@ -6434,11 +6434,11 @@ seed = 25
 lowest = 1.8
 texture = "grass"
 steep = 54.0
-vary = 0.35
+vary = 0.75
 sway = 0.8
 lean = 0.7
 tint = [0.46, 0.42, 0.1]
-drift = 0.5
+drift = 0.65
 
 [[entity]]
 id = "dress-daisy-0"
