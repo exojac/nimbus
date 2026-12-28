@@ -13,6 +13,7 @@ impl Nimbus.begin(stage: Stage) {
     self.tale.load(stage);
     (self.mood, self.land, self.calm, self.glow) = (None, "", 0.0, Glow());
     self.tracks = Tracks();
+    self.tracks.begin(stage);
     if self.level is not None {
         auto = self.tale.picture == "auto";
         self.level.eases = auto;
