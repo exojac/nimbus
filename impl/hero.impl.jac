@@ -19,6 +19,7 @@ impl Hero.step(stage: Stage, pad: Pad, tale: Tale) {
     self.shake = max(0.0, self.shake - STEP);
     self.shaken += STEP;
     self.camera.look(pad.look_x * 0.012, pad.look_y * 0.01);
+    self.camera.idle = math.hypot(pad.move_x, pad.move_y) < 0.1;
     if self.busy() {
         self.cheer = max(0.0, self.cheer - STEP);
         run.run((0.0, 0.0), STEP, False, False);

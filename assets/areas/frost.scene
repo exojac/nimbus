@@ -1813,255 +1813,6 @@ volume = 0.5
 radius = 60.0
 
 [[entity]]
-id = "dress-bush"
-name = "Snowy bushes"
-
-[entity.Scatter]
-mesh = "snowbush"
-ground = "frost"
-density = 1.32
-seed = 71
-lowest = 18.0
-steep = 30.0
-vary = 0.6
-sway = 0.05
-lean = 0.5
-clump = 0.96
-breadth = 15.0
-
-[[entity]]
-id = "dress-sapling"
-name = "Young firs"
-
-[entity.Scatter]
-mesh = "sapling"
-ground = "frost"
-density = 1.20
-seed = 71
-lowest = 18.0
-steep = 28.0
-vary = 0.8
-sway = 0.06
-lean = 0.5
-clump = 0.96
-breadth = 15.0
-
-[[entity]]
-id = "dress-shrub"
-name = "Bare shrubs"
-
-[entity.Scatter]
-mesh = "shrub"
-ground = "frost"
-density = 1.98
-seed = 73
-lowest = 18.0
-steep = 30.0
-vary = 0.6
-sway = 0.1
-lean = 0.5
-clump = 0.94
-breadth = 13.0
-
-[[entity]]
-id = "dress-pebble"
-name = "Snowy stones"
-
-[entity.Scatter]
-mesh = "snowrock"
-ground = "frost"
-density = 1.32
-seed = 71
-lowest = 18.0
-steep = 44.0
-vary = 0.9
-sway = 0
-lean = 0.6
-clump = 0.95
-breadth = 15.0
-trunk = 1.0
-sink = 0.25
-
-[[entity]]
-id = "dress-grove-0"
-name = "Fir grove 0"
-at = [-38.0, 0.0, -88.0]
-
-[entity.Scatter]
-mesh = "fir"
-ground = "frost"
-radius = 15.0
-density = 3.40
-seed = 80
-lowest = 18.0
-steep = 30.0
-vary = 0.5
-sway = 0.04
-lean = 0.5
-trunk = 0.8
-
-[[entity]]
-id = "dress-grove-1"
-name = "Fir grove 1"
-at = [60.0, 0.0, -96.0]
-
-[entity.Scatter]
-mesh = "fir"
-ground = "frost"
-radius = 15.0
-density = 3.40
-seed = 81
-lowest = 18.0
-steep = 30.0
-vary = 0.5
-sway = 0.04
-lean = 0.5
-trunk = 0.8
-
-[[entity]]
-id = "dress-grove-2"
-name = "Fir grove 2"
-at = [-112.0, 0.0, 0.0]
-
-[entity.Scatter]
-mesh = "fir"
-ground = "frost"
-radius = 15.0
-density = 3.40
-seed = 82
-lowest = 18.0
-steep = 30.0
-vary = 0.5
-sway = 0.04
-lean = 0.5
-trunk = 0.8
-
-[[entity]]
-id = "dress-grove-3"
-name = "Fir grove 3"
-at = [100.0, 0.0, 20.0]
-
-[entity.Scatter]
-mesh = "fir"
-ground = "frost"
-radius = 15.0
-density = 3.40
-seed = 83
-lowest = 18.0
-steep = 30.0
-vary = 0.5
-sway = 0.04
-lean = 0.5
-trunk = 0.8
-
-[[entity]]
-id = "dress-grove-4"
-name = "Fir grove 4"
-at = [-20.0, 0.0, -40.0]
-
-[entity.Scatter]
-mesh = "fir"
-ground = "frost"
-radius = 15.0
-density = 3.40
-seed = 84
-lowest = 18.0
-steep = 30.0
-vary = 0.5
-sway = 0.04
-lean = 0.5
-trunk = 0.8
-
-[[entity]]
-id = "dress-grove-5"
-name = "Fir grove 5"
-at = [66.0, 0.0, -52.0]
-
-[entity.Scatter]
-mesh = "fir"
-ground = "frost"
-radius = 15.0
-density = 3.40
-seed = 85
-lowest = 18.0
-steep = 30.0
-vary = 0.5
-sway = 0.04
-lean = 0.5
-trunk = 0.8
-
-[[entity]]
-id = "dress-grove-6"
-name = "Fir grove 6"
-at = [-60.0, 0.0, 128.0]
-
-[entity.Scatter]
-mesh = "fir"
-ground = "frost"
-radius = 15.0
-density = 3.40
-seed = 86
-lowest = 18.0
-steep = 30.0
-vary = 0.5
-sway = 0.04
-lean = 0.5
-trunk = 0.8
-
-[[entity]]
-id = "dress-grove-7"
-name = "Fir grove 7"
-at = [20.0, 0.0, 132.0]
-
-[entity.Scatter]
-mesh = "fir"
-ground = "frost"
-radius = 15.0
-density = 3.40
-seed = 87
-lowest = 18.0
-steep = 30.0
-vary = 0.5
-sway = 0.04
-lean = 0.5
-trunk = 0.8
-
-[[entity]]
-id = "rubble-chips"
-name = "Chips under the cliffs"
-
-[entity.Scatter]
-mesh = "crumb_frost"
-ground = "frost"
-density = 9.00
-seed = 81
-lowest = 15.0
-steep = 38.0
-vary = 1.0
-sway = 0
-lean = 0.8
-foot = 1.6
-sink = 0.08
-
-[[entity]]
-id = "rubble-slabs"
-name = "Fallen slabs"
-
-[entity.Scatter]
-mesh = "slab_frost"
-ground = "frost"
-density = 1.00
-seed = 82
-lowest = 15.0
-steep = 34.0
-vary = 0.9
-sway = 0
-lean = 0.6
-foot = 2.6
-trunk = 1.6
-sink = 0.3
-
-[[entity]]
 id = "mark-cabin"
 name = "The cabin"
 at = [30.0, 90.0, -72.0]
@@ -2325,3 +2076,252 @@ lean = 1.0
 sink = 0.12
 clump = 0.9
 breadth = 26.0
+
+[[entity]]
+id = "dress-bush"
+name = "Snowy bushes"
+
+[entity.Scatter]
+mesh = "snowbush"
+ground = "frost"
+density = 1.32
+seed = 71
+lowest = 18.0
+steep = 30.0
+vary = 0.6
+sway = 0.05
+lean = 0.5
+clump = 0.96
+breadth = 15.0
+
+[[entity]]
+id = "dress-sapling"
+name = "Young firs"
+
+[entity.Scatter]
+mesh = "sapling"
+ground = "frost"
+density = 1.20
+seed = 71
+lowest = 18.0
+steep = 28.0
+vary = 0.8
+sway = 0.06
+lean = 0.5
+clump = 0.96
+breadth = 15.0
+
+[[entity]]
+id = "dress-shrub"
+name = "Bare shrubs"
+
+[entity.Scatter]
+mesh = "shrub"
+ground = "frost"
+density = 1.98
+seed = 73
+lowest = 18.0
+steep = 30.0
+vary = 0.6
+sway = 0.1
+lean = 0.5
+clump = 0.94
+breadth = 13.0
+
+[[entity]]
+id = "dress-pebble"
+name = "Snowy stones"
+
+[entity.Scatter]
+mesh = "snowrock"
+ground = "frost"
+density = 1.32
+seed = 71
+lowest = 18.0
+steep = 44.0
+vary = 0.9
+sway = 0
+lean = 0.6
+clump = 0.95
+breadth = 15.0
+trunk = 1.0
+sink = 0.25
+
+[[entity]]
+id = "dress-grove-0"
+name = "Fir grove 0"
+at = [-38.0, 0.0, -88.0]
+
+[entity.Scatter]
+mesh = "fir"
+ground = "frost"
+radius = 15.0
+density = 3.40
+seed = 80
+lowest = 18.0
+steep = 30.0
+vary = 0.5
+sway = 0.04
+lean = 0.5
+trunk = 0.8
+
+[[entity]]
+id = "dress-grove-1"
+name = "Fir grove 1"
+at = [60.0, 0.0, -96.0]
+
+[entity.Scatter]
+mesh = "fir"
+ground = "frost"
+radius = 15.0
+density = 3.40
+seed = 81
+lowest = 18.0
+steep = 30.0
+vary = 0.5
+sway = 0.04
+lean = 0.5
+trunk = 0.8
+
+[[entity]]
+id = "dress-grove-2"
+name = "Fir grove 2"
+at = [-112.0, 0.0, 0.0]
+
+[entity.Scatter]
+mesh = "fir"
+ground = "frost"
+radius = 15.0
+density = 3.40
+seed = 82
+lowest = 18.0
+steep = 30.0
+vary = 0.5
+sway = 0.04
+lean = 0.5
+trunk = 0.8
+
+[[entity]]
+id = "dress-grove-3"
+name = "Fir grove 3"
+at = [100.0, 0.0, 20.0]
+
+[entity.Scatter]
+mesh = "fir"
+ground = "frost"
+radius = 15.0
+density = 3.40
+seed = 83
+lowest = 18.0
+steep = 30.0
+vary = 0.5
+sway = 0.04
+lean = 0.5
+trunk = 0.8
+
+[[entity]]
+id = "dress-grove-4"
+name = "Fir grove 4"
+at = [-20.0, 0.0, -40.0]
+
+[entity.Scatter]
+mesh = "fir"
+ground = "frost"
+radius = 15.0
+density = 3.40
+seed = 84
+lowest = 18.0
+steep = 30.0
+vary = 0.5
+sway = 0.04
+lean = 0.5
+trunk = 0.8
+
+[[entity]]
+id = "dress-grove-5"
+name = "Fir grove 5"
+at = [66.0, 0.0, -52.0]
+
+[entity.Scatter]
+mesh = "fir"
+ground = "frost"
+radius = 15.0
+density = 3.40
+seed = 85
+lowest = 18.0
+steep = 30.0
+vary = 0.5
+sway = 0.04
+lean = 0.5
+trunk = 0.8
+
+[[entity]]
+id = "dress-grove-6"
+name = "Fir grove 6"
+at = [-60.0, 0.0, 128.0]
+
+[entity.Scatter]
+mesh = "fir"
+ground = "frost"
+radius = 15.0
+density = 3.40
+seed = 86
+lowest = 18.0
+steep = 30.0
+vary = 0.5
+sway = 0.04
+lean = 0.5
+trunk = 0.8
+
+[[entity]]
+id = "dress-grove-7"
+name = "Fir grove 7"
+at = [20.0, 0.0, 132.0]
+
+[entity.Scatter]
+mesh = "fir"
+ground = "frost"
+radius = 15.0
+density = 3.40
+seed = 87
+lowest = 18.0
+steep = 30.0
+vary = 0.5
+sway = 0.04
+lean = 0.5
+trunk = 0.8
+
+[[entity]]
+id = "rubble-chips"
+name = "Chips under the cliffs"
+
+[entity.Scatter]
+mesh = "crumb_frost"
+ground = "frost"
+density = 9.00
+seed = 81
+lowest = 15.0
+steep = 38.0
+vary = 1.0
+sway = 0
+lean = 0.8
+foot = 1.6
+sink = 0.08
+
+[[entity]]
+id = "rubble-slabs"
+name = "Fallen slabs"
+
+[entity.Scatter]
+mesh = "slab_frost"
+ground = "frost"
+density = 1.00
+seed = 82
+lowest = 15.0
+steep = 34.0
+vary = 0.9
+sway = 0
+lean = 0.6
+foot = 2.6
+trunk = 1.6
+sink = 0.3
