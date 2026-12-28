@@ -1864,6 +1864,36 @@ volume = 0.5
 radius = 30.0
 
 [[entity]]
+id = "mark-ribs"
+name = "Bones in the sand"
+at = [-78.0, 90.0, -44.0]
+turn = [40.0, 0.0, 0.0]
+size = [1.25, 1.25, 1.25]
+
+[entity.Model]
+mesh = "ribs"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -2.2
+
+[[entity]]
+id = "mark-ruin"
+name = "Buried columns"
+at = [26.0, 90.0, 4.0]
+turn = [20.0, 0.0, 0.0]
+size = [1.15, 1.15, 1.15]
+
+[entity.Model]
+mesh = "ruin"
+
+[entity.Body]
+
+[entity.Stand]
+lift = -0.8
+
+[[entity]]
 id = "dress-wide-1"
 name = "Dry grass 1"
 
@@ -1956,41 +1986,11 @@ trunk = 3.0
 sink = 0.3
 
 [[entity]]
-id = "mark-ribs"
-name = "Bones in the sand"
-at = [-78.0, 90.0, -44.0]
-turn = [40.0, 0.0, 0.0]
-size = [1.25, 1.25, 1.25]
-
-[entity.Model]
-mesh = "ribs"
-
-[entity.Body]
-
-[entity.Stand]
-lift = -2.2
-
-[[entity]]
-id = "mark-ruin"
-name = "Buried columns"
-at = [26.0, 90.0, 4.0]
-turn = [20.0, 0.0, 0.0]
-size = [1.15, 1.15, 1.15]
-
-[entity.Model]
-mesh = "ruin"
-
-[entity.Body]
-
-[entity.Stand]
-lift = -0.8
-
-[[entity]]
 id = "road-kerb-0"
 name = "Kerb stones"
-at = [-137.75, 90.0, -2.29]
-turn = [80.6, 0.0, 0.0]
-size = [1.06, 1.06, 1.06]
+at = [-135.71, 90.0, -2.06]
+turn = [83.9, 0.0, 0.0]
+size = [1.04, 1.04, 1.04]
 
 [entity.Model]
 mesh = "kerb_d1"
@@ -2001,9 +2001,9 @@ lift = -0.13
 [[entity]]
 id = "road-kerb-1"
 name = "Kerb stones"
-at = [-135.71, 90.0, -2.06]
-turn = [79.5, 0.0, 0.0]
-size = [0.95, 0.95, 0.95]
+at = [-133.67, 90.0, -1.83]
+turn = [84.0, 0.0, 0.0]
+size = [1.01, 1.01, 1.01]
 
 [entity.Model]
 mesh = "kerb_d1"
@@ -2014,12 +2014,12 @@ lift = -0.13
 [[entity]]
 id = "road-kerb-2"
 name = "Kerb stones"
-at = [-131.63, 90.0, -1.61]
-turn = [86.5, 0.0, 0.0]
-size = [1.09, 1.09, 1.09]
+at = [-129.6, 90.0, -1.38]
+turn = [88.5, 0.0, 0.0]
+size = [0.86, 0.86, 0.86]
 
 [entity.Model]
-mesh = "kerb_d0"
+mesh = "kerb_d1"
 
 [entity.Stand]
 lift = -0.13
@@ -2028,8 +2028,8 @@ lift = -0.13
 id = "road-kerb-3"
 name = "Kerb stones"
 at = [-127.56, 90.0, -1.15]
-turn = [86.8, 0.0, 0.0]
-size = [1.03, 1.03, 1.03]
+turn = [79.3, 0.0, 0.0]
+size = [0.89, 0.89, 0.89]
 
 [entity.Model]
 mesh = "kerb_d1"
@@ -2041,47 +2041,8 @@ lift = -0.13
 id = "road-kerb-4"
 name = "Kerb stones"
 at = [-125.52, 90.0, -0.93]
-turn = [80.8, 0.0, 0.0]
-size = [1.12, 1.12, 1.12]
-
-[entity.Model]
-mesh = "kerb_d1"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-5"
-name = "Kerb stones"
-at = [-123.48, 90.0, -0.7]
-turn = [83.8, 0.0, 0.0]
-size = [1.06, 1.06, 1.06]
-
-[entity.Model]
-mesh = "kerb_d1"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-6"
-name = "Kerb stones"
-at = [-121.45, 90.0, -0.47]
-turn = [83.1, 0.0, 0.0]
-size = [0.99, 0.99, 0.99]
-
-[entity.Model]
-mesh = "kerb_d1"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-7"
-name = "Kerb stones"
-at = [-120.41, 90.0, -0.29]
-turn = [112.7, 0.0, 0.0]
-size = [1.05, 1.05, 1.05]
+turn = [87.7, 0.0, 0.0]
+size = [1.02, 1.02, 1.02]
 
 [entity.Model]
 mesh = "kerb_d0"
@@ -2090,10 +2051,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-8"
+id = "road-kerb-5"
 name = "Kerb stones"
-at = [-118.46, 90.0, -0.94]
-turn = [104.5, 0.0, 0.0]
+at = [-121.45, 90.0, -0.47]
+turn = [85.7, 0.0, 0.0]
 size = [0.97, 0.97, 0.97]
 
 [entity.Model]
@@ -2103,10 +2064,49 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-9"
+id = "road-kerb-6"
+name = "Kerb stones"
+at = [-120.41, 90.0, -0.29]
+turn = [112.6, 0.0, 0.0]
+size = [0.91, 0.91, 0.91]
+
+[entity.Model]
+mesh = "kerb_d0"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-7"
 name = "Kerb stones"
 at = [-116.52, 90.0, -1.59]
-turn = [103.5, 0.0, 0.0]
+turn = [108.4, 0.0, 0.0]
+
+[entity.Model]
+mesh = "kerb_d1"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-8"
+name = "Kerb stones"
+at = [-114.57, 90.0, -2.23]
+turn = [110.5, 0.0, 0.0]
+size = [1.08, 1.08, 1.08]
+
+[entity.Model]
+mesh = "kerb_d0"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-9"
+name = "Kerb stones"
+at = [-108.74, 90.0, -4.18]
+turn = [105.9, 0.0, 0.0]
+size = [0.96, 0.96, 0.96]
 
 [entity.Model]
 mesh = "kerb_d2"
@@ -2117,12 +2117,12 @@ lift = -0.13
 [[entity]]
 id = "road-kerb-10"
 name = "Kerb stones"
-at = [-114.57, 90.0, -2.23]
-turn = [112.6, 0.0, 0.0]
-size = [1.11, 1.11, 1.11]
+at = [-106.79, 90.0, -4.83]
+turn = [110.5, 0.0, 0.0]
+size = [1.07, 1.07, 1.07]
 
 [entity.Model]
-mesh = "kerb_d2"
+mesh = "kerb_d0"
 
 [entity.Stand]
 lift = -0.13
@@ -2130,12 +2130,12 @@ lift = -0.13
 [[entity]]
 id = "road-kerb-11"
 name = "Kerb stones"
-at = [-112.63, 90.0, -2.88]
-turn = [109.9, 0.0, 0.0]
-size = [0.87, 0.87, 0.87]
+at = [-104.85, 90.0, -5.48]
+turn = [111.1, 0.0, 0.0]
+size = [0.85, 0.85, 0.85]
 
 [entity.Model]
-mesh = "kerb_d2"
+mesh = "kerb_d1"
 
 [entity.Stand]
 lift = -0.13
@@ -2143,9 +2143,9 @@ lift = -0.13
 [[entity]]
 id = "road-kerb-12"
 name = "Kerb stones"
-at = [-110.68, 90.0, -3.53]
-turn = [105.9, 0.0, 0.0]
-size = [0.9, 0.9, 0.9]
+at = [-102.9, 90.0, -6.12]
+turn = [109.3, 0.0, 0.0]
+size = [0.96, 0.96, 0.96]
 
 [entity.Model]
 mesh = "kerb_d0"
@@ -2156,12 +2156,12 @@ lift = -0.13
 [[entity]]
 id = "road-kerb-13"
 name = "Kerb stones"
-at = [-108.74, 90.0, -4.18]
-turn = [112.8, 0.0, 0.0]
+at = [-100.96, 90.0, -6.77]
+turn = [109.3, 0.0, 0.0]
 size = [0.91, 0.91, 0.91]
 
 [entity.Model]
-mesh = "kerb_d0"
+mesh = "kerb_d1"
 
 [entity.Stand]
 lift = -0.13
@@ -2169,125 +2169,8 @@ lift = -0.13
 [[entity]]
 id = "road-kerb-14"
 name = "Kerb stones"
-at = [-106.79, 90.0, -4.83]
-turn = [107.9, 0.0, 0.0]
-size = [0.92, 0.92, 0.92]
-
-[entity.Model]
-mesh = "kerb_d1"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-15"
-name = "Kerb stones"
-at = [-100.96, 90.0, -6.77]
-turn = [107.6, 0.0, 0.0]
-size = [0.94, 0.94, 0.94]
-
-[entity.Model]
-mesh = "kerb_d0"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-16"
-name = "Kerb stones"
 at = [-99.01, 90.0, -7.42]
-turn = [104.9, 0.0, 0.0]
-size = [0.89, 0.89, 0.89]
-
-[entity.Model]
-mesh = "kerb_d1"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-17"
-name = "Kerb stones"
-at = [-97.07, 90.0, -8.07]
-turn = [112.9, 0.0, 0.0]
-size = [1.1, 1.1, 1.1]
-
-[entity.Model]
-mesh = "kerb_d2"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-18"
-name = "Kerb stones"
-at = [-93.98, 90.0, -8.02]
-turn = [78.8, 0.0, 0.0]
-size = [0.96, 0.96, 0.96]
-
-[entity.Model]
-mesh = "kerb_d2"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-19"
-name = "Kerb stones"
-at = [-91.95, 90.0, -7.7]
-turn = [83.3, 0.0, 0.0]
-size = [1.07, 1.07, 1.07]
-
-[entity.Model]
-mesh = "kerb_d0"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-20"
-name = "Kerb stones"
-at = [-89.93, 90.0, -7.39]
-turn = [83.9, 0.0, 0.0]
-size = [0.85, 0.85, 0.85]
-
-[entity.Model]
-mesh = "kerb_d1"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-21"
-name = "Kerb stones"
-at = [-87.9, 90.0, -7.08]
-turn = [82.1, 0.0, 0.0]
-size = [0.96, 0.96, 0.96]
-
-[entity.Model]
-mesh = "kerb_d0"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-22"
-name = "Kerb stones"
-at = [-85.87, 90.0, -6.77]
-turn = [82.1, 0.0, 0.0]
-size = [0.91, 0.91, 0.91]
-
-[entity.Model]
-mesh = "kerb_d1"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-23"
-name = "Kerb stones"
-at = [-83.85, 90.0, -6.46]
-turn = [84.3, 0.0, 0.0]
+turn = [111.4, 0.0, 0.0]
 size = [1.08, 1.08, 1.08]
 
 [entity.Model]
@@ -2297,9 +2180,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-24"
+id = "road-kerb-15"
 name = "Kerb stones"
-at = [-79.8, 90.0, -5.83]
+at = [-93.98, 90.0, -8.02]
 turn = [80.1, 0.0, 0.0]
 size = [0.9, 0.9, 0.9]
 
@@ -2310,9 +2193,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-25"
+id = "road-kerb-16"
 name = "Kerb stones"
-at = [-77.77, 90.0, -5.52]
+at = [-91.95, 90.0, -7.7]
 turn = [80.5, 0.0, 0.0]
 size = [1.05, 1.05, 1.05]
 
@@ -2323,9 +2206,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-26"
+id = "road-kerb-17"
 name = "Kerb stones"
-at = [-75.74, 90.0, -5.21]
+at = [-89.93, 90.0, -7.39]
 turn = [80.6, 0.0, 0.0]
 size = [0.95, 0.95, 0.95]
 
@@ -2336,9 +2219,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-27"
+id = "road-kerb-18"
 name = "Kerb stones"
-at = [-73.72, 90.0, -4.9]
+at = [-87.9, 90.0, -7.08]
 turn = [78.5, 0.0, 0.0]
 size = [1.09, 1.09, 1.09]
 
@@ -2349,9 +2232,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-28"
+id = "road-kerb-19"
 name = "Kerb stones"
-at = [-71.69, 90.0, -4.59]
+at = [-85.87, 90.0, -6.77]
 turn = [80.1, 0.0, 0.0]
 size = [1.11, 1.11, 1.11]
 
@@ -2362,9 +2245,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-29"
+id = "road-kerb-20"
 name = "Kerb stones"
-at = [-69.66, 90.0, -4.28]
+at = [-83.85, 90.0, -6.46]
 turn = [77.0, 0.0, 0.0]
 size = [1.08, 1.08, 1.08]
 
@@ -2375,10 +2258,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-30"
+id = "road-kerb-21"
 name = "Kerb stones"
-at = [-67.2, 90.0, -3.25]
-turn = [68.8, 0.0, 0.0]
+at = [-81.82, 90.0, -6.15]
+turn = [84.5, 0.0, 0.0]
 size = [1.07, 1.07, 1.07]
 
 [entity.Model]
@@ -2388,10 +2271,10 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-31"
+id = "road-kerb-22"
 name = "Kerb stones"
-at = [-65.33, 90.0, -2.4]
-turn = [69.0, 0.0, 0.0]
+at = [-79.8, 90.0, -5.83]
+turn = [84.7, 0.0, 0.0]
 size = [1.1, 1.1, 1.1]
 
 [entity.Model]
@@ -2401,10 +2284,10 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-32"
+id = "road-kerb-23"
 name = "Kerb stones"
-at = [-63.46, 90.0, -1.56]
-turn = [70.1, 0.0, 0.0]
+at = [-77.77, 90.0, -5.52]
+turn = [85.8, 0.0, 0.0]
 size = [0.94, 0.94, 0.94]
 
 [entity.Model]
@@ -2414,10 +2297,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-33"
+id = "road-kerb-24"
 name = "Kerb stones"
-at = [-61.6, 90.0, -0.71]
-turn = [70.4, 0.0, 0.0]
+at = [-75.74, 90.0, -5.21]
+turn = [86.1, 0.0, 0.0]
 size = [0.95, 0.95, 0.95]
 
 [entity.Model]
@@ -2427,10 +2310,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-34"
+id = "road-kerb-25"
 name = "Kerb stones"
-at = [-57.86, 90.0, 0.99]
-turn = [65.1, 0.0, 0.0]
+at = [-71.69, 90.0, -4.59]
+turn = [80.8, 0.0, 0.0]
 size = [0.96, 0.96, 0.96]
 
 [entity.Model]
@@ -2440,10 +2323,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-35"
+id = "road-kerb-26"
 name = "Kerb stones"
-at = [-56.0, 90.0, 1.84]
-turn = [69.2, 0.0, 0.0]
+at = [-69.66, 90.0, -4.28]
+turn = [84.9, 0.0, 0.0]
 size = [0.93, 0.93, 0.93]
 
 [entity.Model]
@@ -2453,9 +2336,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-36"
+id = "road-kerb-27"
 name = "Kerb stones"
-at = [-54.13, 90.0, 2.69]
+at = [-67.2, 90.0, -3.25]
 turn = [68.5, 0.0, 0.0]
 size = [0.91, 0.91, 0.91]
 
@@ -2466,9 +2349,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-37"
+id = "road-kerb-28"
 name = "Kerb stones"
-at = [-50.4, 90.0, 4.38]
+at = [-63.46, 90.0, -1.56]
 turn = [70.2, 0.0, 0.0]
 size = [0.85, 0.85, 0.85]
 
@@ -2479,9 +2362,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-38"
+id = "road-kerb-29"
 name = "Kerb stones"
-at = [-48.53, 90.0, 5.23]
+at = [-61.6, 90.0, -0.71]
 turn = [61.9, 0.0, 0.0]
 size = [1.06, 1.06, 1.06]
 
@@ -2492,10 +2375,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-39"
+id = "road-kerb-30"
 name = "Kerb stones"
-at = [-134.18, 90.0, 2.74]
-turn = [80.4, 0.0, 0.0]
+at = [-56.0, 90.0, 1.84]
+turn = [62.3, 0.0, 0.0]
 size = [1.1, 1.1, 1.1]
 
 [entity.Model]
@@ -2505,10 +2388,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-40"
+id = "road-kerb-31"
 name = "Kerb stones"
-at = [-132.14, 90.0, 2.97]
-turn = [79.8, 0.0, 0.0]
+at = [-54.13, 90.0, 2.69]
+turn = [61.7, 0.0, 0.0]
 size = [0.95, 0.95, 0.95]
 
 [entity.Model]
@@ -2518,10 +2401,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-41"
+id = "road-kerb-32"
 name = "Kerb stones"
-at = [-130.1, 90.0, 3.19]
-turn = [84.7, 0.0, 0.0]
+at = [-52.27, 90.0, 3.53]
+turn = [66.6, 0.0, 0.0]
 size = [0.89, 0.89, 0.89]
 
 [entity.Model]
@@ -2531,10 +2414,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-42"
+id = "road-kerb-33"
 name = "Kerb stones"
-at = [-128.07, 90.0, 3.42]
-turn = [79.0, 0.0, 0.0]
+at = [-50.4, 90.0, 4.38]
+turn = [60.9, 0.0, 0.0]
 size = [0.93, 0.93, 0.93]
 
 [entity.Model]
@@ -2544,9 +2427,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-43"
+id = "road-kerb-34"
 name = "Kerb stones"
-at = [-123.99, 90.0, 3.87]
+at = [-138.25, 90.0, 2.29]
 turn = [80.4, 0.0, 0.0]
 size = [0.89, 0.89, 0.89]
 
@@ -2557,9 +2440,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-44"
+id = "road-kerb-35"
 name = "Kerb stones"
-at = [-121.95, 90.0, 4.1]
+at = [-136.22, 90.0, 2.51]
 turn = [85.6, 0.0, 0.0]
 size = [0.91, 0.91, 0.91]
 
@@ -2570,10 +2453,10 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-45"
+id = "road-kerb-36"
 name = "Kerb stones"
-at = [-118.95, 90.0, 4.07]
-turn = [112.7, 0.0, 0.0]
+at = [-134.18, 90.0, 2.74]
+turn = [87.9, 0.0, 0.0]
 size = [1.09, 1.09, 1.09]
 
 [entity.Model]
@@ -2583,10 +2466,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-46"
+id = "road-kerb-37"
 name = "Kerb stones"
-at = [-117.01, 90.0, 3.43]
-turn = [109.7, 0.0, 0.0]
+at = [-132.14, 90.0, 2.97]
+turn = [84.9, 0.0, 0.0]
 size = [1.01, 1.01, 1.01]
 
 [entity.Model]
@@ -2596,10 +2479,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-47"
+id = "road-kerb-38"
 name = "Kerb stones"
-at = [-115.06, 90.0, 2.78]
-turn = [110.6, 0.0, 0.0]
+at = [-130.1, 90.0, 3.19]
+turn = [85.9, 0.0, 0.0]
 size = [1.11, 1.11, 1.11]
 
 [entity.Model]
@@ -2609,10 +2492,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-48"
+id = "road-kerb-39"
 name = "Kerb stones"
-at = [-113.12, 90.0, 2.13]
-turn = [107.9, 0.0, 0.0]
+at = [-128.07, 90.0, 3.42]
+turn = [83.2, 0.0, 0.0]
 size = [0.87, 0.87, 0.87]
 
 [entity.Model]
@@ -2622,10 +2505,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-49"
+id = "road-kerb-40"
 name = "Kerb stones"
-at = [-111.17, 90.0, 1.48]
-turn = [105.6, 0.0, 0.0]
+at = [-126.03, 90.0, 3.64]
+turn = [80.9, 0.0, 0.0]
 size = [1.01, 1.01, 1.01]
 
 [entity.Model]
@@ -2635,10 +2518,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-50"
+id = "road-kerb-41"
 name = "Kerb stones"
-at = [-107.28, 90.0, 0.19]
-turn = [103.6, 0.0, 0.0]
+at = [-121.95, 90.0, 4.1]
+turn = [78.8, 0.0, 0.0]
 size = [1.09, 1.09, 1.09]
 
 [entity.Model]
@@ -2648,9 +2531,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-51"
+id = "road-kerb-42"
 name = "Kerb stones"
-at = [-105.34, 90.0, -0.46]
+at = [-118.95, 90.0, 4.07]
 turn = [112.8, 0.0, 0.0]
 size = [0.92, 0.92, 0.92]
 
@@ -2661,9 +2544,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-52"
+id = "road-kerb-43"
 name = "Kerb stones"
-at = [-103.39, 90.0, -1.11]
+at = [-117.01, 90.0, 3.43]
 turn = [105.9, 0.0, 0.0]
 size = [1.03, 1.03, 1.03]
 
@@ -2674,9 +2557,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-53"
+id = "road-kerb-44"
 name = "Kerb stones"
-at = [-101.45, 90.0, -1.76]
+at = [-115.06, 90.0, 2.78]
 turn = [109.3, 0.0, 0.0]
 size = [0.94, 0.94, 0.94]
 
@@ -2687,9 +2570,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-54"
+id = "road-kerb-45"
 name = "Kerb stones"
-at = [-99.5, 90.0, -2.41]
+at = [-113.12, 90.0, 2.13]
 turn = [106.7, 0.0, 0.0]
 size = [0.93, 0.93, 0.93]
 
@@ -2700,9 +2583,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-55"
+id = "road-kerb-46"
 name = "Kerb stones"
-at = [-97.56, 90.0, -3.06]
+at = [-111.17, 90.0, 1.48]
 turn = [105.7, 0.0, 0.0]
 size = [0.93, 0.93, 0.93]
 
@@ -2713,10 +2596,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-56"
+id = "road-kerb-47"
 name = "Kerb stones"
-at = [-94.68, 90.0, -3.47]
-turn = [78.8, 0.0, 0.0]
+at = [-107.28, 90.0, 0.19]
+turn = [105.9, 0.0, 0.0]
 size = [1.1, 1.1, 1.1]
 
 [entity.Model]
@@ -2726,10 +2609,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-57"
+id = "road-kerb-48"
 name = "Kerb stones"
-at = [-90.63, 90.0, -2.85]
-turn = [84.0, 0.0, 0.0]
+at = [-103.39, 90.0, -1.11]
+turn = [111.2, 0.0, 0.0]
 size = [1.01, 1.01, 1.01]
 
 [entity.Model]
@@ -2739,10 +2622,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-58"
+id = "road-kerb-49"
 name = "Kerb stones"
-at = [-88.6, 90.0, -2.53]
-turn = [81.9, 0.0, 0.0]
+at = [-101.45, 90.0, -1.76]
+turn = [109.1, 0.0, 0.0]
 size = [0.92, 0.92, 0.92]
 
 [entity.Model]
@@ -2752,10 +2635,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-59"
+id = "road-kerb-50"
 name = "Kerb stones"
-at = [-86.57, 90.0, -2.22]
-turn = [80.9, 0.0, 0.0]
+at = [-99.5, 90.0, -2.41]
+turn = [108.1, 0.0, 0.0]
 size = [1.04, 1.04, 1.04]
 
 [entity.Model]
@@ -2765,10 +2648,10 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-60"
+id = "road-kerb-51"
 name = "Kerb stones"
-at = [-84.55, 90.0, -1.91]
-turn = [77.1, 0.0, 0.0]
+at = [-97.56, 90.0, -3.06]
+turn = [104.3, 0.0, 0.0]
 size = [1.03, 1.03, 1.03]
 
 [entity.Model]
@@ -2778,10 +2661,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-61"
+id = "road-kerb-52"
 name = "Kerb stones"
-at = [-82.52, 90.0, -1.6]
-turn = [76.8, 0.0, 0.0]
+at = [-95.61, 90.0, -3.7]
+turn = [103.9, 0.0, 0.0]
 size = [0.88, 0.88, 0.88]
 
 [entity.Model]
@@ -2791,9 +2674,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-62"
+id = "road-kerb-53"
 name = "Kerb stones"
-at = [-78.47, 90.0, -0.98]
+at = [-92.65, 90.0, -3.16]
 turn = [85.9, 0.0, 0.0]
 size = [0.99, 0.99, 0.99]
 
@@ -2804,9 +2687,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-63"
+id = "road-kerb-54"
 name = "Kerb stones"
-at = [-76.44, 90.0, -0.66]
+at = [-90.63, 90.0, -2.85]
 turn = [77.5, 0.0, 0.0]
 size = [1.02, 1.02, 1.02]
 
@@ -2817,9 +2700,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-64"
+id = "road-kerb-55"
 name = "Kerb stones"
-at = [-74.42, 90.0, -0.35]
+at = [-88.6, 90.0, -2.53]
 turn = [78.3, 0.0, 0.0]
 size = [1.06, 1.06, 1.06]
 
@@ -2830,9 +2713,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-65"
+id = "road-kerb-56"
 name = "Kerb stones"
-at = [-72.39, 90.0, -0.04]
+at = [-86.57, 90.0, -2.22]
 turn = [79.6, 0.0, 0.0]
 size = [0.93, 0.93, 0.93]
 
@@ -2843,9 +2726,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-66"
+id = "road-kerb-57"
 name = "Kerb stones"
-at = [-70.36, 90.0, 0.27]
+at = [-84.55, 90.0, -1.91]
 turn = [84.0, 0.0, 0.0]
 size = [0.93, 0.93, 0.93]
 
@@ -2856,10 +2739,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-67"
+id = "road-kerb-58"
 name = "Kerb stones"
-at = [-69.1, 90.0, 0.94]
-turn = [67.6, 0.0, 0.0]
+at = [-82.52, 90.0, -1.6]
+turn = [83.3, 0.0, 0.0]
 size = [0.86, 0.86, 0.86]
 
 [entity.Model]
@@ -2869,10 +2752,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-68"
+id = "road-kerb-59"
 name = "Kerb stones"
-at = [-67.23, 90.0, 1.78]
-turn = [68.1, 0.0, 0.0]
+at = [-80.5, 90.0, -1.29]
+turn = [83.8, 0.0, 0.0]
 size = [0.95, 0.95, 0.95]
 
 [entity.Model]
@@ -2882,10 +2765,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-69"
+id = "road-kerb-60"
 name = "Kerb stones"
-at = [-65.37, 90.0, 2.63]
-turn = [63.4, 0.0, 0.0]
+at = [-78.47, 90.0, -0.98]
+turn = [79.1, 0.0, 0.0]
 size = [1.09, 1.09, 1.09]
 
 [entity.Model]
@@ -2895,10 +2778,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-70"
+id = "road-kerb-61"
 name = "Kerb stones"
-at = [-63.5, 90.0, 3.48]
-turn = [69.2, 0.0, 0.0]
+at = [-76.44, 90.0, -0.66]
+turn = [84.9, 0.0, 0.0]
 size = [0.97, 0.97, 0.97]
 
 [entity.Model]
@@ -2908,10 +2791,10 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-71"
+id = "road-kerb-62"
 name = "Kerb stones"
-at = [-61.63, 90.0, 4.33]
-turn = [62.4, 0.0, 0.0]
+at = [-74.42, 90.0, -0.35]
+turn = [78.1, 0.0, 0.0]
 size = [0.93, 0.93, 0.93]
 
 [entity.Model]
@@ -2921,10 +2804,10 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-72"
+id = "road-kerb-63"
 name = "Kerb stones"
-at = [-59.77, 90.0, 5.18]
-turn = [64.4, 0.0, 0.0]
+at = [-72.39, 90.0, -0.04]
+turn = [80.1, 0.0, 0.0]
 size = [0.86, 0.86, 0.86]
 
 [entity.Model]
@@ -2934,10 +2817,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-73"
+id = "road-kerb-64"
 name = "Kerb stones"
-at = [-57.9, 90.0, 6.03]
-turn = [63.1, 0.0, 0.0]
+at = [-70.36, 90.0, 0.27]
+turn = [78.8, 0.0, 0.0]
 size = [0.88, 0.88, 0.88]
 
 [entity.Model]
@@ -2947,9 +2830,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-74"
+id = "road-kerb-65"
 name = "Kerb stones"
-at = [-52.3, 90.0, 8.57]
+at = [-65.37, 90.0, 2.63]
 turn = [62.4, 0.0, 0.0]
 size = [1.1, 1.1, 1.1]
 
@@ -2960,9 +2843,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-75"
+id = "road-kerb-66"
 name = "Kerb stones"
-at = [-50.44, 90.0, 9.42]
+at = [-63.5, 90.0, 3.48]
 turn = [61.3, 0.0, 0.0]
 size = [1.06, 1.06, 1.06]
 
@@ -2973,7 +2856,72 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-post-76"
+id = "road-kerb-67"
+name = "Kerb stones"
+at = [-61.63, 90.0, 4.33]
+turn = [63.9, 0.0, 0.0]
+size = [0.93, 0.93, 0.93]
+
+[entity.Model]
+mesh = "kerb_d0"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-68"
+name = "Kerb stones"
+at = [-59.77, 90.0, 5.18]
+turn = [68.1, 0.0, 0.0]
+size = [0.88, 0.88, 0.88]
+
+[entity.Model]
+mesh = "kerb_d0"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-69"
+name = "Kerb stones"
+at = [-57.9, 90.0, 6.03]
+turn = [70.1, 0.0, 0.0]
+size = [1.05, 1.05, 1.05]
+
+[entity.Model]
+mesh = "kerb_d2"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-70"
+name = "Kerb stones"
+at = [-54.17, 90.0, 7.72]
+turn = [64.7, 0.0, 0.0]
+size = [0.86, 0.86, 0.86]
+
+[entity.Model]
+mesh = "kerb_d0"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-71"
+name = "Kerb stones"
+at = [-50.44, 90.0, 9.42]
+turn = [61.4, 0.0, 0.0]
+size = [1.01, 1.01, 1.01]
+
+[entity.Model]
+mesh = "kerb_d2"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-post-72"
 name = "A post by the road"
 at = [-123.47, 90.0, 5.04]
 turn = [263.7, 0.0, 0.0]
@@ -2986,7 +2934,7 @@ mesh = "post_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-post-77"
+id = "road-post-73"
 name = "A post by the road"
 at = [-109.8, 90.0, -4.99]
 turn = [468.4, 0.0, 0.0]
@@ -2999,7 +2947,7 @@ mesh = "post_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-post-78"
+id = "road-post-74"
 name = "A post by the road"
 at = [-94.94, 90.0, -2.4]
 turn = [261.3, 0.0, 0.0]
@@ -3012,7 +2960,7 @@ mesh = "post_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-post-79"
+id = "road-post-75"
 name = "A post by the road"
 at = [-79.08, 90.0, -6.84]
 turn = [441.3, 0.0, 0.0]
@@ -3025,7 +2973,7 @@ mesh = "post_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-post-80"
+id = "road-post-76"
 name = "A post by the road"
 at = [-66.6, 90.0, 3.28]
 turn = [245.6, 0.0, 0.0]
@@ -3038,7 +2986,7 @@ mesh = "post_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-post-81"
+id = "road-post-77"
 name = "A post by the road"
 at = [-50.13, 90.0, 3.3]
 turn = [425.6, 0.0, 0.0]
@@ -3051,74 +2999,9 @@ mesh = "post_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-kerb-82"
+id = "road-kerb-78"
 name = "Kerb stones"
 at = [-49.24, 90.0, 6.07]
-turn = [121.1, 0.0, 0.0]
-size = [0.93, 0.93, 0.93]
-
-[entity.Model]
-mesh = "kerb_d0"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-83"
-name = "Kerb stones"
-at = [-47.52, 90.0, 4.96]
-turn = [125.3, 0.0, 0.0]
-size = [0.88, 0.88, 0.88]
-
-[entity.Model]
-mesh = "kerb_d0"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-84"
-name = "Kerb stones"
-at = [-45.79, 90.0, 3.85]
-turn = [127.3, 0.0, 0.0]
-size = [1.05, 1.05, 1.05]
-
-[entity.Model]
-mesh = "kerb_d2"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-85"
-name = "Kerb stones"
-at = [-42.35, 90.0, 1.63]
-turn = [121.9, 0.0, 0.0]
-size = [0.86, 0.86, 0.86]
-
-[entity.Model]
-mesh = "kerb_d0"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-86"
-name = "Kerb stones"
-at = [-38.9, 90.0, -0.59]
-turn = [118.6, 0.0, 0.0]
-size = [1.01, 1.01, 1.01]
-
-[entity.Model]
-mesh = "kerb_d2"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-87"
-name = "Kerb stones"
-at = [-37.17, 90.0, -1.69]
 turn = [122.1, 0.0, 0.0]
 size = [1.03, 1.03, 1.03]
 
@@ -3129,9 +3012,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-88"
+id = "road-kerb-79"
 name = "Kerb stones"
-at = [-35.45, 90.0, -2.8]
+at = [-47.52, 90.0, 4.96]
 turn = [122.7, 0.0, 0.0]
 size = [0.96, 0.96, 0.96]
 
@@ -3142,9 +3025,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-89"
+id = "road-kerb-80"
 name = "Kerb stones"
-at = [-33.72, 90.0, -3.91]
+at = [-45.79, 90.0, 3.85]
 turn = [125.7, 0.0, 0.0]
 size = [1.09, 1.09, 1.09]
 
@@ -3155,9 +3038,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-90"
+id = "road-kerb-81"
 name = "Kerb stones"
-at = [-32.0, 90.0, -5.02]
+at = [-44.07, 90.0, 2.74]
 turn = [122.0, 0.0, 0.0]
 size = [0.98, 0.98, 0.98]
 
@@ -3168,9 +3051,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-91"
+id = "road-kerb-82"
 name = "Kerb stones"
-at = [-30.28, 90.0, -6.13]
+at = [-42.35, 90.0, 1.63]
 turn = [125.4, 0.0, 0.0]
 size = [0.92, 0.92, 0.92]
 
@@ -3181,9 +3064,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-92"
+id = "road-kerb-83"
 name = "Kerb stones"
-at = [-28.55, 90.0, -7.24]
+at = [-40.62, 90.0, 0.52]
 turn = [119.5, 0.0, 0.0]
 size = [1.1, 1.1, 1.1]
 
@@ -3194,9 +3077,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-93"
+id = "road-kerb-84"
 name = "Kerb stones"
-at = [-26.83, 90.0, -8.35]
+at = [-38.9, 90.0, -0.59]
 turn = [124.5, 0.0, 0.0]
 size = [1.09, 1.09, 1.09]
 
@@ -3207,9 +3090,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-94"
+id = "road-kerb-85"
 name = "Kerb stones"
-at = [-25.1, 90.0, -9.45]
+at = [-37.17, 90.0, -1.69]
 turn = [124.8, 0.0, 0.0]
 size = [1.1, 1.1, 1.1]
 
@@ -3220,9 +3103,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-95"
+id = "road-kerb-86"
 name = "Kerb stones"
-at = [-23.38, 90.0, -10.56]
+at = [-35.45, 90.0, -2.8]
 turn = [126.5, 0.0, 0.0]
 size = [0.87, 0.87, 0.87]
 
@@ -3233,9 +3116,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-96"
+id = "road-kerb-87"
 name = "Kerb stones"
-at = [-21.65, 90.0, -11.67]
+at = [-33.72, 90.0, -3.91]
 turn = [125.8, 0.0, 0.0]
 size = [0.94, 0.94, 0.94]
 
@@ -3246,10 +3129,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-97"
+id = "road-kerb-88"
 name = "Kerb stones"
-at = [-19.98, 90.0, -12.78]
-turn = [124.5, 0.0, 0.0]
+at = [-32.0, 90.0, -5.02]
+turn = [123.5, 0.0, 0.0]
 size = [0.97, 0.97, 0.97]
 
 [entity.Model]
@@ -3259,10 +3142,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-98"
+id = "road-kerb-89"
 name = "Kerb stones"
-at = [-18.27, 90.0, -13.92]
-turn = [119.1, 0.0, 0.0]
+at = [-30.28, 90.0, -6.13]
+turn = [118.1, 0.0, 0.0]
 size = [1.11, 1.11, 1.11]
 
 [entity.Model]
@@ -3272,10 +3155,10 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-99"
+id = "road-kerb-90"
 name = "Kerb stones"
-at = [-14.86, 90.0, -16.19]
-turn = [124.7, 0.0, 0.0]
+at = [-26.83, 90.0, -8.35]
+turn = [123.7, 0.0, 0.0]
 size = [0.91, 0.91, 0.91]
 
 [entity.Model]
@@ -3285,10 +3168,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-100"
+id = "road-kerb-91"
 name = "Kerb stones"
-at = [-13.15, 90.0, -17.33]
-turn = [127.2, 0.0, 0.0]
+at = [-25.1, 90.0, -9.45]
+turn = [126.2, 0.0, 0.0]
 size = [1.05, 1.05, 1.05]
 
 [entity.Model]
@@ -3298,10 +3181,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-101"
+id = "road-kerb-92"
 name = "Kerb stones"
-at = [-11.45, 90.0, -18.47]
-turn = [122.6, 0.0, 0.0]
+at = [-23.38, 90.0, -10.56]
+turn = [121.7, 0.0, 0.0]
 size = [0.93, 0.93, 0.93]
 
 [entity.Model]
@@ -3311,10 +3194,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-102"
+id = "road-kerb-93"
 name = "Kerb stones"
-at = [-9.74, 90.0, -19.6]
-turn = [124.4, 0.0, 0.0]
+at = [-21.65, 90.0, -11.67]
+turn = [123.4, 0.0, 0.0]
 size = [1.01, 1.01, 1.01]
 
 [entity.Model]
@@ -3324,9 +3207,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-103"
+id = "road-kerb-94"
 name = "Kerb stones"
-at = [-8.04, 90.0, -20.74]
+at = [-19.98, 90.0, -12.78]
 turn = [127.1, 0.0, 0.0]
 size = [1.02, 1.02, 1.02]
 
@@ -3337,9 +3220,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-104"
+id = "road-kerb-95"
 name = "Kerb stones"
-at = [-6.33, 90.0, -21.88]
+at = [-18.27, 90.0, -13.92]
 turn = [128.2, 0.0, 0.0]
 size = [0.9, 0.9, 0.9]
 
@@ -3350,9 +3233,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-105"
+id = "road-kerb-96"
 name = "Kerb stones"
-at = [-4.62, 90.0, -23.02]
+at = [-16.56, 90.0, -15.06]
 turn = [126.4, 0.0, 0.0]
 size = [0.88, 0.88, 0.88]
 
@@ -3363,9 +3246,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-106"
+id = "road-kerb-97"
 name = "Kerb stones"
-at = [-2.92, 90.0, -24.15]
+at = [-14.86, 90.0, -16.19]
 turn = [120.1, 0.0, 0.0]
 size = [1.06, 1.06, 1.06]
 
@@ -3376,9 +3259,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-107"
+id = "road-kerb-98"
 name = "Kerb stones"
-at = [0.49, 90.0, -26.43]
+at = [-11.45, 90.0, -18.47]
 turn = [120.6, 0.0, 0.0]
 size = [0.9, 0.9, 0.9]
 
@@ -3389,9 +3272,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-108"
+id = "road-kerb-99"
 name = "Kerb stones"
-at = [2.2, 90.0, -27.56]
+at = [-9.74, 90.0, -19.6]
 turn = [121.3, 0.0, 0.0]
 size = [1.01, 1.01, 1.01]
 
@@ -3402,10 +3285,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-109"
+id = "road-kerb-100"
 name = "Kerb stones"
-at = [3.76, 90.0, -28.69]
-turn = [123.5, 0.0, 0.0]
+at = [-8.04, 90.0, -20.74]
+turn = [120.4, 0.0, 0.0]
 size = [1.03, 1.03, 1.03]
 
 [entity.Model]
@@ -3415,10 +3298,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-110"
+id = "road-kerb-101"
 name = "Kerb stones"
-at = [-46.76, 90.0, 9.93]
-turn = [121.5, 0.0, 0.0]
+at = [-4.62, 90.0, -23.02]
+turn = [122.5, 0.0, 0.0]
 size = [0.98, 0.98, 0.98]
 
 [entity.Model]
@@ -3428,10 +3311,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-111"
+id = "road-kerb-102"
 name = "Kerb stones"
-at = [-43.31, 90.0, 7.72]
-turn = [124.3, 0.0, 0.0]
+at = [-1.21, 90.0, -25.29]
+turn = [125.2, 0.0, 0.0]
 size = [0.87, 0.87, 0.87]
 
 [entity.Model]
@@ -3441,11 +3324,128 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-112"
+id = "road-kerb-103"
+name = "Kerb stones"
+at = [0.49, 90.0, -26.43]
+turn = [126.3, 0.0, 0.0]
+size = [0.87, 0.87, 0.87]
+
+[entity.Model]
+mesh = "kerb_d2"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-104"
+name = "Kerb stones"
+at = [3.76, 90.0, -28.69]
+turn = [131.2, 0.0, 0.0]
+size = [0.87, 0.87, 0.87]
+
+[entity.Model]
+mesh = "kerb_d2"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-105"
+name = "Kerb stones"
+at = [5.4, 90.0, -29.92]
+turn = [129.7, 0.0, 0.0]
+size = [1.01, 1.01, 1.01]
+
+[entity.Model]
+mesh = "kerb_d0"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-106"
+name = "Kerb stones"
+at = [-46.76, 90.0, 9.93]
+turn = [118.7, 0.0, 0.0]
+size = [0.85, 0.85, 0.85]
+
+[entity.Model]
+mesh = "kerb_d0"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-107"
+name = "Kerb stones"
+at = [-45.03, 90.0, 8.83]
+turn = [119.4, 0.0, 0.0]
+size = [1.02, 1.02, 1.02]
+
+[entity.Model]
+mesh = "kerb_d0"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-108"
+name = "Kerb stones"
+at = [-43.31, 90.0, 7.72]
+turn = [120.0, 0.0, 0.0]
+size = [0.91, 0.91, 0.91]
+
+[entity.Model]
+mesh = "kerb_d0"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-109"
 name = "Kerb stones"
 at = [-41.58, 90.0, 6.61]
-turn = [125.4, 0.0, 0.0]
-size = [0.87, 0.87, 0.87]
+turn = [124.5, 0.0, 0.0]
+size = [1.01, 1.01, 1.01]
+
+[entity.Model]
+mesh = "kerb_d2"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-110"
+name = "Kerb stones"
+at = [-39.86, 90.0, 5.5]
+turn = [121.5, 0.0, 0.0]
+size = [0.98, 0.98, 0.98]
+
+[entity.Model]
+mesh = "kerb_d2"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-111"
+name = "Kerb stones"
+at = [-38.13, 90.0, 4.39]
+turn = [122.4, 0.0, 0.0]
+size = [0.95, 0.95, 0.95]
+
+[entity.Model]
+mesh = "kerb_d1"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-112"
+name = "Kerb stones"
+at = [-36.41, 90.0, 3.28]
+turn = [123.3, 0.0, 0.0]
+size = [1.11, 1.11, 1.11]
 
 [entity.Model]
 mesh = "kerb_d2"
@@ -3456,8 +3456,8 @@ lift = -0.13
 [[entity]]
 id = "road-kerb-113"
 name = "Kerb stones"
-at = [-38.13, 90.0, 4.39]
-turn = [127.0, 0.0, 0.0]
+at = [-34.69, 90.0, 2.17]
+turn = [126.3, 0.0, 0.0]
 size = [0.87, 0.87, 0.87]
 
 [entity.Model]
@@ -3469,124 +3469,7 @@ lift = -0.13
 [[entity]]
 id = "road-kerb-114"
 name = "Kerb stones"
-at = [-36.41, 90.0, 3.28]
-turn = [125.5, 0.0, 0.0]
-size = [1.01, 1.01, 1.01]
-
-[entity.Model]
-mesh = "kerb_d0"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-115"
-name = "Kerb stones"
-at = [-34.69, 90.0, 2.17]
-turn = [118.7, 0.0, 0.0]
-size = [0.85, 0.85, 0.85]
-
-[entity.Model]
-mesh = "kerb_d0"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-116"
-name = "Kerb stones"
 at = [-32.96, 90.0, 1.07]
-turn = [119.4, 0.0, 0.0]
-size = [1.02, 1.02, 1.02]
-
-[entity.Model]
-mesh = "kerb_d0"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-117"
-name = "Kerb stones"
-at = [-31.24, 90.0, -0.04]
-turn = [120.0, 0.0, 0.0]
-size = [0.91, 0.91, 0.91]
-
-[entity.Model]
-mesh = "kerb_d0"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-118"
-name = "Kerb stones"
-at = [-29.51, 90.0, -1.15]
-turn = [124.5, 0.0, 0.0]
-size = [1.01, 1.01, 1.01]
-
-[entity.Model]
-mesh = "kerb_d2"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-119"
-name = "Kerb stones"
-at = [-27.79, 90.0, -2.26]
-turn = [121.5, 0.0, 0.0]
-size = [0.98, 0.98, 0.98]
-
-[entity.Model]
-mesh = "kerb_d2"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-120"
-name = "Kerb stones"
-at = [-26.06, 90.0, -3.37]
-turn = [122.4, 0.0, 0.0]
-size = [0.95, 0.95, 0.95]
-
-[entity.Model]
-mesh = "kerb_d1"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-121"
-name = "Kerb stones"
-at = [-24.34, 90.0, -4.48]
-turn = [123.3, 0.0, 0.0]
-size = [1.11, 1.11, 1.11]
-
-[entity.Model]
-mesh = "kerb_d2"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-122"
-name = "Kerb stones"
-at = [-22.61, 90.0, -5.59]
-turn = [126.3, 0.0, 0.0]
-size = [0.87, 0.87, 0.87]
-
-[entity.Model]
-mesh = "kerb_d2"
-
-[entity.Stand]
-lift = -0.13
-
-[[entity]]
-id = "road-kerb-123"
-name = "Kerb stones"
-at = [-20.89, 90.0, -6.69]
 turn = [121.4, 0.0, 0.0]
 size = [1.04, 1.04, 1.04]
 
@@ -3597,10 +3480,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-124"
+id = "road-kerb-115"
 name = "Kerb stones"
-at = [-17.42, 90.0, -8.95]
-turn = [121.7, 0.0, 0.0]
+at = [-29.51, 90.0, -1.15]
+turn = [120.8, 0.0, 0.0]
 size = [0.99, 0.99, 0.99]
 
 [entity.Model]
@@ -3610,10 +3493,10 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-125"
+id = "road-kerb-116"
 name = "Kerb stones"
-at = [-15.72, 90.0, -10.09]
-turn = [128.5, 0.0, 0.0]
+at = [-27.79, 90.0, -2.26]
+turn = [127.6, 0.0, 0.0]
 size = [0.87, 0.87, 0.87]
 
 [entity.Model]
@@ -3623,10 +3506,10 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-126"
+id = "road-kerb-117"
 name = "Kerb stones"
-at = [-14.01, 90.0, -11.23]
-turn = [127.2, 0.0, 0.0]
+at = [-26.06, 90.0, -3.37]
+turn = [126.3, 0.0, 0.0]
 size = [1.02, 1.02, 1.02]
 
 [entity.Model]
@@ -3636,10 +3519,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-127"
+id = "road-kerb-118"
 name = "Kerb stones"
-at = [-12.31, 90.0, -12.36]
-turn = [118.7, 0.0, 0.0]
+at = [-24.34, 90.0, -4.48]
+turn = [117.8, 0.0, 0.0]
 size = [0.92, 0.92, 0.92]
 
 [entity.Model]
@@ -3649,10 +3532,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-128"
+id = "road-kerb-119"
 name = "Kerb stones"
-at = [-7.19, 90.0, -15.78]
-turn = [126.8, 0.0, 0.0]
+at = [-19.17, 90.0, -7.8]
+turn = [125.9, 0.0, 0.0]
 size = [0.87, 0.87, 0.87]
 
 [entity.Model]
@@ -3662,9 +3545,9 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-129"
+id = "road-kerb-120"
 name = "Kerb stones"
-at = [-5.48, 90.0, -16.91]
+at = [-17.42, 90.0, -8.95]
 turn = [123.8, 0.0, 0.0]
 size = [0.93, 0.93, 0.93]
 
@@ -3675,9 +3558,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-130"
+id = "road-kerb-121"
 name = "Kerb stones"
-at = [-3.78, 90.0, -18.05]
+at = [-15.72, 90.0, -10.09]
 turn = [126.9, 0.0, 0.0]
 size = [0.99, 0.99, 0.99]
 
@@ -3688,9 +3571,9 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-131"
+id = "road-kerb-122"
 name = "Kerb stones"
-at = [-2.07, 90.0, -19.19]
+at = [-14.01, 90.0, -11.23]
 turn = [127.2, 0.0, 0.0]
 size = [1.03, 1.03, 1.03]
 
@@ -3701,9 +3584,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-132"
+id = "road-kerb-123"
 name = "Kerb stones"
-at = [-0.37, 90.0, -20.32]
+at = [-12.31, 90.0, -12.36]
 turn = [121.8, 0.0, 0.0]
 size = [1.12, 1.12, 1.12]
 
@@ -3714,9 +3597,9 @@ mesh = "kerb_d2"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-133"
+id = "road-kerb-124"
 name = "Kerb stones"
-at = [4.75, 90.0, -23.74]
+at = [-7.19, 90.0, -15.78]
 turn = [127.4, 0.0, 0.0]
 size = [0.94, 0.94, 0.94]
 
@@ -3727,10 +3610,10 @@ mesh = "kerb_d1"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-134"
+id = "road-kerb-125"
 name = "Kerb stones"
-at = [6.52, 90.0, -25.01]
-turn = [127.1, 0.0, 0.0]
+at = [-5.48, 90.0, -16.91]
+turn = [123.9, 0.0, 0.0]
 size = [0.94, 0.94, 0.94]
 
 [entity.Model]
@@ -3740,10 +3623,10 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-kerb-135"
+id = "road-kerb-126"
 name = "Kerb stones"
-at = [8.16, 90.0, -26.24]
-turn = [123.9, 0.0, 0.0]
+at = [-3.78, 90.0, -18.05]
+turn = [120.8, 0.0, 0.0]
 size = [1.11, 1.11, 1.11]
 
 [entity.Model]
@@ -3753,7 +3636,98 @@ mesh = "kerb_d0"
 lift = -0.13
 
 [[entity]]
-id = "road-post-136"
+id = "road-kerb-127"
+name = "Kerb stones"
+at = [-2.07, 90.0, -19.19]
+turn = [127.4, 0.0, 0.0]
+size = [1.08, 1.08, 1.08]
+
+[entity.Model]
+mesh = "kerb_d0"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-128"
+name = "Kerb stones"
+at = [-0.37, 90.0, -20.32]
+turn = [123.2, 0.0, 0.0]
+size = [1.1, 1.1, 1.1]
+
+[entity.Model]
+mesh = "kerb_d2"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-129"
+name = "Kerb stones"
+at = [1.34, 90.0, -21.46]
+turn = [128.5, 0.0, 0.0]
+size = [1.01, 1.01, 1.01]
+
+[entity.Model]
+mesh = "kerb_d0"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-130"
+name = "Kerb stones"
+at = [3.05, 90.0, -22.6]
+turn = [119.0, 0.0, 0.0]
+size = [1.09, 1.09, 1.09]
+
+[entity.Model]
+mesh = "kerb_d2"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-131"
+name = "Kerb stones"
+at = [4.75, 90.0, -23.74]
+turn = [127.9, 0.0, 0.0]
+size = [1.1, 1.1, 1.1]
+
+[entity.Model]
+mesh = "kerb_d1"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-132"
+name = "Kerb stones"
+at = [6.52, 90.0, -25.01]
+turn = [124.6, 0.0, 0.0]
+size = [0.9, 0.9, 0.9]
+
+[entity.Model]
+mesh = "kerb_d2"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-kerb-133"
+name = "Kerb stones"
+at = [8.16, 90.0, -26.24]
+turn = [121.9, 0.0, 0.0]
+size = [0.95, 0.95, 0.95]
+
+[entity.Model]
+mesh = "kerb_d2"
+
+[entity.Stand]
+lift = -0.13
+
+[[entity]]
+id = "road-post-134"
 name = "A post by the road"
 at = [-33.54, 90.0, 2.75]
 turn = [302.7, 0.0, 0.0]
@@ -3766,7 +3740,7 @@ mesh = "post_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-post-137"
+id = "road-post-135"
 name = "A post by the road"
 at = [-24.6, 90.0, -11.08]
 turn = [482.7, 0.0, 0.0]
@@ -3779,7 +3753,7 @@ mesh = "post_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-post-138"
+id = "road-post-136"
 name = "A post by the road"
 at = [-8.37, 90.0, -13.67]
 turn = [303.7, 0.0, 0.0]
@@ -3792,7 +3766,7 @@ mesh = "post_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-post-139"
+id = "road-post-137"
 name = "A post by the road"
 at = [0.34, 90.0, -27.65]
 turn = [483.7, 0.0, 0.0]
@@ -3805,7 +3779,7 @@ mesh = "post_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-gate-140"
+id = "road-gate-138"
 name = "A gate over the road"
 at = [-112.0, 90.0, -0.7]
 turn = [109.0, 0.0, 0.0]
@@ -3818,7 +3792,7 @@ mesh = "gate_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-gate-141"
+id = "road-gate-139"
 name = "A gate over the road"
 at = [-6.0, 90.0, -19.5]
 turn = [125.0, 0.0, 0.0]
@@ -3831,10 +3805,38 @@ mesh = "gate_d"
 [entity.Stand]
 
 [[entity]]
-id = "road-palm-142"
+id = "road-palm-140"
 name = "By the road"
 at = [-124.0, 90.0, 10.0]
-turn = [244.0533447662629, 0.0, 0.0]
+turn = [140.75074950380227, 0.0, 0.0]
+
+[entity.Model]
+mesh = "palm"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "road-palm-141"
+name = "By the road"
+at = [-117.0, 90.0, -7.0]
+turn = [272.1532872423959, 0.0, 0.0]
+size = [1.15, 1.15, 1.15]
+
+[entity.Model]
+mesh = "palm"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "road-palm-142"
+name = "By the road"
+at = [-88.0, 90.0, 3.0]
+turn = [275.27054142867036, 0.0, 0.0]
+size = [0.95, 0.95, 0.95]
 
 [entity.Model]
 mesh = "palm"
@@ -3846,9 +3848,9 @@ mesh = "palm"
 [[entity]]
 id = "road-palm-143"
 name = "By the road"
-at = [-117.0, 90.0, -7.0]
-turn = [328.9828643528074, 0.0, 0.0]
-size = [1.15, 1.15, 1.15]
+at = [-60.0, 90.0, -9.0]
+turn = [296.0409888324355, 0.0, 0.0]
+size = [1.05, 1.05, 1.05]
 
 [entity.Model]
 mesh = "palm"
@@ -3860,9 +3862,8 @@ mesh = "palm"
 [[entity]]
 id = "road-palm-144"
 name = "By the road"
-at = [-88.0, 90.0, 3.0]
-turn = [272.26858015247603, 0.0, 0.0]
-size = [0.95, 0.95, 0.95]
+at = [-34.0, 90.0, 9.0]
+turn = [77.44230874792025, 0.0, 0.0]
 
 [entity.Model]
 mesh = "palm"
@@ -3874,9 +3875,9 @@ mesh = "palm"
 [[entity]]
 id = "road-palm-145"
 name = "By the road"
-at = [-60.0, 90.0, -9.0]
-turn = [196.97360261955566, 0.0, 0.0]
-size = [1.05, 1.05, 1.05]
+at = [-14.0, 90.0, -22.0]
+turn = [355.1099225492823, 0.0, 0.0]
+size = [1.15, 1.15, 1.15]
 
 [entity.Model]
 mesh = "palm"
@@ -3888,8 +3889,8 @@ mesh = "palm"
 [[entity]]
 id = "road-palm-146"
 name = "By the road"
-at = [-34.0, 90.0, 9.0]
-turn = [308.03143848848873, 0.0, 0.0]
+at = [2.0, 90.0, -14.0]
+turn = [207.2129125962331, 0.0, 0.0]
 
 [entity.Model]
 mesh = "palm"
@@ -3901,35 +3902,8 @@ mesh = "palm"
 [[entity]]
 id = "road-palm-147"
 name = "By the road"
-at = [-14.0, 90.0, -22.0]
-turn = [306.21296784943416, 0.0, 0.0]
-size = [1.15, 1.15, 1.15]
-
-[entity.Model]
-mesh = "palm"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "road-palm-148"
-name = "By the road"
-at = [2.0, 90.0, -14.0]
-turn = [220.35252754064533, 0.0, 0.0]
-
-[entity.Model]
-mesh = "palm"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "road-palm-149"
-name = "By the road"
 at = [9.0, 90.0, -42.0]
-turn = [97.82005220440355, 0.0, 0.0]
+turn = [327.1359883477491, 0.0, 0.0]
 size = [1.1, 1.1, 1.1]
 
 [entity.Model]
@@ -3940,7 +3914,7 @@ mesh = "palm"
 [entity.Stand]
 
 [[entity]]
-id = "road-tent-150"
+id = "road-tent-148"
 name = "A tent"
 at = [-4.5, 90.0, -44.0]
 turn = [40.0, 0.0, 0.0]
@@ -3953,7 +3927,7 @@ mesh = "tent"
 [entity.Stand]
 
 [[entity]]
-id = "road-tent-151"
+id = "road-tent-149"
 name = "A tent"
 at = [33.0, 90.0, -26.0]
 turn = [250.0, 0.0, 0.0]
@@ -3966,10 +3940,10 @@ mesh = "tent"
 [entity.Stand]
 
 [[entity]]
-id = "road-rug-152"
+id = "road-rug-150"
 name = "By the road"
 at = [12.0, 90.0, -40.0]
-turn = [3.4927240358070044, 0.0, 0.0]
+turn = [186.1191107817374, 0.0, 0.0]
 
 [entity.Model]
 mesh = "rug"
@@ -3979,13 +3953,40 @@ mesh = "rug"
 [entity.Stand]
 
 [[entity]]
-id = "road-rug-153"
+id = "road-rug-151"
 name = "By the road"
 at = [22.0, 90.0, -33.0]
-turn = [211.02977491330563, 0.0, 0.0]
+turn = [280.9958578678907, 0.0, 0.0]
 
 [entity.Model]
 mesh = "rug"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "road-jars-152"
+name = "By the road"
+at = [8.0, 90.0, -36.5]
+turn = [217.47477583702755, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "jars"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "road-jars-153"
+name = "By the road"
+at = [19.0, 90.0, -38.0]
+turn = [104.74475860332035, 0.0, 0.0]
+
+[entity.Model]
+mesh = "jars"
 
 [entity.Body]
 
@@ -3994,8 +3995,8 @@ mesh = "rug"
 [[entity]]
 id = "road-jars-154"
 name = "By the road"
-at = [8.0, 90.0, -36.5]
-turn = [4.794608314715871, 0.0, 0.0]
+at = [-108.0, 90.0, 5.5]
+turn = [176.58913543469242, 0.0, 0.0]
 size = [1.2, 1.2, 1.2]
 
 [entity.Model]
@@ -4008,35 +4009,8 @@ mesh = "jars"
 [[entity]]
 id = "road-jars-155"
 name = "By the road"
-at = [19.0, 90.0, -38.0]
-turn = [126.394301403509, 0.0, 0.0]
-
-[entity.Model]
-mesh = "jars"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "road-jars-156"
-name = "By the road"
-at = [-108.0, 90.0, 5.5]
-turn = [356.2218453809576, 0.0, 0.0]
-size = [1.2, 1.2, 1.2]
-
-[entity.Model]
-mesh = "jars"
-
-[entity.Body]
-
-[entity.Stand]
-
-[[entity]]
-id = "road-jars-157"
-name = "By the road"
 at = [-3.0, 90.0, -28.5]
-turn = [93.00007080332263, 0.0, 0.0]
+turn = [295.7723666853007, 0.0, 0.0]
 
 [entity.Model]
 mesh = "jars"
@@ -4046,7 +4020,7 @@ mesh = "jars"
 [entity.Stand]
 
 [[entity]]
-id = "road-brazier-158"
+id = "road-brazier-156"
 name = "A fire in the camp"
 at = [16.0, 90.0, -40.5]
 turn = [0.0, 0.0, 0.0]
@@ -4060,10 +4034,10 @@ mesh = "brazier"
 [entity.Stand]
 
 [[entity]]
-id = "road-jars-159"
+id = "road-jars-157"
 name = "By the road"
 at = [-16.0, 90.0, -3.0]
-turn = [248.0466350960584, 0.0, 0.0]
+turn = [100.50502454010962, 0.0, 0.0]
 size = [0.9, 0.9, 0.9]
 
 [entity.Model]

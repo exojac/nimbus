@@ -451,10 +451,10 @@ joint = "head"
 [[shape]]
 name = "scarf tail"
 form = "box"
-at = [0.0, 0.7, -0.223]
-turn = [0.0, 27.699, 0.0]
-size = [0.3, 0.296, 0.05]
-round = 0.024
+at = [0.0, 0.781, -0.175]
+turn = [0.0, 28.926, 0.0]
+size = [0.267, 0.088, 0.044]
+round = 0.021
 joint = "scarf"
 blend = 0.03
 color = "#d9382f"
@@ -465,10 +465,9 @@ wrap = 0.4
 
 [[shape]]
 name = "scarf fold"
-form = "limb"
-at = [-0.05, 0.809, -0.188]
-to = [-0.1, 0.609, -0.293]
-ends = [0.024, 0.028]
+form = "ball"
+at = [-0.08, 0.791, -0.193]
+size = [0.051, 0.093, 0.05]
 joint = "scarf"
 blend = 0.03
 color = "#d9382f"
@@ -479,10 +478,22 @@ wrap = 0.4
 
 [[shape]]
 name = "scarf fold"
-form = "limb"
-at = [0.05, 0.809, -0.188]
-to = [0.1, 0.609, -0.293]
-ends = [0.024, 0.028]
+form = "ball"
+at = [0.08, 0.791, -0.193]
+size = [0.051, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.791, -0.193]
+size = [0.051, 0.093, 0.05]
 joint = "scarf"
 blend = 0.03
 color = "#d9382f"
@@ -494,10 +505,226 @@ wrap = 0.4
 [[shape]]
 name = "scarf tail"
 form = "box"
-at = [0.0, 0.495, -0.31]
-turn = [0.0, 18.435, 0.0]
-size = [0.43, 0.291, 0.05]
-round = 0.024
+at = [0.0, 0.743, -0.197]
+turn = [0.0, 28.926, 0.0]
+size = [0.292, 0.088, 0.044]
+round = 0.021
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.088, 0.753, -0.214]
+size = [0.053, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.088, 0.753, -0.214]
+size = [0.053, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.753, -0.214]
+size = [0.053, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.705, -0.218]
+turn = [0.0, 28.926, 0.0]
+size = [0.315, 0.088, 0.044]
+round = 0.021
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.095, 0.715, -0.235]
+size = [0.055, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.095, 0.715, -0.235]
+size = [0.055, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.715, -0.235]
+size = [0.055, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.667, -0.239]
+turn = [0.0, 28.926, 0.0]
+size = [0.337, 0.088, 0.044]
+round = 0.021
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.101, 0.677, -0.256]
+size = [0.057, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.101, 0.677, -0.256]
+size = [0.057, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.677, -0.256]
+size = [0.057, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.629, -0.26]
+turn = [0.0, 28.926, 0.0]
+size = [0.358, 0.088, 0.044]
+round = 0.021
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.107, 0.639, -0.277]
+size = [0.059, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.107, 0.639, -0.277]
+size = [0.059, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.639, -0.277]
+size = [0.059, 0.093, 0.05]
+joint = "scarf"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.591, -0.277]
+turn = [0.0, 18.886, 0.0]
+size = [0.378, 0.085, 0.044]
+round = 0.021
 joint = "scarf_b"
 blend = 0.03
 color = "#d9382f"
@@ -508,10 +735,9 @@ wrap = 0.4
 
 [[shape]]
 name = "scarf fold"
-form = "limb"
-at = [-0.1, 0.606, -0.294]
-to = [-0.14, 0.396, -0.364]
-ends = [0.024, 0.028]
+form = "ball"
+at = [-0.113, 0.597, -0.295]
+size = [0.061, 0.09, 0.05]
 joint = "scarf_b"
 blend = 0.03
 color = "#d9382f"
@@ -522,10 +748,130 @@ wrap = 0.4
 
 [[shape]]
 name = "scarf fold"
-form = "limb"
-at = [0.1, 0.606, -0.294]
-to = [0.14, 0.396, -0.364]
-ends = [0.024, 0.028]
+form = "ball"
+at = [0.113, 0.597, -0.295]
+size = [0.061, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.597, -0.295]
+size = [0.061, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.553, -0.29]
+turn = [0.0, 18.886, 0.0]
+size = [0.397, 0.085, 0.044]
+round = 0.021
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.119, 0.559, -0.308]
+size = [0.063, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.119, 0.559, -0.308]
+size = [0.063, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.559, -0.308]
+size = [0.063, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.515, -0.302]
+turn = [0.0, 18.886, 0.0]
+size = [0.416, 0.085, 0.044]
+round = 0.021
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.125, 0.521, -0.321]
+size = [0.065, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.125, 0.521, -0.321]
+size = [0.065, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.521, -0.321]
+size = [0.065, 0.09, 0.05]
 joint = "scarf_b"
 blend = 0.03
 color = "#d9382f"
@@ -537,9 +883,9 @@ wrap = 0.4
 [[shape]]
 name = "crest"
 form = "star"
-at = [0.0, 0.511, -0.357]
-turn = [0.0, 18.435, 0.0]
-size = [0.2, 0.2, 0.035]
+at = [0.0, 0.532, -0.352]
+turn = [0.0, 18.886, 0.0]
+size = [0.19, 0.19, 0.035]
 points = 5
 round = 0.008
 color = "#ffd24a"
@@ -551,10 +897,118 @@ apart = true
 [[shape]]
 name = "scarf tail"
 form = "box"
-at = [0.0, 0.28, -0.375]
-turn = [0.0, 15.255, 0.0]
-size = [0.54, 0.298, 0.05]
-round = 0.024
+at = [0.0, 0.477, -0.316]
+turn = [0.0, 18.886, 0.0]
+size = [0.435, 0.085, 0.044]
+round = 0.021
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.131, 0.483, -0.334]
+size = [0.067, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.131, 0.483, -0.334]
+size = [0.067, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.483, -0.334]
+size = [0.067, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.439, -0.329]
+turn = [0.0, 18.886, 0.0]
+size = [0.453, 0.085, 0.044]
+round = 0.021
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.136, 0.445, -0.347]
+size = [0.069, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.136, 0.445, -0.347]
+size = [0.069, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.445, -0.347]
+size = [0.069, 0.09, 0.05]
+joint = "scarf_b"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.401, -0.34]
+turn = [0.0, 14.744, 0.0]
+size = [0.472, 0.084, 0.044]
+round = 0.021
 joint = "scarf_c"
 blend = 0.03
 color = "#d9382f"
@@ -565,10 +1019,9 @@ wrap = 0.4
 
 [[shape]]
 name = "scarf fold"
-form = "limb"
-at = [-0.14, 0.395, -0.364]
-to = [-0.18, 0.175, -0.424]
-ends = [0.024, 0.028]
+form = "ball"
+at = [-0.141, 0.406, -0.359]
+size = [0.071, 0.089, 0.05]
 joint = "scarf_c"
 blend = 0.03
 color = "#d9382f"
@@ -579,10 +1032,238 @@ wrap = 0.4
 
 [[shape]]
 name = "scarf fold"
-form = "limb"
-at = [0.14, 0.395, -0.364]
-to = [0.18, 0.175, -0.424]
-ends = [0.024, 0.028]
+form = "ball"
+at = [0.141, 0.406, -0.359]
+size = [0.071, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.406, -0.359]
+size = [0.071, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.363, -0.35]
+turn = [0.0, 14.744, 0.0]
+size = [0.489, 0.084, 0.044]
+round = 0.021
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.147, 0.368, -0.369]
+size = [0.073, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.147, 0.368, -0.369]
+size = [0.073, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.368, -0.369]
+size = [0.073, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.325, -0.36]
+turn = [0.0, 14.744, 0.0]
+size = [0.507, 0.084, 0.044]
+round = 0.021
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.152, 0.33, -0.379]
+size = [0.075, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.152, 0.33, -0.379]
+size = [0.075, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.33, -0.379]
+size = [0.075, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.287, -0.37]
+turn = [0.0, 14.744, 0.0]
+size = [0.524, 0.084, 0.044]
+round = 0.021
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.157, 0.292, -0.389]
+size = [0.077, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.157, 0.292, -0.389]
+size = [0.077, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.292, -0.389]
+size = [0.077, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf tail"
+form = "box"
+at = [0.0, 0.249, -0.38]
+turn = [0.0, 14.744, 0.0]
+size = [0.541, 0.084, 0.044]
+round = 0.021
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [-0.162, 0.254, -0.399]
+size = [0.079, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.162, 0.254, -0.399]
+size = [0.079, 0.089, 0.05]
+joint = "scarf_c"
+blend = 0.03
+color = "#d9382f"
+texture = "cloth"
+roughness = 0.92
+cloth = 0.8
+wrap = 0.4
+
+[[shape]]
+name = "scarf fold"
+form = "ball"
+at = [0.0, 0.254, -0.399]
+size = [0.079, 0.089, 0.05]
 joint = "scarf_c"
 blend = 0.03
 color = "#d9382f"
@@ -594,9 +1275,9 @@ wrap = 0.4
 [[shape]]
 name = "hem gold"
 form = "box"
-at = [0.0, 0.19, -0.402]
-turn = [0.0, 15.255, 0.0]
-size = [0.56, 0.05, 0.062]
+at = [0.0, 0.242, -0.383]
+turn = [0.0, 14.744, 0.0]
+size = [0.553, 0.042, 0.056]
 round = 0.02
 color = "#ffd24a"
 texture = "cloth"
