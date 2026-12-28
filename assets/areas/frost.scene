@@ -2315,7 +2315,7 @@ name = "Fallen slabs"
 [entity.Scatter]
 mesh = "slab_frost"
 ground = "frost"
-density = 1.00
+density = 0.60
 seed = 82
 lowest = 15.0
 steep = 34.0
@@ -2323,5 +2323,5 @@ vary = 0.9
 sway = 0
 lean = 0.6
 foot = 2.6
-trunk = 1.6
+trunk = 3.0
 sink = 0.3

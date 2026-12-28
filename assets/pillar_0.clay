@@ -1,0 +1,110 @@
+format = 1
+detail = 0.08
+
+[[shape]]
+form = "box"
+at = [0.0, 0.12, 0.0]
+size = [1.7, 0.5, 1.7]
+round = 0.08
+color = "#d9cbb0"
+crag = 0.05
+blocks = [0.7, 0.5]
+apart = true
+texture = "stone"
+wrap = 1.8
+roughness = 0.95
+vary = 0.12
+grain = 1.5
+
+[[shape]]
+form = "drum"
+at = [0.028, 0.835, -0.004]
+turn = [36.112, 0.0, 0.0]
+size = [1.12, 0.92, 1.12]
+round = 0.06
+color = "#ddd0b6"
+crag = 0.06
+blocks = [0.5, 0.6]
+apart = true
+texture = "stone"
+wrap = 1.8
+roughness = 0.95
+vary = 0.12
+grain = 1.5
+
+[[shape]]
+form = "drum"
+at = [-0.008, 1.785, 0.037]
+turn = [81.679, 0.0, 0.0]
+size = [1.09, 0.92, 1.09]
+round = 0.06
+color = "#d8c9ab"
+crag = 0.06
+blocks = [0.5, 0.6]
+apart = true
+texture = "stone"
+wrap = 1.8
+roughness = 0.95
+vary = 0.12
+grain = 1.5
+
+[[shape]]
+form = "drum"
+at = [-0.004, 2.735, -0.04]
+turn = [52.656, 0.0, 0.0]
+size = [1.06, 0.92, 1.06]
+round = 0.06
+color = "#d8c9ab"
+crag = 0.06
+blocks = [0.5, 0.6]
+apart = true
+texture = "stone"
+wrap = 1.8
+roughness = 0.95
+vary = 0.12
+grain = 1.5
+
+[[shape]]
+form = "drum"
+at = [-0.019, 3.685, 0.009]
+turn = [86.829, 0.0, 0.0]
+size = [1.03, 0.92, 1.03]
+round = 0.06
+color = "#d8c9ab"
+crag = 0.06
+blocks = [0.5, 0.6]
+apart = true
+texture = "stone"
+wrap = 1.8
+roughness = 0.95
+vary = 0.12
+grain = 1.5
+
+[[shape]]
+form = "drum"
+at = [0.012, 4.58, -0.015]
+turn = [63.45, 0.0, 0.0]
+size = [1.0, 0.81, 1.0]
+round = 0.06
+color = "#d8c9ab"
+crag = 0.06
+blocks = [0.5, 0.6]
+apart = true
+texture = "stone"
+wrap = 1.8
+roughness = 0.95
+vary = 0.12
+grain = 1.5
+
+[[shape]]
+form = "box"
+at = [0.0, 5.18, 0.0]
+size = [1.6, 0.4, 1.6]
+round = 0.07
+color = "#e4d7bd"
+apart = true
+texture = "stone"
+wrap = 1.8
+roughness = 0.95
+vary = 0.12
+grain = 1.5
