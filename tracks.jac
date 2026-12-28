@@ -13,6 +13,7 @@ obj Tracks {
         count: int = 0,
         far: float = 0.0,
         was: tuple[float, float, float] = (0.0, 0.0, 0.0);
+    def begin(stage: Stage);
     def step(stage: Stage, hero: Hero, land: str);
     def print(stage: Stage, hero: Hero, worn: Surface);
 }
