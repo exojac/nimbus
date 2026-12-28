@@ -2263,3 +2263,129 @@ steep = 34.0
 vary = 0.5
 sway = 0.4
 lean = 0.4
+
+[[entity]]
+id = "mark-lantern-0"
+name = "Lantern 0"
+at = [124.0, 90.0, 4.5]
+turn = [90.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "lantern"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-lantern-1"
+name = "Lantern 1"
+at = [101.0, 90.0, -9.0]
+turn = [-80.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "lantern"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-lantern-2"
+name = "Lantern 2"
+at = [78.0, 90.0, -7.5]
+turn = [70.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "lantern"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-lantern-3"
+name = "Lantern 3"
+at = [54.0, 90.0, -19.0]
+turn = [-100.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "lantern"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-lantern-4"
+name = "Lantern 4"
+at = [38.0, 90.0, -8.0]
+turn = [60.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "lantern"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-lantern-5"
+name = "Lantern 5"
+at = [-96.0, 90.0, 10.0]
+turn = [0.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "lantern"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-lantern-6"
+name = "Lantern 6"
+at = [-103.0, 90.0, 38.0]
+turn = [180.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "lantern"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-lantern-7"
+name = "Lantern 7"
+at = [-76.0, 90.0, -18.0]
+turn = [40.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "lantern"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-lantern-8"
+name = "Lantern 8"
+at = [-62.0, 90.0, -42.0]
+turn = [220.0, 0.0, 0.0]
+size = [1.2, 1.2, 1.2]
+
+[entity.Model]
+mesh = "lantern"
+
+[entity.Body]
+
+[entity.Stand]

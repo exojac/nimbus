@@ -10,6 +10,8 @@ glob SHINES: dict[str, Shine] = {
          "prison": Shine((5.0, 14.0, 22.0), 12.0, 1.6),
          "shroom": Shine((26.0, 9.0, 44.0), 22.0, 5.6),
          "shroomlet": Shine((1.0, 6.0, 5.4), 6.0, 0.8),
+         "lantern": Shine((30.0, 15.0, 4.0), 12.0, 2.4, 1.2, 0.0, True),
+         "cabin": Shine((60.0, 34.0, 10.0), 14.0, 2.0, 1.2, 3.4, True),
          "bench": Shine((22.0, 13.0, 4.6), 13.0, 2.05, 1.15, -0.2, True),
      },
      BOLT: Shine = Shine((3.4, 2.7, 1.5), 9.0, 0.75, 0.55, 0.8);
