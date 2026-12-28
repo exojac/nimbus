@@ -192,6 +192,7 @@ grain = 19.0
 vary = 0.12
 crag = 2.0
 blocks = [8.0, 60.0]
+ledges = [7.0, 1.8]
 roughness = 1.0
 
 [[shape]]
@@ -212,6 +213,7 @@ grain = 15.0
 vary = 0.12
 crag = 2.0
 blocks = [8.0, 60.0]
+ledges = [7.0, 1.8]
 roughness = 1.0
 
 [[shape]]
@@ -232,6 +234,7 @@ grain = 11.0
 vary = 0.12
 crag = 2.0
 blocks = [8.0, 60.0]
+ledges = [7.0, 1.8]
 roughness = 1.0
 
 [[shape]]
