@@ -276,3 +276,29 @@ blend = 4.0
 bumps = 1.0
 grain = 6.0
 roughness = 1.0
+
+[[shape]]
+name = "east way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[142, 0], [120, 2], [98, -6], [74, -10], [52, -16], [36, -4], [24, 10]]
+color = "#4a4058"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 3
+
+[[shape]]
+name = "west way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[-92, 78], [-104, 60], [-100, 36], [-92, 8], [-74, -16], [-60, -40]]
+color = "#4a4058"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 4

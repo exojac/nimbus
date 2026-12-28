@@ -169,7 +169,9 @@ impl Hero.swim(stage: Stage, pad: Pad) {
     was = self.swimming;
     self.swimming = deep > 0.8 or was and deep > 0.45 and not run.grounded;
     if not self.swimming {
-        self.breath = min(1.0, self.breath + STEP * 1.5);
+        if run.grounded {
+            self.breath = min(1.0, self.breath + STEP * 1.5);
+        }
         return;
     }
     if not was {

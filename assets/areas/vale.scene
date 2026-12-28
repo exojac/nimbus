@@ -2356,6 +2356,8 @@ steep = 28.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "meadow-2"
@@ -2374,6 +2376,8 @@ steep = 28.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "meadow-3"
@@ -2392,6 +2396,8 @@ steep = 28.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "meadow-4"
@@ -2410,6 +2416,8 @@ steep = 28.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "meadow-5"
@@ -2428,6 +2436,8 @@ steep = 28.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "meadow-6"
@@ -2446,6 +2456,8 @@ steep = 28.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "meadow-7"
@@ -2464,6 +2476,8 @@ steep = 28.0
 vary = 0.5
 lean = 0.6
 sway = 0.8
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "bloom-1"
@@ -3444,6 +3458,8 @@ steep = 36.0
 vary = 0.35
 sway = 0.8
 lean = 0.7
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "dress-wide-2"
@@ -3460,6 +3476,8 @@ steep = 36.0
 vary = 0.35
 sway = 0.8
 lean = 0.7
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "dress-wide-3"
@@ -3476,6 +3494,8 @@ steep = 36.0
 vary = 0.35
 sway = 0.8
 lean = 0.7
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "dress-wide-4"
@@ -3492,6 +3512,8 @@ steep = 36.0
 vary = 0.35
 sway = 0.8
 lean = 0.7
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "dress-wide-5"
@@ -3508,6 +3530,8 @@ steep = 36.0
 vary = 0.35
 sway = 0.8
 lean = 0.7
+tint = [0.46, 0.42, 0.1]
+drift = 0.5
 
 [[entity]]
 id = "dress-daisy-0"

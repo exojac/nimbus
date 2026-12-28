@@ -161,8 +161,8 @@ grain = 19.0
 vary = 0.12
 texture = "strata"
 top_texture = "grass"
-crag = 3.6
-blocks = [9.0, 6.5]
+crag = 2.0
+blocks = [8.0, 60.0]
 roughness = 1.0
 
 [[shape]]
@@ -181,8 +181,8 @@ grain = 15.0
 vary = 0.12
 texture = "strata"
 top_texture = "grass"
-crag = 3.6
-blocks = [9.0, 6.5]
+crag = 2.0
+blocks = [8.0, 60.0]
 roughness = 1.0
 
 [[shape]]
@@ -201,8 +201,8 @@ grain = 11.0
 vary = 0.12
 texture = "strata"
 top_texture = "grass"
-crag = 3.6
-blocks = [9.0, 6.5]
+crag = 2.0
+blocks = [8.0, 60.0]
 roughness = 1.0
 
 [[shape]]
@@ -220,7 +220,7 @@ grain = 7.0
 texture = "strata"
 top_texture = "grass"
 crag = 1.4
-blocks = [4.0, 3.0]
+blocks = [4.0, 34.0]
 roughness = 1.0
 
 [[shape]]
