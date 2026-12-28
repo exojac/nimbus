@@ -3,7 +3,7 @@ glob SHINES: dict[str, Shine] = {
          "piece": Shine((7.0, 5.4, 1.6), 6.0, 0.0),
          "glim": Shine((0.5, 1.9, 2.6), 4.0, 0.0),
          "heart": Shine((12.0, 1.6, 2.6), 9.0, 0.4),
-         "gift_dash": Shine((3.0, 12.0, 10.0), 12.0, 0.6),
+         "gift_dash": Shine((2.4, 5.0, 5.6), 11.0, 0.6),
          "gift_claws": Shine((14.0, 4.0, 1.2), 12.0, 0.6),
          "gift_wings": Shine((8.0, 11.0, 14.0), 12.0, 0.6),
          "crystal": Shine((3.0, 16.0, 26.0), 13.0, 1.8),
