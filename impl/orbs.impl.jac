@@ -65,7 +65,9 @@ impl Orbs.step(stage: Stage, hero: Hero) {
         for n in range(5) {
             turn = wave.size * 2.399 + n * 1.2566;
             spot = (
-                x + wave.size * math.cos(turn), y + 0.1, z + wave.size * math.sin(turn)
+                x + wave.size * math.cos(turn),
+                y + 0.1,
+                z + wave.size * math.sin(turn),
             );
             stage.puff(stage.effect("arc"), spot);
         }

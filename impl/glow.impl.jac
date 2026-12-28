@@ -10,6 +10,7 @@ glob SHINES: dict[str, Shine] = {
          "prison": Shine((5.0, 14.0, 22.0), 12.0, 1.6),
          "shroom": Shine((26.0, 9.0, 44.0), 22.0, 5.6),
          "shroomlet": Shine((1.0, 6.0, 5.4), 6.0, 0.8),
+         "brazier": Shine((70.0, 30.0, 8.0), 15.0, 2.6, 0.0, 0.0, True),
          "lantern": Shine((30.0, 15.0, 4.0), 12.0, 2.4, 1.2, 0.0, True),
          "cabin": Shine((60.0, 34.0, 10.0), 14.0, 2.0, 1.2, 3.4, True),
          "bench": Shine((22.0, 13.0, 4.6), 13.0, 2.05, 1.15, -0.2, True),
@@ -90,7 +91,9 @@ impl Glow.rim(stage: Stage, hero: Hero, mood: Mood) {
         return;
     }
     power = 260.0 * hero.hit / 0.09;
-    stage.light("hit", Lamp(*hero.hit_at, 9.0, power, power * 0.86, power * 0.55, radius=0.3));
+    stage.light(
+        "hit", Lamp(*hero.hit_at, 9.0, power, power * 0.86, power * 0.55, radius=0.3)
+    );
 }
 
 impl Glow.storm(stage: Stage, hero: Hero, mood: Mood) {
