@@ -3862,7 +3862,7 @@ name = "Bushes"
 [entity.Scatter]
 mesh = "bush"
 ground = "vale"
-density = 0.50
+density = 1.15
 seed = 64
 lowest = 1.8
 texture = "grass"
@@ -3870,6 +3870,8 @@ steep = 32.0
 vary = 0.7
 sway = 0.12
 lean = 0.2
+clump = 0.94
+breadth = 18.0
 
 [[entity]]
 id = "dress-fern"
@@ -3878,14 +3880,16 @@ name = "Ferns"
 [entity.Scatter]
 mesh = "fern"
 ground = "vale"
-density = 3.00
-seed = 65
+density = 6.00
+seed = 64
 lowest = 1.8
 texture = "grass"
 steep = 40.0
 vary = 0.5
 sway = 0.3
 lean = 0.6
+clump = 0.92
+breadth = 18.0
 
 [[entity]]
 id = "dress-pebble"
@@ -3894,13 +3898,15 @@ name = "Boulders"
 [entity.Scatter]
 mesh = "rock"
 ground = "vale"
-density = 0.16
-seed = 66
+density = 0.46
+seed = 64
 lowest = 0.8
 steep = 50.0
 vary = 0.8
 sway = 0
 lean = 0.8
+clump = 0.96
+breadth = 16.0
 trunk = 1.2
 sink = 0.3
 

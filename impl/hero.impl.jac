@@ -472,7 +472,7 @@ impl Hero.regard {
     if proud {
         off = camera.yaw + math.pi - math.radians(run.facing);
         off = math.atan2(math.sin(off), math.cos(off));
-        run.facing += math.degrees(off) * (1.0 - math.exp(-STEP * 9.0));
+        run.facing += math.degrees(off) * (1.0 - math.exp(-STEP * 17.0));
         camera.pitch += (-0.14 - camera.pitch) * (1.0 - math.exp(-STEP * 3.0));
     } elif wide > 0.0 and (camera.rested > 0.7 or self.room < 0.9) {
         off = math.atan2(x - run.at[0], z - run.at[2]) - camera.yaw;

@@ -183,27 +183,31 @@ roughness = 0.9
 form = "ball"
 at = [0.0, 3.95, 2.25]
 size = [2.7, 2.5, 1.7]
-color = "#f6efe2"
-wrap = 1.2
-texture = "skin"
-roughness = 0.4
+color = "#efe3cc"
+wrap = 2.4
+texture = "ice"
+roughness = 0.62
 coat = 0.6
 apart = true
 joint = "head"
+vary = 0.1
+grain = 0.8
 
 [[shape]]
 form = "limb"
 at = [-0.9, 4.75, 2.15]
 to = [-2.0, 6.05, 2.25]
 ends = [0.32, 0.05]
-color = "#f6efe2"
-wrap = 1.2
-texture = "skin"
-roughness = 0.4
+color = "#efe3cc"
+wrap = 2.4
+texture = "ice"
+roughness = 0.62
 coat = 0.6
 apart = true
 mirror = true
 joint = "head"
+vary = 0.1
+grain = 0.8
 
 [[shape]]
 form = "ball"
@@ -365,10 +369,12 @@ at = [0.0, 2.81, 2.51]
 size = [1.85, 0.6, 1.42]
 joint = "jaw"
 apart = true
-color = "#f0e7d6"
-texture = "stone"
-wrap = 1.6
-roughness = 0.72
+color = "#efe3cc"
+texture = "ice"
+wrap = 2.4
+roughness = 0.62
+vary = 0.1
+grain = 0.8
 
 [[shape]]
 form = "limb"
@@ -435,6 +441,46 @@ ends = [0.11, 0.03]
 color = "#fffaf0"
 roughness = 0.4
 joint = "jaw"
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.35, 4.8, 2.95]
+to = [0.62, 4.4, 3.07]
+ends = [0.045, 0.027]
+color = "#4a3a52"
+roughness = 0.9
+joint = "head"
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.62, 4.4, 3.07]
+to = [0.5, 4.17, 3.13]
+ends = [0.03, 0.018]
+color = "#4a3a52"
+roughness = 0.9
+joint = "head"
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.62, 4.4, 3.07]
+to = [0.92, 4.31, 2.93]
+ends = [0.028, 0.017]
+color = "#4a3a52"
+roughness = 0.9
+joint = "head"
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-1.12, 3.8, 2.73]
+to = [-0.98, 3.4, 2.77]
+ends = [0.035, 0.021]
+color = "#4a3a52"
+roughness = 0.9
+joint = "head"
 apart = true
 
 [[clip]]
