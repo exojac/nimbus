@@ -37,9 +37,10 @@ impl pressed(color: tuple[float, float, float]) -> Surface {
 impl Tracks.begin(stage: Stage) {
     self.snow = pressed((0.42, 0.53, 0.74));
     self.sand = pressed((0.42, 0.28, 0.14));
-    for (k, one) in enumerate([self.snow, self.sand]) {
-        matrix = [0.1, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0, -900.0, 0.0, 0.0, 0.1, 0.0];
-        stage.stamp(f"track-ready-{k}", Stamp(one, matrix, 0.0));
+    matrix = [0.1, 0.0, 0.0, 0.0, 0.0, 0.1, 0.0, -900.0, 0.0, 0.0, 0.1, 0.0];
+    for k in range(KEPT) {
+        worn = self.snow if k % 2 == 0 else self.sand;
+        stage.stamp(f"track-{k}", Stamp(worn, matrix, 0.0));
     }
 }
 

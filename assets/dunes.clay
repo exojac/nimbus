@@ -71,6 +71,7 @@ grain = 9.0
 vary = 0.16
 crag = 1.5
 blocks = [6.0, 60.0]
+ledges = [7.0, 2.2]
 
 [[shape]]
 form = "drum"
@@ -90,6 +91,7 @@ grain = 9.0
 vary = 0.16
 crag = 1.5
 blocks = [6.0, 60.0]
+ledges = [7.0, 2.2]
 
 [[shape]]
 form = "drum"
@@ -109,6 +111,7 @@ grain = 9.0
 vary = 0.16
 crag = 1.5
 blocks = [6.0, 60.0]
+ledges = [7.0, 2.2]
 
 [[shape]]
 form = "drum"
@@ -128,6 +131,7 @@ grain = 9.0
 vary = 0.16
 crag = 1.5
 blocks = [6.0, 60.0]
+ledges = [7.0, 2.2]
 
 [[shape]]
 form = "drum"
@@ -147,6 +151,7 @@ grain = 9.0
 vary = 0.16
 crag = 1.5
 blocks = [6.0, 60.0]
+ledges = [7.0, 2.2]
 
 [[shape]]
 form = "drum"
@@ -166,6 +171,7 @@ grain = 9.0
 vary = 0.16
 crag = 1.5
 blocks = [6.0, 60.0]
+ledges = [7.0, 2.2]
 
 [[shape]]
 form = "drum"
@@ -185,6 +191,7 @@ grain = 9.0
 vary = 0.16
 crag = 1.5
 blocks = [6.0, 60.0]
+ledges = [7.0, 2.2]
 
 [[shape]]
 form = "drum"
@@ -204,6 +211,7 @@ grain = 9.0
 vary = 0.16
 crag = 1.5
 blocks = [6.0, 60.0]
+ledges = [7.0, 2.2]
 
 [[shape]]
 form = "drum"
@@ -223,6 +231,7 @@ grain = 9.0
 vary = 0.16
 crag = 1.5
 blocks = [6.0, 60.0]
+ledges = [7.0, 2.2]
 
 [[shape]]
 form = "drum"
@@ -318,6 +327,7 @@ grain = 9.0
 vary = 0.16
 crag = 0.5
 blocks = [2.2, 1.4]
+ledges = [7.0, 2.2]
 
 [[shape]]
 form = "drum"
