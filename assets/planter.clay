@@ -29,15 +29,15 @@ apart = true
 form = "ball"
 at = [0.0, 0.98, 0.0]
 size = [1.5, 0.6, 1.5]
-color = "#1c3512"
+color = "#35591f"
 apart = true
 
 [[shape]]
 form = "leaves"
 at = [0.0, 1.05, 0.0]
 size = [1.7, 0.95, 1.7]
-ends = [0.13, 0.08]
-blades = 900
+ends = [0.16, 0.1]
+blades = 1500
 color = "#3a6622"
 top = "#a6bf50"
 leaf = 0.6

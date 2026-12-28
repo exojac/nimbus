@@ -1,0 +1,106 @@
+format = 1
+detail = 0.045
+
+[[shape]]
+form = "box"
+at = [-0.043, 0.03, -0.706]
+turn = [-6.792, -3.27, -3.409]
+size = [0.374, 0.305, 0.539]
+round = 0.08542007863024507
+color = "#6f7788"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.030507170939373243
+blocks = [0.323, 0.269]
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.173, -0.706]
+size = [0.42, 0.2, 0.56]
+color = "#f4f8fd"
+texture = "snow"
+wrap = 0.8
+roughness = 0.85
+apart = true
+
+[[shape]]
+form = "box"
+at = [-0.019, 0.03, -0.19]
+turn = [-3.533, -3.051, 4.025]
+size = [0.449, 0.282, 0.392]
+round = 0.0789669791904393
+color = "#8b93a3"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.028202492568014034
+blocks = [0.27, 0.225]
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.161, -0.19]
+size = [0.42, 0.2, 0.419]
+color = "#f4f8fd"
+texture = "snow"
+wrap = 0.8
+roughness = 0.85
+apart = true
+
+[[shape]]
+form = "box"
+at = [0.046, 0.03, 0.388]
+turn = [6.998, -1.541, -3.318]
+size = [0.359, 0.408, 0.666]
+round = 0.10039643446672267
+color = "#9aa3b2"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.035855869452400956
+blocks = [0.399, 0.333]
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.224, 0.388]
+size = [0.42, 0.2, 0.68]
+color = "#f4f8fd"
+texture = "snow"
+wrap = 0.8
+roughness = 0.85
+apart = true
+
+[[shape]]
+form = "box"
+at = [-0.01, 0.03, 1.084]
+turn = [3.387, 0.726, -3.387]
+size = [0.412, 0.388, 0.625]
+round = 0.1086684652295178
+color = "#9aa3b2"
+texture = "rock"
+wrap = 1.6
+roughness = 0.95
+vary = 0.14
+grain = 0.8
+crag = 0.03881016615339922
+blocks = [0.375, 0.312]
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.214, 1.084]
+size = [0.42, 0.2, 0.641]
+color = "#f4f8fd"
+texture = "snow"
+wrap = 0.8
+roughness = 0.85
+apart = true

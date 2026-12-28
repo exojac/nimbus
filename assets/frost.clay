@@ -322,3 +322,16 @@ steep = 46.0
 blend = 3.0
 bumps = 0.6
 grain = 5.0
+
+[[shape]]
+name = "trodden way"
+form = "trail"
+at = [0.0, 32.0, 0.0]
+size = [4.2, 46.0, 4.2]
+path = [[0, -114], [4, -100], [10, -86], [4, -66], [-3, -42], [-9, -16], [-9, 2]]
+color = "#aebfdc"
+texture = "soil"
+roughness = 0.95
+vary = 0.16
+grain = 2.0
+seed = 4
