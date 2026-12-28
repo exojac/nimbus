@@ -106,7 +106,11 @@ impl Foes.step(stage: Stage, hero: Hero, orbs: Orbs) {
         }
         if beast.flash > 0.0 {
             give = min(1.0, beast.flash * 5.0) * 0.3;
-            size = (size[0] * (1.0 + give), size[1] * (1.0 - give), size[2] * (1.0 + give));
+            size = (
+                size[0] * (1.0 + give),
+                size[1] * (1.0 - give),
+                size[2] * (1.0 + give),
+            );
         }
         stage.place(beast.id, (x, y, z), (yaw, tip, 0.0), size);
         self.paint(stage, beast);

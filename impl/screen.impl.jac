@@ -70,11 +70,7 @@ impl Screen.meters(panel: Panel, hero: Hero, tale: Tale) {
         x = 50.0 + 34.0 * k;
         full = k < hero.hearts;
         beat = 1.0
-            + (
-                0.1 * math.sin(tale.clock * 9.0)
-                    if full and hero.hearts <= 1
-                    else 0.0
-            );
+            + (0.1 * math.sin(tale.clock * 9.0) if full and hero.hearts <= 1 else 0.0);
         self.heart(panel, x, 43.0, 13.5 * beat, 0xff5470ff if full else 0xffffff26);
         if full {
             panel.canvas.circle(x - 5.5, 38.5, 2.6, 0xffffff90);
@@ -142,10 +138,7 @@ impl Screen.way(panel: Panel) {
                 [
                     (cx + s * 12.0, cy + c * 12.0),
                     (cx - s * 4.0, cy - c * 4.0),
-                    (
-                        cx - s * 9.0 + c * 8.0 * side,
-                        cy - c * 9.0 - s * 8.0 * side,
-                    ),
+                    (cx - s * 9.0 + c * 8.0 * side, cy - c * 9.0 - s * 8.0 * side),
                 ],
                 GOLD if side > 0.0 else 0xffb93aff,
             );
@@ -159,10 +152,10 @@ impl Screen.news(panel: Panel, tale: Tale) {
     (x, tall) = (panel.width / 2.0, panel.height);
     if tale.shown > 0.0 and self.boss <= 0.0 {
         seen = min(1.0, tale.shown * 1.4);
+        top = tall * (0.66 if tale.low else 0.2);
         if tale.title {
             size = 66.0;
             long = panel.measure(tale.title, size)[0];
-            top = tall * 0.2;
             panel.text(
                 tale.title, x, top, size, faded(0xfff1c4ff, seen), align="center"
             );
@@ -187,9 +180,7 @@ impl Screen.news(panel: Panel, tale: Tale) {
                 faded(GOLD, seen),
             );
         }
-        panel.text(
-            tale.under, x, tall * 0.2 + 98.0, 25.0, faded(PALE, seen), align="center"
-        );
+        panel.text(tale.under, x, top + 98.0, 25.0, faded(PALE, seen), align="center");
     }
     said = self.talk;
     if said and self.boss <= 0.0 {

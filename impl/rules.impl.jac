@@ -254,7 +254,7 @@ impl Nimbus.look -> Look {
     }
     look = mood.look.mixed(mood.look, 0.0);
     flash = self.glow.flash * mood.storm;
-    look.exposure *= (1.0 + 0.5 * flash) * (1.0 + 0.25 * self.glow.shelter);
+    look.exposure *= (1.0 + 0.15 * flash) * (1.0 + 0.25 * self.glow.shelter);
     if self.calm > 0.01 {
         (x, y, z) = hero.run.at;
         seen = self.eye();
@@ -286,7 +286,8 @@ impl Nimbus.treads -> list[tuple[float, float, float, float]] {
         if not beast.gone
     ]);
     return [(x, y, z, 0.95 + hero.press)] + [
-        (a, b, c, wide) for (_, a, b, c, wide) in near[:3]
+        (a, b, c, wide)
+        for (_, a, b, c, wide) in near[:3]
     ];
 }
 

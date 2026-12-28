@@ -9,7 +9,10 @@ impl pressed(color: tuple[float, float, float]) -> Surface {
     }
     for row in range(side) {
         for column in range(side) {
-            (u, v) = ((column + 0.5) / side * 2.0 - 1.0, (row + 0.5) / side * 2.0 - 1.0);
+            (u, v) = (
+                (column + 0.5) / side * 2.0 - 1.0,
+                (row + 0.5) / side * 2.0 - 1.0,
+            );
             d = deep(u, v);
             (du, dv) = (deep(u + 0.05, v) - d, deep(u, v + 0.05) - d);
             unit = 1.0 / math.sqrt(1.0 + 9.0 * (du * du + dv * dv));
