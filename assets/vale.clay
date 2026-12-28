@@ -190,8 +190,8 @@ blend = 14.0
 bumps = 2.4
 grain = 19.0
 vary = 0.12
-crag = 3.6
-blocks = [9.0, 6.5]
+crag = 2.0
+blocks = [8.0, 60.0]
 roughness = 1.0
 
 [[shape]]
@@ -210,8 +210,8 @@ blend = 9.0
 bumps = 2.2
 grain = 15.0
 vary = 0.12
-crag = 3.6
-blocks = [9.0, 6.5]
+crag = 2.0
+blocks = [8.0, 60.0]
 roughness = 1.0
 
 [[shape]]
@@ -230,8 +230,8 @@ blend = 7.0
 bumps = 1.8
 grain = 11.0
 vary = 0.12
-crag = 3.6
-blocks = [9.0, 6.5]
+crag = 2.0
+blocks = [8.0, 60.0]
 roughness = 1.0
 
 [[shape]]
@@ -517,7 +517,7 @@ blend = 4.0
 bumps = 1.2
 grain = 7.0
 crag = 1.4
-blocks = [4.0, 3.0]
+blocks = [4.0, 34.0]
 roughness = 1.0
 
 [[shape]]
@@ -576,3 +576,81 @@ grain = 7.0
 crag = 1.5
 blocks = [4.5, 3.4]
 roughness = 1.0
+
+[[shape]]
+name = "way in"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.2, 30.0, 3.2]
+path = [[0, -116], [1, -100], [-2, -86], [2, -70], [0, -54], [-3, -40], [0, -28], [0, -16]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 3
+
+[[shape]]
+name = "cave way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[-13, 8], [-20, 16], [-24, 25], [-34, 34], [-44, 43]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 4
+
+[[shape]]
+name = "east way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[14, -4], [26, -16], [42, -27], [62, -33], [84, -25], [104, -10], [122, -2], [142, 0]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 5
+
+[[shape]]
+name = "north way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[4, 14], [10, 28], [6, 48], [12, 70], [4, 92], [2, 114], [0, 142]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 6
+
+[[shape]]
+name = "west way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[-15, -3], [-34, -12], [-56, -10], [-80, -18], [-104, -10], [-124, -3], [-142, 0]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 7
+
+[[shape]]
+name = "shore way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [2.4, 30.0, 2.4]
+path = [[2, -70], [18, -84], [24, -104], [20, -126], [10, -140]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 8

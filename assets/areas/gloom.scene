@@ -1945,6 +1945,8 @@ steep = 30.0
 vary = 0.5
 lean = 0.5
 sway = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "moss-2"
@@ -1963,6 +1965,8 @@ steep = 30.0
 vary = 0.5
 lean = 0.5
 sway = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "moss-3"
@@ -1981,6 +1985,8 @@ steep = 30.0
 vary = 0.5
 lean = 0.5
 sway = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "moss-4"
@@ -1999,6 +2005,8 @@ steep = 30.0
 vary = 0.5
 lean = 0.5
 sway = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "moss-5"
@@ -2017,6 +2025,8 @@ steep = 30.0
 vary = 0.5
 lean = 0.5
 sway = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "stones-1"
@@ -2165,6 +2175,8 @@ steep = 40.0
 vary = 0.35
 sway = 0.5
 lean = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "dress-wide-2"
@@ -2181,6 +2193,8 @@ steep = 40.0
 vary = 0.35
 sway = 0.5
 lean = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "dress-wide-3"
@@ -2197,6 +2211,8 @@ steep = 40.0
 vary = 0.35
 sway = 0.5
 lean = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "dress-wide-4"
@@ -2213,6 +2229,8 @@ steep = 40.0
 vary = 0.35
 sway = 0.5
 lean = 0.7
+tint = [0.1, 0.1, 0.42]
+drift = 0.5
 
 [[entity]]
 id = "dress-fern"

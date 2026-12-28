@@ -69,8 +69,8 @@ grain = 9.0
 vary = 0.16
 texture = "strata"
 top_texture = "sand"
-crag = 2.4
-blocks = [7.0, 3.2]
+crag = 1.5
+blocks = [6.0, 60.0]
 
 [[shape]]
 form = "drum"
@@ -88,8 +88,8 @@ grain = 9.0
 vary = 0.16
 texture = "strata"
 top_texture = "sand"
-crag = 2.4
-blocks = [7.0, 3.2]
+crag = 1.5
+blocks = [6.0, 60.0]
 
 [[shape]]
 form = "drum"
@@ -107,8 +107,8 @@ grain = 9.0
 vary = 0.16
 texture = "strata"
 top_texture = "sand"
-crag = 2.4
-blocks = [7.0, 3.2]
+crag = 1.5
+blocks = [6.0, 60.0]
 
 [[shape]]
 form = "drum"
@@ -126,8 +126,8 @@ grain = 9.0
 vary = 0.16
 texture = "strata"
 top_texture = "sand"
-crag = 2.4
-blocks = [7.0, 3.2]
+crag = 1.5
+blocks = [6.0, 60.0]
 
 [[shape]]
 form = "drum"
@@ -145,8 +145,8 @@ grain = 9.0
 vary = 0.16
 texture = "strata"
 top_texture = "sand"
-crag = 2.4
-blocks = [7.0, 3.2]
+crag = 1.5
+blocks = [6.0, 60.0]
 
 [[shape]]
 form = "drum"
@@ -164,8 +164,8 @@ grain = 9.0
 vary = 0.16
 texture = "strata"
 top_texture = "sand"
-crag = 2.4
-blocks = [7.0, 3.2]
+crag = 1.5
+blocks = [6.0, 60.0]
 
 [[shape]]
 form = "drum"
@@ -183,8 +183,8 @@ grain = 9.0
 vary = 0.16
 texture = "strata"
 top_texture = "sand"
-crag = 2.4
-blocks = [7.0, 3.2]
+crag = 1.5
+blocks = [6.0, 60.0]
 
 [[shape]]
 form = "drum"
@@ -202,8 +202,8 @@ grain = 9.0
 vary = 0.16
 texture = "strata"
 top_texture = "sand"
-crag = 2.4
-blocks = [7.0, 3.2]
+crag = 1.5
+blocks = [6.0, 60.0]
 
 [[shape]]
 form = "drum"
@@ -221,8 +221,8 @@ grain = 9.0
 vary = 0.16
 texture = "strata"
 top_texture = "sand"
-crag = 2.4
-blocks = [7.0, 3.2]
+crag = 1.5
+blocks = [6.0, 60.0]
 
 [[shape]]
 form = "drum"
@@ -403,7 +403,7 @@ grain = 7.0
 texture = "strata"
 top_texture = "sand"
 crag = 1.5
-blocks = [4.5, 3.0]
+blocks = [4.5, 34.0]
 
 [[shape]]
 form = "ball"
