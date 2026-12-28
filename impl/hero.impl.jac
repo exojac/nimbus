@@ -405,10 +405,12 @@ impl Hero.regard {
         off = math.atan2(math.sin(off), math.cos(off));
         run.facing += math.degrees(off) * (1.0 - math.exp(-STEP * 9.0));
         camera.pitch += (-0.14 - camera.pitch) * (1.0 - math.exp(-STEP * 3.0));
-    } elif wide > 0.0 and camera.rested > 0.7 {
+    } elif wide > 0.0 and (camera.rested > 0.7 or self.room < 0.9) {
         off = math.atan2(x - run.at[0], z - run.at[2]) - camera.yaw;
         off = math.atan2(math.sin(off), math.cos(off));
-        camera.yaw += off * (1.0 - math.exp(-STEP * 1.8));
+        off += 0.24 if off < 0.0 else -0.24;
+        rate = 5.0 if self.room < 0.9 else 1.8;
+        camera.yaw += off * (1.0 - math.exp(-STEP * rate));
     }
 }
 
@@ -432,7 +434,7 @@ impl Hero.clearing -> float {
     if enters <= 0.0 or enters >= long {
         return 1.0;
     }
-    return max(1.5, enters - 0.3) / long;
+    return max(2.4, enters - 0.3) / long;
 }
 
 impl Hero.eye -> Perspective {
@@ -443,6 +445,8 @@ impl Hero.eye -> Perspective {
         seen.x = fx + (seen.x - fx) * self.room;
         seen.y = fy + (seen.y - fy) * self.room;
         seen.z = fz + (seen.z - fz) * self.room;
+        seen.y += 1.5 * (1.0 - self.room);
+        seen.pitch -= 0.3 * (1.0 - self.room);
     }
     seen.fov += 0.16 * self.wide;
     if self.shake > 0.0 {
