@@ -1,11 +1,37 @@
 format = 1
-detail = 0.06
+detail = 0.03
 
 [[shape]]
 form = "ball"
 at = [0.0, 0.0, 0.0]
-size = [0.6, 0.6, 0.6]
-color = "#ff5fa8"
-roughness = 0.3
-coat = 1.0
-glow = 2.2
+size = [0.576, 0.576, 0.576]
+color = "#fff0fa"
+glow = 6.0
+
+[[shape]]
+form = "ring"
+at = [0.0, 0.0, 0.0]
+turn = [0.0, 24.0, 0.0]
+size = [1.184, 0.112, 1.184]
+color = "#ff2fa0"
+glow = 2.4
+apart = true
+
+[[shape]]
+form = "ring"
+at = [0.0, 0.0, 0.0]
+turn = [90.0, 66.0, 0.0]
+size = [1.024, 0.096, 1.024]
+color = "#b04dff"
+glow = 2.4
+apart = true
+
+[[shape]]
+form = "leaves"
+at = [0.0, 0.0, 0.0]
+size = [0.704, 0.704, 0.704]
+ends = [0.416, 0.144]
+blades = 60
+color = "#ff2f9a"
+top = "#ff5cb8"
+glow = 1.7

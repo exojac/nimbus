@@ -1,6 +1,46 @@
 format = 1
 start = "idle"
 
+[[loose]]
+joint = "mane_l"
+ahead = [-0.3, 1.0, -0.2]
+long = 1.3
+stiff = 95.0
+damp = 6.0
+limit = 26.0
+
+[[loose]]
+joint = "mane_r"
+ahead = [0.3, 1.0, -0.2]
+long = 1.3
+stiff = 95.0
+damp = 6.0
+limit = 26.0
+
+[[loose]]
+joint = "haunch_l"
+ahead = [-1.0, -0.3, 0.1]
+long = 1.3
+stiff = 120.0
+damp = 7.0
+limit = 16.0
+
+[[loose]]
+joint = "haunch_r"
+ahead = [1.0, -0.3, 0.1]
+long = 1.3
+stiff = 120.0
+damp = 7.0
+limit = 16.0
+
+[[loose]]
+joint = "crown"
+ahead = [0.0, 1.0, 0.0]
+long = 0.8
+stiff = 240.0
+damp = 9.0
+limit = 12.0
+
 [[act]]
 name = "idle"
 clip = "idle"
@@ -8,7 +48,7 @@ clip = "idle"
 [[turn]]
 to = "idle"
 when = "idle"
-fade = 0.12
+fade = 0.18
 
 [[act]]
 name = "draw"
@@ -18,17 +58,37 @@ loop = false
 [[turn]]
 to = "draw"
 when = "draw"
-fade = 0.12
+fade = 0.1
 
 [[act]]
-name = "slam"
-clip = "slam"
+name = "leap"
+clip = "leap"
 loop = false
 
 [[turn]]
-to = "slam"
-when = "slam"
-fade = 0.12
+to = "leap"
+when = "leap"
+fade = 0.05
+
+[[act]]
+name = "land"
+clip = "land"
+loop = false
+
+[[turn]]
+to = "land"
+when = "land"
+fade = 0.03
+
+[[act]]
+name = "aim"
+clip = "aim"
+loop = false
+
+[[turn]]
+to = "aim"
+when = "aim"
+fade = 0.1
 
 [[act]]
 name = "charge"
@@ -37,7 +97,7 @@ clip = "charge"
 [[turn]]
 to = "charge"
 when = "charge"
-fade = 0.12
+fade = 0.08
 
 [[act]]
 name = "roar"
@@ -46,7 +106,37 @@ clip = "roar"
 [[turn]]
 to = "roar"
 when = "roar"
-fade = 0.12
+fade = 0.08
+
+[[act]]
+name = "volley"
+clip = "volley"
+loop = false
+
+[[turn]]
+to = "volley"
+when = "volley"
+fade = 0.08
+
+[[act]]
+name = "throw_a"
+clip = "throw_a"
+loop = false
+
+[[turn]]
+to = "throw_a"
+when = "throw_a"
+fade = 0.03
+
+[[act]]
+name = "throw_b"
+clip = "throw_b"
+loop = false
+
+[[turn]]
+to = "throw_b"
+when = "throw_b"
+fade = 0.03
 
 [[act]]
 name = "stun"
@@ -56,3 +146,35 @@ clip = "stun"
 to = "stun"
 when = "stun"
 fade = 0.12
+
+[[act]]
+name = "hit"
+clip = "hit"
+loop = false
+
+[[turn]]
+to = "hit"
+when = "hit"
+fade = 0.03
+
+[[act]]
+name = "end"
+clip = "end"
+loop = false
+
+[[turn]]
+to = "end"
+when = "end"
+fade = 0.08
+
+[[turn]]
+from = "land"
+to = "idle"
+when = "done"
+fade = 0.16
+
+[[turn]]
+from = "hit"
+to = "idle"
+when = "done"
+fade = 0.16

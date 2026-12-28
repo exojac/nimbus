@@ -77,6 +77,11 @@ impl Hero.jumps(stage: Stage, pad: Pad, tale: Tale) {
     }
     wish = self.camera.ahead(pad.move_x, pad.move_y);
     stood = run.grounded;
+    (vx, _, vz) = run.velocity;
+    if stood and wish[0] * vx + wish[1] * vz < -3.5 {
+        stage.perform("hero").cue("skid");
+        stage.puff(stage.effect("dust"), run.at);
+    }
     run.run(wish, STEP, leaps, pad.held("jump"));
     if stood
         and not run.grounded
@@ -101,6 +106,9 @@ impl Hero.jumps(stage: Stage, pad: Pad, tale: Tale) {
     }
     if run.landed {
         self.stood = 0.0;
+        if self.fell > 5.0 {
+            stage.perform("hero").cue("land");
+        }
         self.springing -= min(6.5, 1.4 + self.fell * 0.24);
         self.press = max(self.press, min(1.0, self.fell * 0.07));
         if self.fell > 15.0 {
@@ -328,10 +336,11 @@ impl Hero.show(stage: Stage) {
     run = self.run;
     self.move_like_life(stage);
     (wide, tall) = (1.0 - self.spring * 0.45, 1.0 + self.spring);
+    self.emote(stage);
     stage.place(
         "hero",
         run.at,
-        (run.facing, min(9.0, run.pace() * 0.9) if run.grounded else 0.0, self.tilt),
+        (self.faces, min(9.0, run.pace() * 0.9) if run.grounded else 0.0, self.tilt),
         (wide, tall, wide),
     );
     act = stage.perform("hero");
@@ -342,9 +351,7 @@ impl Hero.show(stage: Stage) {
     act.values["swimming"] = 1.0 if self.swimming else 0.0;
     act.values["sitting"] = 1.0 if self.resting else 0.0;
     act.values["cheering"] = 1.0 if self.cheer > 0.0 else 0.0;
-    act.values["clinging"] = 1.0
-        if run.wall is not None and run.velocity[1] < 0.0 and not run.grounded
-        else 0.0;
+    act.values["clinging"] = 1.0 if self.clings() else 0.0;
     if self.swung > 0.0 {
         stage.place(
             "slash",
@@ -383,6 +390,68 @@ impl Hero.move_like_life(stage: Stage) {
     } else {
         self.strode = 1.2;
     }
+}
+
+impl Hero.clings -> bool {
+    run = self.run;
+    return run.wall is not None and run.velocity[1] < 0.0 and not run.grounded;
+}
+
+impl Hero.emote(stage: Stage) {
+    run = self.run;
+    act = stage.perform("hero");
+    self.faces = run.facing;
+    wall = run.wall;
+    if self.clings() and wall is not None {
+        self.faces = math.degrees(math.atan2(-wall[0], -wall[2]));
+    }
+    still = run.grounded and run.pace() < 0.3 and not self.busy();
+    self.idled = self.idled + STEP if still else 0.0;
+    if self.idled > 6.5 {
+        self.idled = -4.0;
+        act.cue("stretch");
+    }
+    if "eyes" not in act.over {
+        act.over["eyes"] = Performer(act.rig, act.clips, lone("blink"));
+    }
+    act.over["eyes"].share = 1.0 if act.act() in ["go", "rise", "sit", "swim"] else 0.0;
+    self.look_about(stage);
+}
+
+impl Hero.look_about(stage: Stage) {
+    (x, y, z) = self.run.at;
+    turn = math.radians(self.faces);
+    (goal, best) = (self.seen, 9.0);
+    (bx, by_, bz, wide) = self.bulk;
+    if wide > 0.0 {
+        (goal, best) = ((bx, by_ + 0.6, bz), 0.0);
+    } else {
+        for part in ["Foe", "Moon", "Gift", "Heart", "Talk", "Piece"] {
+            for actor in stage.near((x, y, z), best, part) {
+                if actor.id not in stage.now {
+                    continue;
+                }
+                (px, py, pz) = stage.now[actor.id].at;
+                far = math.dist((px, py, pz), (x, y, z));
+                ahead = (px - x) * math.sin(turn) + (pz - z) * math.cos(turn);
+                if 0.6 < far < best and ahead > -0.15 * far {
+                    (goal, best) = ((px, py + 0.5, pz), far);
+                }
+            }
+        }
+    }
+    calm = self.busy() or self.dashing > 0.0 or self.swimming or self.clings();
+    want = 0.85 if best < 9.0 and not calm else 0.0;
+    self.curious += (want - self.curious) * 0.09;
+    if want > 0.0 {
+        ease = 0.16 if self.curious > 0.1 else 1.0;
+        self.seen = (
+            self.seen[0] + (goal[0] - self.seen[0]) * ease,
+            self.seen[1] + (goal[1] - self.seen[1]) * ease,
+            self.seen[2] + (goal[2] - self.seen[2]) * ease,
+        );
+    }
+    stage.perform("hero").gaze = Gaze("head", self.seen, 0.95, self.curious);
 }
 
 impl Hero.follow(stage: Stage) {

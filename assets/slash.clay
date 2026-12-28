@@ -1,17 +1,33 @@
 format = 1
-detail = 0.035
+detail = 0.03
 
 [[shape]]
 form = "ball"
 at = [0.0, 0.0, 0.0]
-size = [3.6, 0.09, 3.6]
-color = "#fff0b0"
-glow = 3.2
+size = [3.7, 0.07, 3.7]
+color = "#ffe9a0"
+glow = 7.0
 
 [[shape]]
 form = "ball"
-at = [0.0, 0.0, -0.42]
-size = [3.5, 1.0, 3.3]
+at = [0.0, 0.0, -0.2]
+size = [3.62, 1.0, 3.5]
 color = "#ffd45a"
 cut = true
-glow = 1.4
+glow = 7.0
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.03, -0.12]
+size = [3.0, 0.05, 3.0]
+color = "#8fdcff"
+glow = 4.0
+apart = true
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.03, -0.24]
+size = [2.96, 1.0, 2.92]
+color = "#8fdcff"
+cut = true
+glow = 4.0

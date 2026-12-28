@@ -41,7 +41,11 @@ impl Orbs.step(stage: Stage, hero: Hero) {
         (x, y, z) = orb.at;
         (vx, vy, vz) = orb.speed;
         orb.at = (x + vx * STEP, y + vy * STEP, z + vz * STEP);
-        stage.place(orb.id, orb.at);
+        spin = orb.left * 400.0;
+        stage.place(orb.id, orb.at, (spin, spin * 0.6, 0.0));
+        if int(orb.left * 60.0) % 3 == 0 {
+            stage.puff(stage.effect("trail"), orb.at);
+        }
         stage.light(orb.id, Lamp(*orb.at, 11.0, 16.0, 4.0, 10.0, radius=0.4));
         if math.dist(orb.at, chest) < 0.85 {
             hero.hurt(stage, orb.at);
