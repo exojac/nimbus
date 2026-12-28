@@ -435,9 +435,9 @@ texture = "strata"
 name = "cave tunnel"
 cut = true
 blend = 1.5
-crag = 0.8
+crag = 0.45
 blocks = [6.0, 5.0]
-ledges = [5.2, 1.5]
+ledges = [5.6, 1.1]
 
 [[shape]]
 form = "limb"
@@ -449,9 +449,9 @@ texture = "strata"
 name = "cave tunnel east"
 cut = true
 blend = 1.5
-crag = 0.8
+crag = 0.45
 blocks = [6.0, 5.0]
-ledges = [5.2, 1.5]
+ledges = [5.6, 1.1]
 
 [[shape]]
 form = "drum"
@@ -476,9 +476,9 @@ texture = "strata"
 name = "cave south"
 cut = true
 blend = 1.2
-crag = 0.8
+crag = 0.45
 blocks = [6.0, 5.0]
-ledges = [5.2, 1.5]
+ledges = [5.6, 1.1]
 
 [[shape]]
 name = "ramp south"
