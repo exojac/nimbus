@@ -2027,6 +2027,41 @@ lean = 0.5
 trunk = 0.8
 
 [[entity]]
+id = "rubble-chips"
+name = "Chips under the cliffs"
+
+[entity.Scatter]
+mesh = "crumb_frost"
+ground = "frost"
+density = 9.00
+seed = 81
+lowest = 15.0
+steep = 38.0
+vary = 1.0
+sway = 0
+lean = 0.8
+foot = 1.6
+sink = 0.08
+
+[[entity]]
+id = "rubble-slabs"
+name = "Fallen slabs"
+
+[entity.Scatter]
+mesh = "slab_frost"
+ground = "frost"
+density = 1.00
+seed = 82
+lowest = 15.0
+steep = 34.0
+vary = 0.9
+sway = 0
+lean = 0.6
+foot = 2.6
+trunk = 1.6
+sink = 0.3
+
+[[entity]]
 id = "mark-cabin"
 name = "The cabin"
 at = [30.0, 90.0, -72.0]
@@ -2052,3 +2087,241 @@ mesh = "cabin"
 [entity.Body]
 
 [entity.Stand]
+
+[[entity]]
+id = "mark-rail-0"
+name = "A fence"
+at = [15.5, 90.0, -82.0]
+turn = [-53.1, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-1"
+name = "A fence"
+at = [18.5, 90.0, -78.0]
+turn = [-53.1, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-2"
+name = "A fence"
+at = [20.33, 90.0, -74.0]
+turn = [-80.5, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-3"
+name = "A fence"
+at = [21.0, 90.0, -70.0]
+turn = [-80.5, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-4"
+name = "A fence"
+at = [21.67, 90.0, -66.0]
+turn = [-80.5, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-0"
+name = "A fence"
+at = [40.67, 90.0, -78.33]
+turn = [-68.2, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-1"
+name = "A fence"
+at = [42.0, 90.0, -75.0]
+turn = [-68.2, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-2"
+name = "A fence"
+at = [43.33, 90.0, -71.67]
+turn = [-68.2, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-3"
+name = "A fence"
+at = [43.33, 90.0, -68.33]
+turn = [-111.8, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-4"
+name = "A fence"
+at = [42.0, 90.0, -65.0]
+turn = [-111.8, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-b-5"
+name = "A fence"
+at = [40.67, 90.0, -61.67]
+turn = [-111.8, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-0"
+name = "A fence"
+at = [-14.67, 90.0, -68.0]
+turn = [-108.4, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-1"
+name = "A fence"
+at = [-16.0, 90.0, -64.0]
+turn = [-108.4, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-2"
+name = "A fence"
+at = [-17.33, 90.0, -60.0]
+turn = [-108.4, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-3"
+name = "A fence"
+at = [-17.67, 90.0, -56.0]
+turn = [-80.5, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-4"
+name = "A fence"
+at = [-17.0, 90.0, -52.0]
+turn = [-80.5, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-rail-c-5"
+name = "A fence"
+at = [-16.33, 90.0, -48.0]
+turn = [-80.5, 0.0, 0.0]
+
+[entity.Model]
+mesh = "snowfence"
+
+[entity.Body]
+
+[entity.Stand]
+
+[[entity]]
+id = "mark-drifts"
+name = "Drifts"
+
+[entity.Scatter]
+mesh = "drift"
+ground = "frost"
+density = 1.1
+seed = 91
+lowest = 18.0
+steep = 22.0
+vary = 0.8
+lean = 1.0
+sink = 0.12
+clump = 0.9
+breadth = 26.0

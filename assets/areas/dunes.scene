@@ -1908,6 +1908,41 @@ clump = 0.95
 breadth = 18.0
 
 [[entity]]
+id = "rubble-chips"
+name = "Chips under the cliffs"
+
+[entity.Scatter]
+mesh = "crumb_dunes"
+ground = "dunes"
+density = 9.00
+seed = 81
+lowest = 1.0
+steep = 38.0
+vary = 1.0
+sway = 0
+lean = 0.8
+foot = 1.6
+sink = 0.08
+
+[[entity]]
+id = "rubble-slabs"
+name = "Fallen slabs"
+
+[entity.Scatter]
+mesh = "slab_dunes"
+ground = "dunes"
+density = 1.00
+seed = 82
+lowest = 1.0
+steep = 34.0
+vary = 0.9
+sway = 0
+lean = 0.6
+foot = 2.6
+trunk = 1.6
+sink = 0.3
+
+[[entity]]
 id = "mark-ribs"
 name = "Bones in the sand"
 at = [-78.0, 90.0, -44.0]

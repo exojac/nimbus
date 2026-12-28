@@ -259,6 +259,9 @@ impl Hero.connect(stage: Stage, count: int) {
     self.light = min(LIGHT, self.light + 1);
     self.shake = max(self.shake, 0.1);
     stage.puff(stage.effect("clash"), blow.at);
+    stage.puff(stage.effect("smite"), blow.at);
+    self.hit = 0.09;
+    self.hit_at = blow.at;
     stage.tone(1250.0, 700.0, 0.07, "square", 0.05);
     if blow.down {
         self.bounce(stage, 2.6);
