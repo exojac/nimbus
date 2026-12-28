@@ -40,7 +40,7 @@ exojac test           # plays every kingdom, 32 tests
 | Slam | Right click or C | Left shoulder |
 | Use, rest | E | Left trigger |
 | Travel to another bench, while resting | T | Right trigger |
-| Picture: low, medium, high or ultra | V | Back |
+| Picture: auto, low, medium, high or ultra. Auto starts at high and goes down if the graphics card cannot keep up | V | Back |
 | Pause, full screen | P, F | Start |
 
 ## Where things are
