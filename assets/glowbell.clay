@@ -1,0 +1,67 @@
+format = 1
+detail = 0.025
+
+[[shape]]
+form = "limb"
+at = [0.14, -0.05, 0.0]
+to = [0.224, 0.607, 0.0]
+ends = [0.016, 0.012]
+color = "#2b5a6a"
+leaf = 0.6
+
+[[shape]]
+form = "drum"
+at = [0.224, 0.577, 0.0]
+size = [0.13, 0.13, 0.13]
+tip = 0.35
+round = 0.03
+color = "#6ff0ff"
+glow = 1.6
+leaf = 0.8
+apart = true
+
+[[shape]]
+form = "limb"
+at = [-0.103, -0.05, 0.095]
+to = [-0.165, 0.791, 0.151]
+ends = [0.016, 0.012]
+color = "#2b5a6a"
+leaf = 0.6
+
+[[shape]]
+form = "drum"
+at = [-0.165, 0.761, 0.151]
+size = [0.13, 0.13, 0.13]
+tip = 0.35
+round = 0.03
+color = "#6ff0ff"
+glow = 1.6
+leaf = 0.8
+apart = true
+
+[[shape]]
+form = "limb"
+at = [0.012, -0.05, -0.139]
+to = [0.02, 0.582, -0.223]
+ends = [0.016, 0.012]
+color = "#2b5a6a"
+leaf = 0.6
+
+[[shape]]
+form = "drum"
+at = [0.02, 0.552, -0.223]
+size = [0.13, 0.13, 0.13]
+tip = 0.35
+round = 0.03
+color = "#6ff0ff"
+glow = 1.6
+leaf = 0.8
+apart = true
+
+[[shape]]
+form = "tuft"
+size = [0.5, 0.28, 0.5]
+blades = 14
+color = "#241f5a"
+top = "#3f9fa8"
+leaf = 0.7

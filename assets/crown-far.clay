@@ -1,5 +1,5 @@
 format = 1
-detail = 4.0
+detail = 2.6
 
 [[shape]]
 form = "drum"
@@ -15,6 +15,8 @@ blend = 3.0
 vary = 0.12
 bumps = 0.4
 grain = 8.0
+texture = "rock"
+top_texture = "rock"
 
 [[shape]]
 form = "drum"
@@ -29,6 +31,9 @@ blend = 5.0
 bumps = 2.0
 grain = 9.0
 vary = 0.14
+texture = "rock"
+crag = 2.6
+blocks = [5.0, 6.0]
 
 [[shape]]
 form = "drum"
@@ -42,19 +47,21 @@ cut = true
 form = "drum"
 at = [0.0, 3.2, 0.0]
 size = [50.0, 1.8, 50.0]
-color = "#d8cbe8"
+color = "#5d4b92"
 name = "arena floor"
 round = 0.4
 vary = 0.05
+texture = "stone"
 
 [[shape]]
 form = "ring"
 at = [0.0, 4.1, 0.0]
 size = [50.6, 0.8, 50.6]
-color = "#ffcf3f"
+color = "#5d4b92"
 name = "arena rim"
 metal = 0.4
 roughness = 0.4
+texture = "stone"
 
 [[shape]]
 form = "drum"
@@ -70,6 +77,8 @@ blend = 3.0
 vary = 0.12
 bumps = 0.4
 grain = 8.0
+texture = "rock"
+top_texture = "rock"
 
 [[shape]]
 form = "drum"
@@ -84,6 +93,9 @@ blend = 5.0
 bumps = 2.0
 grain = 9.0
 vary = 0.14
+texture = "rock"
+crag = 2.6
+blocks = [5.0, 6.0]
 
 [[shape]]
 form = "drum"
@@ -99,6 +111,8 @@ blend = 3.0
 vary = 0.12
 bumps = 0.4
 grain = 8.0
+texture = "rock"
+top_texture = "rock"
 
 [[shape]]
 form = "drum"
@@ -113,6 +127,9 @@ blend = 5.0
 bumps = 2.0
 grain = 9.0
 vary = 0.14
+texture = "rock"
+crag = 2.6
+blocks = [5.0, 6.0]
 
 [[shape]]
 form = "drum"
@@ -128,6 +145,8 @@ blend = 3.0
 vary = 0.12
 bumps = 0.4
 grain = 8.0
+texture = "rock"
+top_texture = "rock"
 
 [[shape]]
 form = "drum"
@@ -142,73 +161,83 @@ blend = 5.0
 bumps = 2.0
 grain = 9.0
 vary = 0.14
+texture = "rock"
+crag = 2.6
+blocks = [5.0, 6.0]
 
 [[shape]]
 form = "drum"
 at = [0.0, 9.0, 26.5]
 size = [3.4, 14.0, 3.4]
-color = "#c9b8de"
+color = "#9d86cc"
 name = "crown spike"
 tip = 0.35
 round = 0.3
 blend = 0.6
+texture = "ice"
 
 [[shape]]
 form = "drum"
 at = [17.072, 9.0, 20.268]
 size = [3.4, 14.0, 3.4]
-color = "#c9b8de"
+color = "#9d86cc"
 name = "crown spike"
 tip = 0.35
 round = 0.3
 blend = 0.6
+texture = "ice"
 
 [[shape]]
 form = "drum"
 at = [26.114, 9.0, 4.504]
 size = [3.4, 14.0, 3.4]
-color = "#c9b8de"
+color = "#9d86cc"
 name = "crown spike"
 tip = 0.35
 round = 0.3
 blend = 0.6
+texture = "ice"
 
 [[shape]]
 form = "drum"
 at = [22.875, 9.0, -13.378]
 size = [3.4, 14.0, 3.4]
-color = "#c9b8de"
+color = "#9d86cc"
 name = "crown spike"
 tip = 0.35
 round = 0.3
 blend = 0.6
+texture = "ice"
 
 [[shape]]
 form = "drum"
 at = [-22.832, 9.0, -13.451]
 size = [3.4, 14.0, 3.4]
-color = "#c9b8de"
+color = "#9d86cc"
 name = "crown spike"
 tip = 0.35
 round = 0.3
 blend = 0.6
+texture = "ice"
 
 [[shape]]
 form = "drum"
 at = [-26.129, 9.0, 4.421]
 size = [3.4, 14.0, 3.4]
-color = "#c9b8de"
+color = "#9d86cc"
 name = "crown spike"
 tip = 0.35
 round = 0.3
 blend = 0.6
+texture = "ice"
 
 [[shape]]
 form = "drum"
 at = [-17.136, 9.0, 20.214]
 size = [3.4, 14.0, 3.4]
-color = "#c9b8de"
+color = "#9d86cc"
 name = "crown spike"
 tip = 0.35
 round = 0.3
 blend = 0.6
+texture = "ice"

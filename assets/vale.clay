@@ -11,10 +11,13 @@ rough = 0.24
 shore = 44.0
 seed = 31
 color = "#c98a56"
-top = "#6cc24a"
-steep = 36.0
+top_texture = "grass"
+texture = "strata"
+top = "#587d31"
+steep = 44.0
 vary = 0.1
 grain = 7.0
+roughness = 1.0
 
 [[shape]]
 name = "ground"
@@ -23,12 +26,15 @@ at = [0.0, -5.0, 0.0]
 size = [316.0, 18.0, 312.0]
 round = 6.0
 color = "#c98a56"
-top = "#6cc24a"
-steep = 36.0
+top_texture = "grass"
+texture = "strata"
+top = "#587d31"
+steep = 44.0
 blend = 12.0
 bumps = 2.6
 grain = 34.0
 vary = 0.1
+roughness = 1.0
 
 [[shape]]
 name = "start sky"
@@ -37,8 +43,15 @@ cut = true
 at = [0.0, 24.0, -96.0]
 size = [84.0, 40.0, 84.0]
 tip = 1.7
-color = "#6cc24a"
+color = "#c98a56"
 blend = 14.0
+top = "#587d31"
+texture = "strata"
+top_texture = "grass"
+steep = 44.0
+vary = 0.1
+grain = 7.0
+roughness = 1.0
 
 [[shape]]
 name = "start meadow"
@@ -47,11 +60,14 @@ at = [0.0, -2.0, -104.0]
 size = [72.0, 12.0, 58.0]
 round = 3.0
 color = "#c98a56"
-top = "#7ccb52"
-steep = 36.0
+top_texture = "grass"
+texture = "strata"
+top = "#5f8636"
+steep = 44.0
 blend = 8.0
 vary = 0.08
 grain = 6.0
+roughness = 1.0
 
 [[shape]]
 name = "beach"
@@ -59,6 +75,7 @@ form = "ball"
 at = [0.0, 0.6, -152.0]
 size = [90.0, 7.0, 50.0]
 color = "#f6dda2"
+texture = "sand"
 blend = 7.0
 vary = 0.05
 grain = 3.0
@@ -70,8 +87,15 @@ cut = true
 at = [0.0, 32.0, 0.0]
 size = [72.0, 44.0, 72.0]
 tip = 1.5
-color = "#6cc24a"
+color = "#c98a56"
 blend = 8.0
+top = "#587d31"
+texture = "strata"
+top_texture = "grass"
+steep = 44.0
+vary = 0.1
+grain = 7.0
+roughness = 1.0
 
 [[shape]]
 name = "plaza hill"
@@ -81,11 +105,16 @@ size = [66.0, 16.0, 66.0]
 tip = 0.86
 round = 2.0
 color = "#c98a56"
-top = "#7ccb52"
-steep = 36.0
+top_texture = "grass"
+texture = "strata"
+top = "#5f8636"
+steep = 44.0
 blend = 6.0
 vary = 0.08
 grain = 6.0
+crag = 1.5
+blocks = [4.5, 3.4]
+roughness = 1.0
 
 [[shape]]
 name = "plaza stone"
@@ -94,6 +123,7 @@ at = [0.0, 9.6, 0.0]
 size = [30.0, 2.0, 30.0]
 round = 0.4
 color = "#efe3cf"
+texture = "stone"
 vary = 0.06
 grain = 2.0
 
@@ -103,8 +133,14 @@ form = "ball"
 cut = true
 at = [68.0, 7.0, 22.0]
 size = [66.0, 22.0, 52.0]
-color = "#e9d29a"
+color = "#c98a56"
+texture = "strata"
 blend = 8.0
+top = "#d9c08c"
+top_texture = "sand"
+steep = 30.0
+vary = 0.12
+grain = 6.0
 
 [[shape]]
 name = "river"
@@ -113,8 +149,14 @@ cut = true
 at = [72.0, 3.5, 10.0]
 to = [104.0, 2.5, -120.0]
 ends = [7.0, 7.5]
-color = "#e9d29a"
+color = "#c98a56"
+texture = "strata"
 blend = 6.0
+top = "#d9c08c"
+top_texture = "sand"
+steep = 30.0
+vary = 0.12
+grain = 6.0
 
 [[shape]]
 name = "river mouth"
@@ -123,8 +165,14 @@ cut = true
 at = [104.0, 2.5, -112.0]
 to = [96.0, 1.0, -185.0]
 ends = [7.5, 13.0]
-color = "#e9d29a"
+color = "#c98a56"
+texture = "strata"
 blend = 6.0
+top = "#d9c08c"
+top_texture = "sand"
+steep = 30.0
+vary = 0.12
+grain = 6.0
 
 [[shape]]
 name = "mount root"
@@ -134,12 +182,17 @@ size = [104.0, 36.0, 100.0]
 tip = 0.62
 round = 6.0
 color = "#b97a55"
-top = "#5fb548"
-steep = 38.0
+top_texture = "grass"
+texture = "strata"
+top = "#517531"
+steep = 44.0
 blend = 14.0
 bumps = 2.4
 grain = 19.0
 vary = 0.12
+crag = 2.0
+blocks = [8.0, 60.0]
+roughness = 1.0
 
 [[shape]]
 name = "mount shoulder"
@@ -149,12 +202,17 @@ size = [62.0, 34.0, 60.0]
 tip = 0.58
 round = 5.0
 color = "#b97a55"
-top = "#5fb548"
-steep = 38.0
+top_texture = "grass"
+texture = "strata"
+top = "#517531"
+steep = 44.0
 blend = 9.0
 bumps = 2.2
 grain = 15.0
 vary = 0.12
+crag = 2.0
+blocks = [8.0, 60.0]
+roughness = 1.0
 
 [[shape]]
 name = "mount peak"
@@ -164,12 +222,17 @@ size = [38.0, 32.0, 36.0]
 tip = 0.3
 round = 4.0
 color = "#c58d68"
-top = "#8ed069"
+top_texture = "grass"
+texture = "strata"
+top = "#74944a"
 steep = 42.0
 blend = 7.0
 bumps = 1.8
 grain = 11.0
 vary = 0.12
+crag = 2.0
+blocks = [8.0, 60.0]
+roughness = 1.0
 
 [[shape]]
 name = "cave mouth"
@@ -177,13 +240,16 @@ form = "limb"
 cut = true
 at = [-34.0, 12.0, 34.0]
 to = [-66.0, 12.0, 62.0]
-ends = [5.0, 6.0]
-color = "#7b5a86"
+ends = [5.7, 6.7]
+color = "#75697c"
+texture = "rock"
 blend = 1.5
 roughness = 1.0
 bumps = 0.7
 grain = 5.0
 vary = 0.15
+crag = 0.8
+blocks = [2.4, 2.0]
 
 [[shape]]
 name = "cave hall"
@@ -191,12 +257,15 @@ form = "ball"
 cut = true
 at = [-84.0, 17.0, 76.0]
 size = [46.0, 24.0, 42.0]
-color = "#7b5a86"
+color = "#75697c"
+texture = "rock"
 blend = 3.0
 roughness = 1.0
 bumps = 1.8
 grain = 7.0
 vary = 0.25
+crag = 2.0
+blocks = [4.5, 4.0]
 
 [[shape]]
 name = "cave floor"
@@ -204,11 +273,13 @@ form = "drum"
 at = [-84.0, 5.0, 76.0]
 size = [44.0, 6.0, 40.0]
 round = 1.0
-color = "#6f5480"
-coat = 0.5
-top = "#8f73a6"
+color = "#75697c"
+top_texture = "soil"
+texture = "rock"
+coat = 0.12
+top = "#6d6a78"
 blend = 2.0
-roughness = 0.3
+roughness = 0.8
 bumps = 0.35
 grain = 5.0
 vary = 0.2
@@ -219,13 +290,16 @@ form = "limb"
 cut = true
 at = [-84.0, 13.0, 84.0]
 to = [-108.0, 12.0, 142.0]
-ends = [5.0, 6.0]
-color = "#7b5a86"
+ends = [5.7, 6.7]
+color = "#75697c"
+texture = "rock"
 blend = 1.5
 roughness = 1.0
 bumps = 0.7
 grain = 5.0
 vary = 0.15
+crag = 0.8
+blocks = [2.4, 2.0]
 
 [[shape]]
 name = "cave column 1"
@@ -233,12 +307,15 @@ form = "limb"
 at = [-65.4, 6.0, 82.2]
 to = [-64.4, 22.0, 82.8]
 ends = [2.4, 1.9]
-color = "#6d4f7c"
+color = "#75697c"
+texture = "rock"
 blend = 3.0
 roughness = 1.0
 bumps = 0.35
 grain = 2.5
 vary = 0.2
+crag = 0.9
+blocks = [2.4, 2.0]
 
 [[shape]]
 name = "cave column 2"
@@ -246,12 +323,15 @@ form = "limb"
 at = [-101.5, 6.0, 85.2]
 to = [-100.5, 22.0, 85.8]
 ends = [2.4, 1.9]
-color = "#6d4f7c"
+color = "#75697c"
+texture = "rock"
 blend = 3.0
 roughness = 1.0
 bumps = 0.35
 grain = 2.5
 vary = 0.2
+crag = 0.9
+blocks = [2.4, 2.0]
 
 [[shape]]
 name = "cave column 3"
@@ -259,12 +339,15 @@ form = "limb"
 at = [-103.2, 6.0, 74.5]
 to = [-102.2, 22.0, 75.1]
 ends = [2.4, 1.9]
-color = "#6d4f7c"
+color = "#75697c"
+texture = "rock"
 blend = 3.0
 roughness = 1.0
 bumps = 0.35
 grain = 2.5
 vary = 0.2
+crag = 0.9
+blocks = [2.4, 2.0]
 
 [[shape]]
 name = "cave column 4"
@@ -272,12 +355,15 @@ form = "limb"
 at = [-98.6, 6.0, 62.6]
 to = [-97.6, 22.0, 63.2]
 ends = [2.4, 1.9]
-color = "#6d4f7c"
+color = "#75697c"
+texture = "rock"
 blend = 3.0
 roughness = 1.0
 bumps = 0.35
 grain = 2.5
 vary = 0.2
+crag = 0.9
+blocks = [2.4, 2.0]
 
 [[shape]]
 name = "cave column 5"
@@ -285,12 +371,15 @@ form = "limb"
 at = [-86.8, 6.0, 58.1]
 to = [-85.8, 22.0, 58.7]
 ends = [2.4, 1.9]
-color = "#6d4f7c"
+color = "#75697c"
+texture = "rock"
 blend = 3.0
 roughness = 1.0
 bumps = 0.35
 grain = 2.5
 vary = 0.2
+crag = 0.9
+blocks = [2.4, 2.0]
 
 [[shape]]
 name = "cave column 6"
@@ -298,12 +387,15 @@ form = "limb"
 at = [-74.3, 6.0, 92.7]
 to = [-73.3, 22.0, 93.3]
 ends = [2.4, 1.9]
-color = "#6d4f7c"
+color = "#75697c"
+texture = "rock"
 blend = 3.0
 roughness = 1.0
 bumps = 0.35
 grain = 2.5
 vary = 0.2
+crag = 0.9
+blocks = [2.4, 2.0]
 
 [[shape]]
 name = "cave icicle 1"
@@ -311,7 +403,8 @@ form = "limb"
 at = [-90.0, 29.6, 70.0]
 to = [-90.0, 22.1, 70.0]
 ends = [1.5, 0.3]
-color = "#8a6a9c"
+color = "#75697c"
+texture = "rock"
 coat = 1.0
 blend = 1.5
 roughness = 0.2
@@ -325,7 +418,8 @@ form = "limb"
 at = [-77.0, 29.7, 80.0]
 to = [-77.0, 23.2, 80.0]
 ends = [1.3, 0.3]
-color = "#8a6a9c"
+color = "#75697c"
+texture = "rock"
 coat = 1.0
 blend = 1.5
 roughness = 0.2
@@ -339,7 +433,8 @@ form = "limb"
 at = [-93.0, 28.8, 83.0]
 to = [-93.0, 20.3, 83.0]
 ends = [1.6, 0.3]
-color = "#8a6a9c"
+color = "#75697c"
+texture = "rock"
 coat = 1.0
 blend = 1.5
 roughness = 0.2
@@ -353,7 +448,8 @@ form = "limb"
 at = [-80.0, 29.1, 67.0]
 to = [-80.0, 23.6, 67.0]
 ends = [1.1, 0.3]
-color = "#8a6a9c"
+color = "#75697c"
+texture = "rock"
 coat = 1.0
 blend = 1.5
 roughness = 0.2
@@ -367,7 +463,8 @@ form = "limb"
 at = [-85.0, 28.7, 87.0]
 to = [-85.0, 21.2, 87.0]
 ends = [1.4, 0.3]
-color = "#8a6a9c"
+color = "#75697c"
+texture = "rock"
 coat = 1.0
 blend = 1.5
 roughness = 0.2
@@ -381,7 +478,8 @@ form = "limb"
 at = [-73.0, 28.8, 72.0]
 to = [-73.0, 22.3, 72.0]
 ends = [1.2, 0.3]
-color = "#8a6a9c"
+color = "#75697c"
+texture = "rock"
 coat = 1.0
 blend = 1.5
 roughness = 0.2
@@ -395,7 +493,8 @@ form = "limb"
 at = [-98.0, 28.0, 76.0]
 to = [-98.0, 21.5, 76.0]
 ends = [1.3, 0.3]
-color = "#8a6a9c"
+color = "#75697c"
+texture = "rock"
 coat = 1.0
 blend = 1.5
 roughness = 0.2
@@ -410,11 +509,16 @@ at = [-78.0, 8.0, -46.0]
 turn = [30.0, 0.0, 90.0]
 size = [38.0, 8.0, 38.0]
 color = "#c58a5e"
-top = "#6cc24a"
-steep = 40.0
+top_texture = "grass"
+texture = "strata"
+top = "#587d31"
+steep = 44.0
 blend = 4.0
 bumps = 1.2
 grain = 7.0
+crag = 1.4
+blocks = [4.0, 34.0]
+roughness = 1.0
 
 [[shape]]
 name = "east head"
@@ -424,11 +528,16 @@ size = [40.0, 18.0, 34.0]
 tip = 0.84
 round = 1.5
 color = "#c98a56"
-top = "#6cc24a"
-steep = 36.0
+top_texture = "grass"
+texture = "strata"
+top = "#587d31"
+steep = 44.0
 blend = 5.0
 bumps = 0.7
 grain = 7.0
+crag = 1.5
+blocks = [4.5, 3.4]
+roughness = 1.0
 
 [[shape]]
 name = "north head"
@@ -438,11 +547,16 @@ size = [36.0, 18.0, 40.0]
 tip = 0.84
 round = 1.5
 color = "#c98a56"
-top = "#6cc24a"
-steep = 36.0
+top_texture = "grass"
+texture = "strata"
+top = "#587d31"
+steep = 44.0
 blend = 5.0
 bumps = 0.7
 grain = 7.0
+crag = 1.5
+blocks = [4.5, 3.4]
+roughness = 1.0
 
 [[shape]]
 name = "west head"
@@ -452,8 +566,102 @@ size = [40.0, 18.0, 34.0]
 tip = 0.84
 round = 1.5
 color = "#c98a56"
-top = "#6cc24a"
-steep = 36.0
+top_texture = "grass"
+texture = "strata"
+top = "#587d31"
+steep = 44.0
 blend = 5.0
 bumps = 0.7
 grain = 7.0
+crag = 1.5
+blocks = [4.5, 3.4]
+roughness = 1.0
+
+[[shape]]
+name = "way in"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.2, 30.0, 3.2]
+path = [[0, -116], [1, -100], [-2, -86], [2, -70], [0, -54], [-3, -40], [0, -28], [0, -16]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 3
+
+[[shape]]
+name = "cave way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[-13, 8], [-20, 16], [-24, 25], [-34, 34], [-44, 43]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 4
+
+[[shape]]
+name = "east way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[14, -4], [26, -16], [42, -27], [62, -33], [84, -25], [104, -10], [122, -2], [142, 0]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 5
+
+[[shape]]
+name = "north way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[4, 14], [10, 28], [6, 48], [12, 70], [4, 92], [2, 114], [0, 142]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 6
+
+[[shape]]
+name = "west way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [3.0, 30.0, 3.0]
+path = [[-15, -3], [-34, -12], [-56, -10], [-80, -18], [-104, -10], [-124, -3], [-142, 0]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 7
+
+[[shape]]
+name = "shore way"
+form = "trail"
+at = [0.0, 16.0, 0.0]
+size = [2.4, 30.0, 2.4]
+path = [[2, -70], [18, -84], [24, -104], [20, -126], [10, -140]]
+color = "#a07a52"
+texture = "soil"
+roughness = 1.0
+vary = 0.12
+grain = 4.0
+seed = 8
+
+[[shape]]
+name = "cave floor way"
+form = "trail"
+at = [0.0, 9.0, 0.0]
+size = [4.2, 9.0, 4.2]
+path = [[-44, 43], [-56, 53], [-66, 62], [-75, 70], [-84, 76]]
+color = "#a08e78"
+texture = "sand"
+roughness = 1.0
+seed = 12

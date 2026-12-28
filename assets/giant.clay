@@ -1,107 +1,168 @@
 format = 1
-detail = 0.8
+detail = 0.5
 
 [[shape]]
 form = "limb"
-at = [0.0, -3.0, 0.0]
-to = [1.5, 17.0, 1.0]
-ends = [3.6, 2.0]
-color = "#8a5a35"
-vary = 0.14
-grain = 1.5
+at = [0, -3, 0]
+to = [1.5, 17, 1]
+ends = [3.4, 1.9]
+color = "#6d5038"
+texture = "bark"
+blend = 0
+vary = 0.12
 
 [[shape]]
 form = "limb"
-at = [0.0, 1.5, 0.0]
+at = [0, 1.5, 0]
 to = [7.5, -1.8, 1.5]
 ends = [1.8, 0.6]
-color = "#8a5a35"
+color = "#6d5038"
+texture = "bark"
 blend = 1.2
+vary = 0.12
 
 [[shape]]
 form = "limb"
-at = [0.0, 1.5, 0.0]
-to = [-6.0, -1.8, 4.5]
+at = [0, 1.5, 0]
+to = [-6, -1.8, 4.5]
 ends = [1.8, 0.6]
-color = "#8a5a35"
+color = "#6d5038"
+texture = "bark"
 blend = 1.2
+vary = 0.12
 
 [[shape]]
 form = "limb"
-at = [0.0, 1.5, 0.0]
+at = [0, 1.5, 0]
 to = [-2.25, -1.8, -7.5]
 ends = [1.8, 0.6]
-color = "#8a5a35"
+color = "#6d5038"
+texture = "bark"
 blend = 1.2
+vary = 0.12
 
 [[shape]]
 form = "limb"
-at = [0.0, 1.5, 0.0]
+at = [0, 1.5, 0]
 to = [3.75, -1.8, 6.75]
 ends = [1.8, 0.6]
-color = "#8a5a35"
+color = "#6d5038"
+texture = "bark"
 blend = 1.2
+vary = 0.12
 
 [[shape]]
 form = "limb"
-at = [1.0, 11.0, 1.0]
-to = [10.0, 15.0, -4.0]
+at = [1, 11, 1]
+to = [10, 15, -4]
 ends = [1.2, 0.8]
-color = "#8a5a35"
+color = "#6d5038"
+texture = "bark"
 blend = 1.0
+vary = 0.12
 
 [[shape]]
 form = "limb"
-at = [1.0, 9.0, 1.0]
-to = [-9.0, 13.5, 4.0]
+at = [1, 9, 1]
+to = [-9, 13.5, 4]
 ends = [1.2, 0.8]
-color = "#8a5a35"
+color = "#6d5038"
+texture = "bark"
 blend = 1.0
+vary = 0.12
 
 [[shape]]
 form = "ball"
 at = [2.0, 21.0, 1.0]
-size = [21.0, 10.0, 21.0]
-color = "#2f9450"
-leaf = 0.65
-top = "#93dc5c"
-steep = 58.0
-bumps = 0.8
+size = [20.37, 9.7, 20.37]
+color = "#35591f"
+texture = "leaves"
+leaf = 0.4
+bumps = 0.5
 grain = 4.0
 blend = 0.8
+
+[[shape]]
+form = "leaves"
+at = [2, 21, 1]
+size = [21.0, 10.0, 21.0]
+ends = [0.85, 0.5]
+blades = 9180
+color = "#3a6622"
+top = "#a3bd4c"
+leaf = 0.6
+bumps = 0.12
+roughness = 0.55
+seed = 0
 
 [[shape]]
 form = "ball"
 at = [11.0, 16.5, -5.0]
-size = [13.0, 6.0, 13.0]
-color = "#2f9450"
-leaf = 0.65
-top = "#93dc5c"
-steep = 58.0
-bumps = 0.8
+size = [12.61, 5.82, 12.61]
+color = "#35591f"
+texture = "leaves"
+leaf = 0.4
+bumps = 0.5
 grain = 4.0
 blend = 0.8
+
+[[shape]]
+form = "leaves"
+at = [11, 16.5, -5]
+size = [13.0, 6.0, 13.0]
+ends = [0.85, 0.5]
+blades = 4050
+color = "#3a6622"
+top = "#a3bd4c"
+leaf = 0.6
+bumps = 0.12
+roughness = 0.55
+seed = 1
 
 [[shape]]
 form = "ball"
 at = [-10.0, 15.5, 5.0]
-size = [13.0, 6.0, 13.0]
-color = "#2f9450"
-leaf = 0.65
-top = "#93dc5c"
-steep = 58.0
-bumps = 0.8
+size = [12.61, 5.82, 12.61]
+color = "#35591f"
+texture = "leaves"
+leaf = 0.4
+bumps = 0.5
 grain = 4.0
 blend = 0.8
 
 [[shape]]
+form = "leaves"
+at = [-10, 15.5, 5]
+size = [13.0, 6.0, 13.0]
+ends = [0.85, 0.5]
+blades = 4050
+color = "#3a6622"
+top = "#a3bd4c"
+leaf = 0.6
+bumps = 0.12
+roughness = 0.55
+seed = 2
+
+[[shape]]
 form = "ball"
 at = [4.0, 26.0, 2.0]
-size = [12.0, 6.0, 12.0]
-color = "#2f9450"
-leaf = 0.65
-top = "#93dc5c"
-steep = 58.0
-bumps = 0.8
+size = [11.64, 5.82, 11.64]
+color = "#35591f"
+texture = "leaves"
+leaf = 0.4
+bumps = 0.5
 grain = 4.0
 blend = 0.8
+
+[[shape]]
+form = "leaves"
+at = [4, 26, 2]
+size = [12.0, 6.0, 12.0]
+ends = [0.85, 0.5]
+blades = 3510
+color = "#3a6622"
+top = "#a3bd4c"
+leaf = 0.6
+bumps = 0.12
+roughness = 0.55
+seed = 3

@@ -1,0 +1,152 @@
+format = 1
+detail = 0.09
+
+[[shape]]
+form = "limb"
+at = [0.0, -0.18, 0.0]
+to = [0.015, 1.92, 0.0]
+ends = [0.102, 0.018]
+color = "#5a4334"
+texture = "bark"
+blend = 0
+vary = 0.12
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.39, 0.0]
+size = [0.774, 0.243, 0.774]
+color = "#10302c"
+apart = true
+
+[[shape]]
+form = "leaves"
+at = [0.0, 0.405, 0.0]
+size = [1.29, 0.405, 1.29]
+ends = [0.126, 0.048]
+blades = 198
+color = "#17463f"
+top = "#dfeef2"
+leaf = 0.45
+bumps = 0.35
+roughness = 0.66
+seed = 0
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.69, 0.0]
+size = [0.666, 0.234, 0.666]
+color = "#10302c"
+apart = true
+
+[[shape]]
+form = "leaves"
+at = [0.0, 0.705, 0.0]
+size = [1.11, 0.39, 1.11]
+ends = [0.126, 0.048]
+blades = 167
+color = "#17463f"
+top = "#dfeef2"
+leaf = 0.45
+bumps = 0.35
+roughness = 0.66
+seed = 1
+
+[[shape]]
+form = "ball"
+at = [0.0, 0.975, 0.0]
+size = [0.549, 0.216, 0.549]
+color = "#10302c"
+apart = true
+
+[[shape]]
+form = "leaves"
+at = [0.0, 0.99, 0.0]
+size = [0.915, 0.36, 0.915]
+ends = [0.126, 0.048]
+blades = 136
+color = "#17463f"
+top = "#dfeef2"
+leaf = 0.45
+bumps = 0.35
+roughness = 0.66
+seed = 2
+
+[[shape]]
+form = "ball"
+at = [0.0, 1.245, 0.0]
+size = [0.432, 0.198, 0.432]
+color = "#10302c"
+apart = true
+
+[[shape]]
+form = "leaves"
+at = [0.0, 1.26, 0.0]
+size = [0.72, 0.33, 0.72]
+ends = [0.126, 0.048]
+blades = 101
+color = "#17463f"
+top = "#dfeef2"
+leaf = 0.45
+bumps = 0.35
+roughness = 0.66
+seed = 3
+
+[[shape]]
+form = "ball"
+at = [0.0, 1.485, 0.0]
+size = [0.315, 0.18, 0.315]
+color = "#10302c"
+apart = true
+
+[[shape]]
+form = "leaves"
+at = [0.0, 1.5, 0.0]
+size = [0.525, 0.3, 0.525]
+ends = [0.126, 0.048]
+blades = 70
+color = "#17463f"
+top = "#dfeef2"
+leaf = 0.45
+bumps = 0.35
+roughness = 0.66
+seed = 4
+
+[[shape]]
+form = "ball"
+at = [0.0, 1.71, 0.0]
+size = [0.198, 0.18, 0.198]
+color = "#10302c"
+apart = true
+
+[[shape]]
+form = "leaves"
+at = [0.0, 1.725, 0.0]
+size = [0.33, 0.3, 0.33]
+ends = [0.126, 0.048]
+blades = 44
+color = "#17463f"
+top = "#dfeef2"
+leaf = 0.45
+bumps = 0.35
+roughness = 0.66
+seed = 5
+
+[[shape]]
+form = "ball"
+at = [0.0, 1.89, 0.0]
+size = [0.09, 0.144, 0.09]
+color = "#10302c"
+apart = true
+
+[[shape]]
+form = "leaves"
+at = [0.0, 1.905, 0.0]
+size = [0.15, 0.24, 0.15]
+ends = [0.126, 0.048]
+blades = 15
+color = "#17463f"
+top = "#dfeef2"
+leaf = 0.45
+bumps = 0.35
+roughness = 0.66
+seed = 6
