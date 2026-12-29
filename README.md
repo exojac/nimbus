@@ -25,9 +25,9 @@ An open-world 3D platformer written in Jac on JacGame, the game engine that come
 **You need an exojac newer than 0.8.6.** The game uses parts of the engine that no public release has yet. With one that has them:
 
 ```sh
-exojac dev Nimbus     # in a browser, built again at each edit
-exojac run window     # in a window of its own
-exojac test           # plays every kingdom, 32 tests
+exojac dev Nimbus             # in a browser, built again at each edit
+exojac run Nimbus_desktop     # in a window of its own
+exojac test                   # plays every kingdom, 32 tests
 ```
 
 | | Keyboard and mouse | Gamepad |
