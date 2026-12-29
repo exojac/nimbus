@@ -15,7 +15,7 @@ graph spaces {
 
     app Nimbus { serve page, web; }
 
-    app window { run desktop; }
+    app Nimbus_desktop { run desktop; }
 }
 
 graph import {
