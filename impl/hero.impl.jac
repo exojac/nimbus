@@ -416,7 +416,7 @@ impl Hero.emote(stage: Stage) {
         act.cue("stretch");
     }
     if "eyes" not in act.over {
-        act.over["eyes"] = Performer(act.rig, act.clips, lone("blink"));
+        act.over["eyes"] = Performer(act.rig, act.clips, lone("blink", True));
     }
     act.over["eyes"].share = 1.0 if act.act() in ["go", "rise", "sit", "swim"] else 0.0;
     self.look_about(stage);
