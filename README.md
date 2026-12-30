@@ -22,7 +22,7 @@ An open-world 3D platformer written in Jac on JacGame, the game engine that come
 
 ## Play it
 
-**You need an exojac newer than 0.8.6.** The game uses parts of the engine that no public release has yet. With one that has them:
+**You need exojac 0.8.10 or newer.** With it:
 
 ```sh
 exojac dev Nimbus             # in a browser, built again at each edit
